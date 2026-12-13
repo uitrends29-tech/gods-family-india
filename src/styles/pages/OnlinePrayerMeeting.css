@@ -1,0 +1,337 @@
+
+.online-prayer-page {
+  color: #26364b;
+  background: #fff;
+}
+
+.online-prayer-hero {
+  padding: 85px 0;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, #0b1e41, #214b83);
+}
+
+.online-prayer-hero > .container > span,
+.online-prayer-invitation > .container > span {
+  color: #e5c477;
+  font-size: 13px;
+  font-weight: 750;
+  letter-spacing: 1.6px;
+}
+
+.online-prayer-hero h1 {
+  margin: 16px 0;
+  color: #fff;
+  font-size: clamp(34px, 5vw, 52px);
+  font-weight: 800;
+}
+
+.online-prayer-hero p {
+  color: #e1eaf5;
+  font-size: 18px;
+}
+
+.online-prayer-hero-icon,
+.online-prayer-invitation-icon {
+  display: flex;
+  width: 72px;
+  height: 72px;
+  margin: 28px auto 0;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 50%;
+  color: #e5c477;
+  background: rgba(255,255,255,.08);
+}
+
+.online-prayer-section {
+  padding: 75px 0;
+}
+
+.online-prayer-soft {
+  background: #f4f7fb;
+}
+
+.online-prayer-heading {
+  margin: 0 auto 25px;
+  text-align: center;
+}
+
+.online-prayer-heading > svg {
+  display: block;
+  margin: 0 auto 15px;
+  color: #214b83;
+}
+
+.online-prayer-heading > span {
+  color: #b18a39;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 1.7px;
+}
+
+.online-prayer-heading h2 {
+  margin: 12px 0;
+  color: #0b1e41;
+  font-size: clamp(26px, 3vw, 35px);
+  font-weight: 750;
+}
+
+.online-prayer-description {
+  margin: 0 auto 30px;
+  color: #596a7f;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.online-prayer-objectives {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.online-prayer-objective {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 21px;
+  border: 1px solid #e1e8f0;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.online-prayer-objective > span,
+.online-prayer-verse-card > span {
+  flex-shrink: 0;
+  color: #b18a39;
+  font-weight: 800;
+}
+
+.online-prayer-objective p {
+  margin: 0;
+  color: #526276;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.online-prayer-platforms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.online-prayer-platform-card {
+  padding: 32px;
+  border: 1px solid #e1e8f0;
+  border-radius: 14px;
+  background: #fff;
+  text-align: center;
+  box-shadow: 0 7px 25px rgba(11,30,65,.04);
+}
+
+.online-prayer-platform-icon {
+  display: flex;
+  width: 62px;
+  height: 62px;
+  margin: 0 auto 20px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  color: #214b83;
+  background: #e8f0fa;
+}
+
+.online-prayer-platform-card h3 {
+  margin: 0 0 14px;
+  color: #0b1e41;
+  font-size: 21px;
+}
+
+.online-prayer-platform-card p {
+  margin: 0;
+  color: #596a7f;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.online-prayer-contact {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 28px;
+  border: 1px solid #dce5f0;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(11,30,65,.05);
+}
+
+.online-prayer-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+  color: #214b83;
+}
+
+.online-prayer-contact-heading h3 {
+  margin: 0 0 5px;
+  color: #0b1e41;
+  font-size: 21px;
+}
+
+.online-prayer-contact-heading p {
+  margin: 0;
+  color: #718096;
+  font-size: 14px;
+}
+
+.online-prayer-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.online-prayer-contact-grid a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: 9px;
+  color: #214b83;
+  background: #f1f6fb;
+  font-weight: 650;
+  text-decoration: none;
+  transition: .2s ease;
+}
+
+.online-prayer-contact-grid a:hover {
+  color: #fff;
+  background: #214b83;
+}
+
+.online-prayer-verses {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.online-prayer-verse-card {
+  padding: 25px;
+  border: 1px solid #e1e8f0;
+  border-left: 4px solid #c4a354;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.online-prayer-verse-card h3 {
+  margin: 10px 0;
+  color: #0b1e41;
+  font-size: 18px;
+}
+
+.online-prayer-verse-card p {
+  margin: 0;
+  color: #596a7f;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.online-prayer-invitation {
+  padding: 75px 0;
+  background: #0b1e41;
+  color: #fff;
+}
+
+.online-prayer-invitation-icon {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.online-prayer-invitation > .container > span {
+  display: block;
+  text-align: center;
+}
+
+.online-prayer-invitation h2 {
+  margin: 13px auto 30px;
+  color: #fff;
+  font-size: clamp(26px, 3vw, 36px);
+  text-align: center;
+}
+
+.online-prayer-invitation-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.online-prayer-invitation-content p {
+  color: #e1eaf5;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.online-prayer-invitation-highlight {
+  color: #e5c477 !important;
+  font-weight: 750;
+}
+
+.online-prayer-closing {
+  padding: 65px 0;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, #214b83, #0b1e41);
+}
+
+.online-prayer-closing > .container > svg {
+  margin-bottom: 15px;
+  color: #e5c477;
+}
+
+.online-prayer-closing h2 {
+  margin: 0 0 15px;
+  color: #fff;
+  font-size: clamp(25px, 3vw, 34px);
+}
+
+.online-prayer-closing p {
+  max-width: 720px;
+  margin: 0 auto 22px;
+  color: #e1eaf5;
+  line-height: 1.8;
+}
+
+.online-prayer-closing span {
+  color: #e5c477;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 768px) {
+  .online-prayer-section,
+  .online-prayer-invitation {
+    padding: 55px 0;
+  }
+
+  .online-prayer-objectives,
+  .online-prayer-platforms,
+  .online-prayer-verses {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .online-prayer-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .online-prayer-contact {
+    padding: 20px;
+  }
+
+  .online-prayer-hero {
+    padding: 65px 0;
+  }
+}

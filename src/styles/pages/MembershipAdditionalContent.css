@@ -1,0 +1,152 @@
+.membership-additional-content {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  margin-top: 45px;
+}
+
+.membership-extra-section {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 14px;
+  border: 1px solid #e5eaf2;
+}
+
+.membership-extra-eyebrow {
+  display: inline-block;
+  color: #376d9e;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin-bottom: 10px;
+}
+
+.membership-extra-section h2,
+.membership-acknowledgement h2,
+.membership-verses h2,
+.membership-extra-payment h2 {
+  color: #0b1e41;
+  font-size: 24px;
+  margin: 0 0 18px;
+}
+
+.membership-extra-section p,
+.membership-acknowledgement p,
+.membership-verse-card p,
+.membership-extra-payment p {
+  color: #526174;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0 0 13px;
+}
+
+.membership-types-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 24px 0;
+}
+
+.membership-type-card {
+  padding: 22px;
+  background: #f4f7fb;
+  border-radius: 10px;
+  border-left: 4px solid #376d9e;
+}
+
+.membership-type-number {
+  display: inline-block;
+  color: #376d9e;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.membership-type-card h3 {
+  color: #0b1e41;
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+
+.membership-type-card p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.membership-policy-note {
+  padding: 15px 18px;
+  background: #fff8e9;
+  border-radius: 8px;
+  border-left: 4px solid #d6a343;
+  margin-bottom: 0 !important;
+}
+
+.membership-acknowledgement {
+  padding: 30px;
+  background: #eef5fb;
+  border-radius: 14px;
+  border-left: 4px solid #376d9e;
+}
+
+.membership-acknowledgement p {
+  margin-bottom: 0;
+}
+
+.membership-verses {
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+}
+
+.membership-verse-card {
+  padding: 20px;
+  background: #f4f7fb;
+  border-radius: 10px;
+  margin-top: 16px;
+}
+
+.membership-verse-card p {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.membership-verse-card strong {
+  color: #376d9e;
+  font-size: 14px;
+}
+
+.membership-extra-payment {
+  padding: 28px 30px;
+  background: #0b1e41;
+  border-radius: 14px;
+}
+
+.membership-extra-payment h2 {
+  color: #ffffff;
+}
+
+.membership-extra-payment p {
+  color: #e3eaf5;
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .membership-extra-section,
+  .membership-acknowledgement,
+  .membership-verses,
+  .membership-extra-payment {
+    padding: 22px;
+  }
+
+  .membership-types-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .membership-extra-section h2,
+  .membership-acknowledgement h2,
+  .membership-verses h2,
+  .membership-extra-payment h2 {
+    font-size: 21px;
+  }
+}

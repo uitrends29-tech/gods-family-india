@@ -1,0 +1,253 @@
+
+.village-page {
+  color: #263449;
+  background: #fff;
+}
+
+.village-hero {
+  padding: 85px 0 75px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, #0b1e41, #234d85);
+}
+
+.village-eyebrow {
+  display: inline-block;
+  color: #f4c76b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 17px;
+}
+
+.village-hero h1 {
+  color: #fff;
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.2;
+  margin: 0 0 18px;
+}
+
+.village-hero-subtitle {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #e3ecf8;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.village-hero-line {
+  width: 75px;
+  height: 3px;
+  margin: 28px auto 20px;
+  background: #e5b95c;
+}
+
+.village-hero-ministry {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.village-section,
+.village-objectives-section,
+.village-activities-section {
+  padding: 75px 0;
+}
+
+.village-intro {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.village-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #315f9c;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  margin-bottom: 18px;
+}
+
+.village-intro h2,
+.village-section-heading h2 {
+  color: #0b1e41;
+  font-size: clamp(27px, 3.5vw, 36px);
+  line-height: 1.3;
+  margin: 0 0 22px;
+}
+
+.village-intro p,
+.village-section-heading p,
+.village-activity-content p {
+  color: #596779;
+  font-size: 15.5px;
+  line-height: 1.9;
+  margin: 0 0 17px;
+}
+
+.village-objectives-section {
+  background: #f4f7fb;
+}
+
+.village-section-heading {
+  max-width: 780px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.village-objectives-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.village-objective-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e5ebf3;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px rgba(11, 30, 65, 0.04);
+}
+
+.village-objective-number {
+  flex: 0 0 39px;
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: #234d85;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.village-objective-card p {
+  color: #435267;
+  font-size: 14.5px;
+  line-height: 1.75;
+  margin: 3px 0 0;
+}
+
+.village-activities-list {
+  max-width: 950px;
+  margin: 0 auto;
+  display: grid;
+  gap: 20px;
+}
+
+.village-activity-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 27px;
+  border: 1px solid #e5ebf3;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 7px 24px rgba(11, 30, 65, 0.05);
+}
+
+.village-activity-icon {
+  flex: 0 0 55px;
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  color: #234d85;
+  background: #eaf1fa;
+  border-radius: 12px;
+}
+
+.village-activity-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.village-activity-number {
+  color: #b18434;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.village-activity-content h3 {
+  color: #0b1e41;
+  font-size: 20px;
+  margin: 8px 0 13px;
+}
+
+.village-activity-content p:last-child {
+  margin-bottom: 0;
+}
+
+.village-closing {
+  padding: 55px 0;
+  text-align: center;
+  color: #fff;
+  background: #0b1e41;
+}
+
+.village-closing svg {
+  color: #e5b95c;
+  margin-bottom: 15px;
+}
+
+.village-closing h2 {
+  color: #fff;
+  font-size: clamp(24px, 3vw, 32px);
+  margin: 0 0 12px;
+}
+
+.village-closing p {
+  color: #e5b95c;
+  font-size: 17px;
+  margin: 0 0 15px;
+}
+
+.village-closing span {
+  color: #d8e2f0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .village-hero {
+    padding: 65px 0 55px;
+  }
+
+  .village-section,
+  .village-objectives-section,
+  .village-activities-section {
+    padding: 55px 0;
+  }
+
+  .village-objectives-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .village-activity-card {
+    padding: 21px;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .village-activity-card {
+    flex-direction: column;
+  }
+
+  .village-activity-content h3 {
+    font-size: 18px;
+  }
+
+  .village-objective-card {
+    padding: 17px;
+  }
+}

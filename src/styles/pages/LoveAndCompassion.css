@@ -1,0 +1,494 @@
+
+.lac-page {
+  color: #26364b;
+  background: #fff;
+}
+
+.lac-container {
+  width: min(90%, 1200px);
+  margin: 0 auto;
+}
+
+.lac-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 90px 20px;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(135deg, #102d57, #1d5790);
+}
+
+.lac-hero::before,
+.lac-hero::after {
+  position: absolute;
+  content: "";
+  width: 260px;
+  height: 260px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+}
+
+.lac-hero::before {
+  top: -150px;
+  left: -70px;
+}
+
+.lac-hero::after {
+  right: -80px;
+  bottom: -170px;
+}
+
+.lac-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.lac-hero-label {
+  display: inline-block;
+  margin-bottom: 22px;
+  padding: 8px 16px;
+  color: #f2d18a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  border: 1px solid rgba(242, 209, 138, 0.45);
+  border-radius: 30px;
+}
+
+.lac-hero-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 20px;
+  color: #f2d18a;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(242, 209, 138, 0.35);
+  border-radius: 50%;
+}
+
+.lac-hero h1 {
+  margin: 0 0 18px;
+  color: #fff;
+  font-size: clamp(34px, 5vw, 54px);
+  line-height: 1.15;
+}
+
+.lac-hero p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #e3edf8;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.lac-section {
+  padding: 75px 0;
+}
+
+.lac-light-section {
+  background: #f4f7fb;
+}
+
+.lac-intro-layout {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.lac-intro-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  color: #1c5790;
+  background: #edf4fb;
+  border-radius: 24px;
+}
+
+.lac-intro-content h2,
+.lac-info-card h2,
+.lac-commitment-card h2 {
+  margin: 8px 0 22px;
+  color: #173d75;
+  font-size: 30px;
+  line-height: 1.3;
+}
+
+.lac-intro-content p,
+.lac-info-card p,
+.lac-commitment-card p {
+  margin: 0 0 17px;
+  color: #526174;
+  font-size: 15.5px;
+  line-height: 1.9;
+}
+
+.lac-eyebrow,
+.lac-section-heading > span {
+  color: #ad812e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.lac-section-heading {
+  max-width: 760px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.lac-section-heading h2 {
+  margin: 10px 0 12px;
+  color: #173d75;
+  font-size: clamp(27px, 4vw, 36px);
+}
+
+.lac-section-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.lac-contact-section {
+  padding: 55px 0;
+  background: #f4f7fb;
+}
+
+.lac-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.lac-contact {
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #e3eaf2;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(23, 61, 117, 0.05);
+}
+
+.lac-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 18px;
+  color: #1d5790;
+}
+
+.lac-contact-heading h3 {
+  margin: 0;
+  color: #173d75;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.lac-contact-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.lac-contact-list a {
+  display: inline-flex;
+  padding: 9px 12px;
+  color: #1d5790;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  background: #edf4fb;
+  border-radius: 7px;
+  transition: 0.2s ease;
+}
+
+.lac-contact-list a:hover {
+  color: #fff;
+  background: #1d5790;
+}
+
+.lac-two-column {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.lac-info-card {
+  padding: 35px;
+  background: #fff;
+  border: 1px solid #e4ebf3;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(23, 61, 117, 0.05);
+}
+
+.lac-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 22px;
+  color: #1d5790;
+  background: #edf4fb;
+  border-radius: 14px;
+}
+
+.lac-number-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.lac-number-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e5ebf2;
+  border-radius: 12px;
+}
+
+.lac-number-card > span {
+  flex-shrink: 0;
+  color: #b58a35;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.lac-number-card p {
+  margin: 0;
+  color: #526174;
+  font-size: 14.5px;
+  line-height: 1.8;
+}
+
+.lac-list-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.lac-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 17px 18px;
+  color: #43546a;
+  background: #fff;
+  border: 1px solid #e4ebf3;
+  border-radius: 10px;
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+
+.lac-list-item svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #b58a35;
+}
+
+.lac-activity-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.lac-activity-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 23px;
+  background: #fff;
+  border: 1px solid #e5ebf2;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lac-activity-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(23, 61, 117, 0.08);
+}
+
+.lac-activity-number {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  color: #fff;
+  background: #1d5790;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.lac-activity-card p {
+  margin: 0;
+  color: #526174;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.lac-bible-section {
+  background: #f4f7fb;
+}
+
+.lac-bible-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.lac-verse-card {
+  position: relative;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e4ebf3;
+  border-radius: 14px;
+}
+
+.lac-verse-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  margin-bottom: 17px;
+  color: #1d5790;
+  background: #edf4fb;
+  border-radius: 12px;
+}
+
+.lac-verse-number {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  color: #d8e1ec;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.lac-verse-card h3 {
+  margin: 0 0 13px;
+  color: #173d75;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.lac-verse-card p {
+  margin: 0;
+  color: #5b6879;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.9;
+}
+
+.lac-commitment-section {
+  padding: 80px 0;
+}
+
+.lac-commitment-card {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 45px;
+  text-align: center;
+  background: #f4f7fb;
+  border: 1px solid #e3eaf2;
+  border-radius: 18px;
+}
+
+.lac-commitment-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  color: #1d5790;
+  background: #e4eef9;
+  border-radius: 50%;
+}
+
+.lac-commitment-card p {
+  max-width: 760px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (max-width: 900px) {
+  .lac-activity-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lac-intro-layout {
+    grid-template-columns: 75px 1fr;
+    gap: 24px;
+  }
+
+  .lac-intro-icon {
+    width: 75px;
+    height: 75px;
+  }
+}
+
+@media (max-width: 650px) {
+  .lac-hero {
+    padding: 70px 18px;
+  }
+
+  .lac-hero p {
+    font-size: 15px;
+  }
+
+  .lac-section {
+    padding: 55px 0;
+  }
+
+  .lac-intro-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .lac-intro-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .lac-intro-content h2,
+  .lac-info-card h2,
+  .lac-commitment-card h2 {
+    font-size: 25px;
+  }
+
+  .lac-contact-grid,
+  .lac-two-column,
+  .lac-number-grid,
+  .lac-list-grid,
+  .lac-activity-grid,
+  .lac-bible-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lac-info-card,
+  .lac-contact,
+  .lac-verse-card {
+    padding: 24px;
+  }
+
+  .lac-commitment-card {
+    padding: 30px 22px;
+  }
+
+  .lac-section-heading {
+    margin-bottom: 30px;
+  }
+}

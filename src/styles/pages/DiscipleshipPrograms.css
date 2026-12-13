@@ -1,0 +1,503 @@
+
+.discipleship-page {
+  color: #263449;
+  background: #fff;
+}
+
+.discipleship-hero {
+  color: #fff;
+  background: linear-gradient(115deg, #0b2044, #19477d);
+}
+
+.discipleship-hero-overlay {
+  padding: 95px 0;
+  text-align: center;
+}
+
+.discipleship-hero-label {
+  display: inline-block;
+  margin-bottom: 17px;
+  color: #f3c96b;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.discipleship-hero h1 {
+  margin: 0 0 18px;
+  color: #fff;
+  font-size: clamp(36px, 5vw, 54px);
+  font-weight: 800;
+}
+
+.discipleship-hero p {
+  max-width: 820px;
+  margin: 0 auto;
+  color: #e3ebf7;
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+.discipleship-section {
+  padding: 76px 0;
+}
+
+.discipleship-soft-section {
+  background: #f4f7fb;
+}
+
+.discipleship-intro-grid {
+  display: grid;
+  grid-template-columns: 82px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.discipleship-intro-icon,
+.discipleship-heading-icon,
+.discipleship-program-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #fff;
+  background: #173d75;
+  border-radius: 16px;
+}
+
+.discipleship-intro-icon {
+  width: 82px;
+  height: 82px;
+}
+
+.discipleship-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #b58a35;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.discipleship-intro-content h2,
+.discipleship-section-heading h2,
+.discipleship-commitment h2,
+.discipleship-invitation h2 {
+  margin: 0 0 20px;
+  color: #102d59;
+  font-size: clamp(27px, 3vw, 35px);
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.discipleship-intro-content p,
+.discipleship-text-panel p,
+.discipleship-mission-panel p,
+.discipleship-commitment > p,
+.discipleship-invitation > p,
+.discipleship-program-intro p {
+  margin: 0 0 16px;
+  color: #59677a;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.discipleship-section-heading {
+  max-width: 820px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.discipleship-heading-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 18px;
+  border-radius: 14px;
+}
+
+.discipleship-section-heading h2 {
+  margin-bottom: 12px;
+}
+
+.discipleship-section-heading > p {
+  margin: 0;
+  color: #657286;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.discipleship-text-panel,
+.discipleship-mission-panel {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 28px 32px;
+  border: 1px solid #e2e9f2;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(18, 43, 78, 0.04);
+}
+
+.discipleship-text-panel p:last-child,
+.discipleship-mission-panel p:last-child {
+  margin-bottom: 0;
+}
+
+.discipleship-mission-panel {
+  border-left: 4px solid #c59a43;
+}
+
+.discipleship-numbered-list {
+  display: grid;
+  gap: 13px;
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.discipleship-numbered-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 17px 19px;
+  border: 1px solid #e7edf4;
+  border-radius: 10px;
+  background: #fff;
+  color: #4f5e72;
+  font-size: 15px;
+  line-height: 1.75;
+  box-shadow: 0 4px 14px rgba(18, 43, 78, 0.035);
+}
+
+.discipleship-list-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: #fff;
+  background: #173d75;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.discipleship-note {
+  max-width: 940px;
+  margin: 22px auto 0;
+  color: #738094;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.discipleship-verses-section {
+  background: #fff;
+}
+
+.discipleship-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.discipleship-verse-card {
+  position: relative;
+  overflow: hidden;
+  padding: 25px 25px 24px;
+  border: 1px solid #e3eaf3;
+  border-radius: 12px;
+  background: #f8fafd;
+}
+
+.discipleship-verse-number {
+  position: absolute;
+  top: 13px;
+  right: 17px;
+  color: #e2e9f2;
+  font-size: 35px;
+  font-weight: 850;
+}
+
+.discipleship-verse-card h3 {
+  position: relative;
+  margin: 0 0 6px;
+  color: #173d75;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.discipleship-verse-card h4 {
+  position: relative;
+  margin: 0 0 13px;
+  color: #b58a35;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.discipleship-verse-card p {
+  position: relative;
+  margin: 0;
+  color: #5b687a;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.9;
+}
+
+.discipleship-commitment,
+.discipleship-invitation {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.discipleship-commitment h2,
+.discipleship-invitation h2 {
+  margin-bottom: 22px;
+}
+
+.discipleship-commitment > p,
+.discipleship-invitation > p {
+  text-align: left;
+}
+
+.discipleship-mission-statement {
+  margin-top: 25px;
+  padding: 22px 24px;
+  border: 1px solid #e5d5ad;
+  border-radius: 11px;
+  background: #fffaf0;
+  color: #59677a;
+  font-size: 16px;
+  line-height: 1.85;
+  text-align: left;
+}
+
+.discipleship-mission-statement strong {
+  color: #173d75;
+}
+
+.discipleship-programs-section {
+  padding: 75px 0;
+  color: #fff;
+  background: linear-gradient(115deg, #0b2044, #19477d);
+}
+
+.discipleship-program-label {
+  display: block;
+  margin-bottom: 15px;
+  color: #f3c96b;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  text-align: center;
+}
+
+.discipleship-programs-section > .container > h2 {
+  max-width: 850px;
+  margin: 0 auto 40px;
+  color: #fff;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 800;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.discipleship-program-intro {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.discipleship-program-icon {
+  width: 65px;
+  height: 65px;
+  margin-bottom: 20px;
+  color: #f3c96b;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.discipleship-program-intro h3 {
+  margin: 0 0 18px;
+  color: #fff;
+  font-size: 23px;
+}
+
+.discipleship-program-intro p {
+  color: #e0e9f5;
+}
+
+.discipleship-program-intro p:last-child {
+  margin-bottom: 0;
+}
+
+.discipleship-dear-text {
+  color: #173d75 !important;
+  font-weight: 750;
+}
+
+.discipleship-remember {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 25px;
+  padding: 22px;
+  border-left: 4px solid #c59a43;
+  border-radius: 9px;
+  background: #f4f7fb;
+  color: #173d75;
+  text-align: left;
+}
+
+.discipleship-remember svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #b58a35;
+}
+
+.discipleship-remember p {
+  margin: 0;
+  color: #4f5e72;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.discipleship-final-section {
+  padding: 70px 0;
+  color: #fff;
+  background: linear-gradient(115deg, #102b55, #173d75);
+  text-align: center;
+}
+
+.discipleship-final-section .discipleship-eyebrow {
+  color: #f3c96b;
+}
+
+.discipleship-final-section h2 {
+  max-width: 800px;
+  margin: 0 auto 22px;
+  color: #fff;
+  font-size: clamp(27px, 3vw, 35px);
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.discipleship-final-section > .container > p:not(.discipleship-organization):not(.discipleship-founder-name):not(.discipleship-founder-role) {
+  max-width: 850px;
+  margin: 0 auto 16px;
+  color: #e1eaf6;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.discipleship-service-motto {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 14px 22px;
+  border: 1px solid rgba(243, 201, 107, 0.55);
+  border-radius: 9px;
+  color: #f5d58c;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.discipleship-founder-divider {
+  width: 75px;
+  height: 3px;
+  margin: 28px auto;
+  border-radius: 5px;
+  background: #e9bd60;
+}
+
+.discipleship-organization {
+  margin: 0 0 18px;
+  color: #dbe6f5;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.discipleship-founder-name {
+  margin: 0 0 5px;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.discipleship-founder-role {
+  margin: 0;
+  color: #f3c96b;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+@media (max-width: 768px) {
+  .discipleship-hero-overlay {
+    padding: 70px 0;
+  }
+
+  .discipleship-hero p {
+    font-size: 16px;
+  }
+
+  .discipleship-section,
+  .discipleship-programs-section {
+    padding: 55px 0;
+  }
+
+  .discipleship-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .discipleship-intro-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .discipleship-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .discipleship-text-panel,
+  .discipleship-mission-panel,
+  .discipleship-program-intro {
+    padding: 23px;
+  }
+
+  .discipleship-numbered-list li {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .discipleship-final-section {
+    padding: 55px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .discipleship-hero-label {
+    font-size: 11px;
+  }
+
+  .discipleship-list-number {
+    flex-basis: 27px;
+    width: 27px;
+    height: 27px;
+  }
+
+  .discipleship-service-motto {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .discipleship-verse-card {
+    padding: 21px;
+  }
+}

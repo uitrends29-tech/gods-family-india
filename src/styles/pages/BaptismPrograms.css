@@ -1,0 +1,473 @@
+
+.baptism-page {
+  color: #263449;
+  background: #fff;
+}
+
+.baptism-hero {
+  background:
+    linear-gradient(110deg, rgba(8, 27, 62, 0.94), rgba(25, 68, 126, 0.84)),
+    url("/images/prayer-bg.jpg") center/cover no-repeat;
+  color: #fff;
+}
+
+.baptism-hero-overlay {
+  padding: 95px 0 90px;
+  text-align: center;
+}
+
+.baptism-hero-label {
+  display: inline-block;
+  color: #f3c96b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.baptism-hero h1 {
+  color: #fff;
+  font-size: clamp(36px, 5vw, 54px);
+  font-weight: 800;
+  margin: 0 0 18px;
+}
+
+.baptism-hero > .baptism-hero-overlay .container > p {
+  max-width: 790px;
+  margin: 0 auto;
+  color: #e8eff9;
+  font-size: 19px;
+  line-height: 1.7;
+}
+
+.baptism-hero-motto {
+  max-width: 850px;
+  margin: 28px auto 0;
+  padding: 17px 22px;
+  border: 1px solid rgba(243, 201, 107, 0.55);
+  border-radius: 10px;
+  color: #f8dfa1;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+.baptism-section {
+  padding: 78px 0;
+}
+
+.baptism-soft-section {
+  background: #f4f7fb;
+}
+
+.baptism-intro-grid {
+  display: grid;
+  grid-template-columns: 82px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.baptism-intro-icon,
+.baptism-heading-icon,
+.baptism-baptism-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #fff;
+  background: #173d75;
+  border-radius: 16px;
+}
+
+.baptism-intro-icon {
+  width: 82px;
+  height: 82px;
+}
+
+.baptism-eyebrow {
+  display: inline-block;
+  color: #b58a35;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  margin-bottom: 10px;
+}
+
+.baptism-intro-content h2,
+.baptism-section-heading h2,
+.baptism-baptism-content h2 {
+  color: #102d59;
+  font-size: clamp(27px, 3vw, 35px);
+  font-weight: 800;
+  line-height: 1.3;
+  margin: 0 0 20px;
+}
+
+.baptism-intro-content p,
+.baptism-baptism-content p {
+  color: #59677a;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0 0 16px;
+}
+
+.baptism-contact-section {
+  padding: 34px 0;
+  background: #edf3fa;
+}
+
+.baptism-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.baptism-contact-card {
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #e1e8f1;
+  border-radius: 13px;
+  box-shadow: 0 7px 22px rgba(18, 43, 78, 0.05);
+}
+
+.baptism-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: #173d75;
+}
+
+.baptism-contact-heading h3 {
+  margin: 0;
+  color: #17345f;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.baptism-contact-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.baptism-contact-number {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  border-radius: 8px;
+  color: #236a4a;
+  background: #edf8f1;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 650;
+  transition: 0.2s ease;
+}
+
+.baptism-contact-number:hover {
+  color: #fff;
+  background: #236a4a;
+}
+
+.baptism-section-heading {
+  max-width: 790px;
+  margin: 0 auto 36px;
+  text-align: center;
+}
+
+.baptism-heading-icon {
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 18px;
+  border-radius: 14px;
+}
+
+.baptism-section-heading h2 {
+  margin-bottom: 13px;
+}
+
+.baptism-section-heading > p {
+  color: #657286;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0 auto;
+}
+
+.baptism-section-heading .baptism-desire-text {
+  margin-top: 12px;
+  color: #173d75;
+  font-weight: 700;
+}
+
+.baptism-numbered-list {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 13px;
+}
+
+.baptism-numbered-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 17px 19px;
+  background: #fff;
+  border: 1px solid #e7edf4;
+  border-radius: 10px;
+  color: #4f5e72;
+  font-size: 15px;
+  line-height: 1.7;
+  box-shadow: 0 4px 14px rgba(18, 43, 78, 0.035);
+}
+
+.baptism-list-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: #fff;
+  background: #173d75;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.baptism-reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.baptism-reason-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 23px;
+  border: 1px solid #e2e9f2;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.baptism-reason-letter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #fff4dc;
+  color: #a8751c;
+  font-weight: 800;
+  font-size: 17px;
+}
+
+.baptism-reason-card h3 {
+  margin: 2px 0 9px;
+  color: #17345f;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.baptism-reason-card p {
+  margin: 0;
+  color: #657286;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.baptism-verses-section {
+  background: #fff;
+}
+
+.baptism-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.baptism-verse-card {
+  position: relative;
+  padding: 25px 24px 24px 27px;
+  overflow: hidden;
+  border: 1px solid #e3eaf3;
+  border-radius: 12px;
+  background: #f8fafd;
+}
+
+.baptism-verse-number {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  color: #e2e9f2;
+  font-size: 35px;
+  font-weight: 850;
+}
+
+.baptism-verse-card h3 {
+  position: relative;
+  margin: 0 0 13px;
+  color: #173d75;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.baptism-verse-card p {
+  position: relative;
+  margin: 0;
+  color: #5b687a;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.9;
+}
+
+.baptism-baptism-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.baptism-baptism-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 22px;
+  border-radius: 18px;
+}
+
+.baptism-baptism-content h2 {
+  margin-bottom: 22px;
+}
+
+.baptism-baptism-content p {
+  text-align: left;
+}
+
+.baptism-motto-section {
+  padding: 65px 0;
+  color: #fff;
+  background: linear-gradient(120deg, #0b2044, #19477d);
+  text-align: center;
+}
+
+.baptism-motto-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 66px;
+  height: 66px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  color: #f2cb75;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.baptism-motto-section > .container > span {
+  display: block;
+  margin-bottom: 15px;
+  color: #f2cb75;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.baptism-motto-section h2 {
+  max-width: 900px;
+  margin: 0 auto;
+  color: #fff;
+  font-size: clamp(19px, 2.5vw, 26px);
+  font-weight: 800;
+  line-height: 1.8;
+}
+
+.baptism-motto-divider {
+  width: 75px;
+  height: 3px;
+  margin: 25px auto;
+  border-radius: 5px;
+  background: #e9bd60;
+}
+
+.baptism-motto-section p {
+  margin: 0;
+  color: #dbe6f5;
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .baptism-hero-overlay {
+    padding: 70px 0;
+  }
+
+  .baptism-hero > .baptism-hero-overlay .container > p {
+    font-size: 16px;
+  }
+
+  .baptism-section {
+    padding: 55px 0;
+  }
+
+  .baptism-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .baptism-intro-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .baptism-contact-grid,
+  .baptism-reasons-grid,
+  .baptism-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .baptism-contact-card {
+    padding: 20px;
+  }
+
+  .baptism-numbered-list li {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .baptism-reason-card {
+    padding: 19px;
+  }
+
+  .baptism-motto-section {
+    padding: 50px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .baptism-hero-label {
+    font-size: 11px;
+  }
+
+  .baptism-hero-motto {
+    padding: 14px;
+    font-size: 13px;
+  }
+
+  .baptism-contact-heading h3 {
+    font-size: 15px;
+  }
+
+  .baptism-contact-number {
+    font-size: 13px;
+  }
+
+  .baptism-list-number {
+    flex-basis: 27px;
+    width: 27px;
+    height: 27px;
+  }
+}

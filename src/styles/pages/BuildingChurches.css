@@ -1,0 +1,364 @@
+
+.building-page {
+  color: #263449;
+  background: #fff;
+}
+
+.building-hero {
+  color: #fff;
+  background: linear-gradient(115deg, #0b2044, #19477d);
+}
+
+.building-hero-overlay {
+  padding: 95px 0;
+  text-align: center;
+}
+
+.building-hero-label {
+  display: inline-block;
+  margin-bottom: 17px;
+  color: #f3c96b;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.building-hero h1 {
+  margin: 0 0 18px;
+  color: #fff;
+  font-size: clamp(36px, 5vw, 54px);
+  font-weight: 800;
+}
+
+.building-hero p {
+  max-width: 850px;
+  margin: 0 auto;
+  color: #e3ebf7;
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+.building-section {
+  padding: 76px 0;
+}
+
+.building-soft-section {
+  background: #f4f7fb;
+}
+
+.building-intro-grid {
+  display: grid;
+  grid-template-columns: 82px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.building-intro-icon,
+.building-heading-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #fff;
+  background: #173d75;
+  border-radius: 16px;
+}
+
+.building-intro-icon {
+  width: 82px;
+  height: 82px;
+}
+
+.building-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #b58a35;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.building-intro-content h2,
+.building-section-heading h2 {
+  margin: 0 0 20px;
+  color: #102d59;
+  font-size: clamp(27px, 3vw, 35px);
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.building-intro-content p,
+.building-text-panel p,
+.building-mission-panel p {
+  margin: 0 0 16px;
+  color: #59677a;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.building-intro-content p:last-child,
+.building-text-panel p:last-child,
+.building-mission-panel p:last-child {
+  margin-bottom: 0;
+}
+
+.building-section-heading {
+  max-width: 850px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.building-heading-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 18px;
+  border-radius: 14px;
+}
+
+.building-section-heading h2 {
+  margin-bottom: 12px;
+}
+
+.building-section-heading > p {
+  margin: 0 auto;
+  color: #657286;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.building-section-heading .building-desire-text {
+  margin-top: 12px;
+  color: #173d75;
+  font-weight: 700;
+}
+
+.building-text-panel,
+.building-mission-panel {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 28px 32px;
+  border: 1px solid #e2e9f2;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(18, 43, 78, 0.04);
+}
+
+.building-mission-panel {
+  border-left: 4px solid #c59a43;
+}
+
+.building-contact-section {
+  padding: 34px 0;
+  background: #edf3fa;
+}
+
+.building-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.building-contact-card {
+  padding: 25px;
+  border: 1px solid #e1e8f1;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 7px 22px rgba(18, 43, 78, 0.05);
+}
+
+.building-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: #173d75;
+}
+
+.building-contact-heading h3 {
+  margin: 0;
+  color: #17345f;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.building-contact-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.building-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  border-radius: 8px;
+  color: #236a4a;
+  background: #edf8f1;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 650;
+  transition: 0.2s ease;
+}
+
+.building-contact-link:hover {
+  color: #fff;
+  background: #236a4a;
+}
+
+.building-numbered-list {
+  display: grid;
+  gap: 13px;
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.building-numbered-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 17px 19px;
+  border: 1px solid #e7edf4;
+  border-radius: 10px;
+  background: #fff;
+  color: #4f5e72;
+  font-size: 15px;
+  line-height: 1.75;
+  box-shadow: 0 4px 14px rgba(18, 43, 78, 0.035);
+}
+
+.building-list-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: #fff;
+  background: #173d75;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.building-verses-section {
+  background: #fff;
+}
+
+.building-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.building-verse-card {
+  position: relative;
+  overflow: hidden;
+  padding: 25px;
+  border: 1px solid #e3eaf3;
+  border-radius: 12px;
+  background: #f8fafd;
+}
+
+.building-verse-number {
+  position: absolute;
+  top: 13px;
+  right: 17px;
+  color: #e2e9f2;
+  font-size: 35px;
+  font-weight: 850;
+}
+
+.building-verse-card h3 {
+  position: relative;
+  margin: 0 0 7px;
+  color: #173d75;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.building-verse-card h4 {
+  position: relative;
+  margin: 0 0 13px;
+  color: #b58a35;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.building-verse-card p {
+  position: relative;
+  margin: 0;
+  color: #5b687a;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.9;
+}
+
+@media (max-width: 768px) {
+  .building-hero-overlay {
+    padding: 70px 0;
+  }
+
+  .building-hero p {
+    font-size: 16px;
+  }
+
+  .building-section {
+    padding: 55px 0;
+  }
+
+  .building-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .building-intro-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .building-contact-grid,
+  .building-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .building-text-panel,
+  .building-mission-panel {
+    padding: 23px;
+  }
+
+  .building-numbered-list li {
+    padding: 14px;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .building-hero-label {
+    font-size: 11px;
+  }
+
+  .building-contact-card {
+    padding: 20px;
+  }
+
+  .building-contact-heading h3 {
+    font-size: 15px;
+  }
+
+  .building-contact-link {
+    font-size: 13px;
+  }
+
+  .building-list-number {
+    flex-basis: 27px;
+    width: 27px;
+    height: 27px;
+  }
+
+  .building-verse-card {
+    padding: 21px;
+  }
+}

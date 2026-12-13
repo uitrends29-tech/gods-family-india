@@ -1,0 +1,499 @@
+
+/* ================================
+   Main Page
+================================ */
+
+.prayer-request-page {
+  background: #f4f7fb;
+  color: #26364d;
+}
+
+/* ================================
+   Hero Section
+================================ */
+
+.prayer-request-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 76px 0;
+  background: linear-gradient(120deg, #102b59, #1e5792);
+  color: #fff;
+}
+
+.prayer-request-hero::after {
+  content: "";
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  right: -110px;
+  top: -180px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.prayer-request-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+}
+
+.prayer-request-eyebrow {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #f2c66d;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.prayer-request-hero h1 {
+  margin: 0 0 17px;
+  color: #fff;
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.2;
+}
+
+.prayer-request-hero p {
+  max-width: 720px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ================================
+   Main Layout
+================================ */
+
+.prayer-request-section {
+  padding: 65px 0 80px;
+}
+
+.prayer-request-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+}
+
+/* ================================
+   Form Card
+================================ */
+
+.prayer-form-card {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 35px;
+  background: #fff;
+  border: 1px solid #e5eaf1;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(16, 43, 89, 0.055);
+}
+
+.prayer-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e9edf3;
+}
+
+.prayer-form-icon,
+.prayer-support-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: #eaf2fc;
+  color: #1e5792;
+}
+
+.prayer-form-heading span,
+.prayer-support-heading span {
+  display: block;
+  margin-bottom: 5px;
+  color: #64809f;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.prayer-form-heading h2 {
+  margin: 0;
+  color: #102b59;
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+/* ================================
+   Form Fields
+================================ */
+
+.prayer-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 21px 24px;
+}
+
+.prayer-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.prayer-field-full {
+  grid-column: 1 / -1;
+}
+
+.prayer-field label {
+  color: #26364d;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.prayer-field input,
+.prayer-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #d8e0eb;
+  border-radius: 8px;
+  outline: none;
+  background: #fbfcfe;
+  color: #26364d;
+  font-family: inherit;
+  font-size: 14px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.prayer-field input {
+  min-height: 47px;
+}
+
+.prayer-field textarea {
+  min-height: 105px;
+  resize: vertical;
+}
+
+.prayer-field input::placeholder,
+.prayer-field textarea::placeholder {
+  color: #9aa8b8;
+}
+
+.prayer-field input:focus,
+.prayer-field textarea:focus {
+  border-color: #3478bd;
+  box-shadow: 0 0 0 3px rgba(52, 120, 189, 0.1);
+  background: #fff;
+}
+
+/* ================================
+   Submit Button
+================================ */
+
+.prayer-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 49px;
+  margin-top: 25px;
+  padding: 0 25px;
+  border: none;
+  border-radius: 8px;
+  background: #174b83;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.prayer-submit-btn:hover {
+  background: #103765;
+  transform: translateY(-1px);
+}
+
+/* ================================
+   Submission Acknowledgement
+================================ */
+
+.prayer-submission-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  padding: 40px 25px;
+  text-align: center;
+  border-radius: 12px;
+  background: #f0f8f4;
+  border: 1px solid #d4eadc;
+}
+
+.prayer-success-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background: #dff1e6;
+  color: #32845c;
+}
+
+.prayer-submission-success h2 {
+  margin: 0 0 12px;
+  color: #245b41;
+  font-size: 24px;
+}
+
+.prayer-submission-success p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #526b5d;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.prayer-submission-success .prayer-submit-btn {
+  margin-top: 25px;
+}
+
+/* ================================
+   Ministry Support Section
+================================ */
+
+.prayer-support-section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.prayer-support-intro {
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #e5eaf1;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(16, 43, 89, 0.055);
+}
+
+.prayer-support-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.prayer-support-heading h2 {
+  margin: 0;
+  color: #102b59;
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+.prayer-support-icon {
+  margin: 0;
+}
+
+.prayer-support-intro p {
+  margin: 0 0 15px;
+  color: #617086;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.prayer-support-intro strong {
+  display: block;
+  color: #174b83;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ================================
+   Bank Details Grid
+================================ */
+
+.prayer-bank-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.prayer-bank-card {
+  height: 100%;
+  box-sizing: border-box;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #e5eaf1;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(16, 43, 89, 0.055);
+}
+
+.prayer-bank-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-bottom: 18px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e9edf3;
+  color: #1e5792;
+}
+
+.prayer-bank-heading svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.prayer-bank-heading h3 {
+  margin: 0;
+  color: #102b59;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.prayer-bank-person h4 {
+  margin: 0 0 12px;
+  color: #174b83;
+  font-size: 15px;
+}
+
+.prayer-bank-person p {
+  margin: 6px 0;
+  color: #617086;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.prayer-bank-person p b {
+  color: #35465c;
+}
+
+/* ================================
+   Urgent Prayer Contact
+================================ */
+
+.prayer-contact-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #eaf2fc;
+  color: #174b83;
+}
+
+.prayer-contact-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.prayer-contact-note p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ================================
+   Tablet Responsive
+================================ */
+
+@media (max-width: 800px) {
+  .prayer-bank-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+}
+
+/* ================================
+   Mobile Responsive
+================================ */
+
+@media (max-width: 600px) {
+  .prayer-request-hero {
+    padding: 55px 0;
+  }
+
+  .prayer-request-section {
+    padding: 40px 0 55px;
+  }
+
+  .prayer-request-layout {
+    gap: 30px;
+  }
+
+  .prayer-form-card {
+    padding: 22px 17px;
+  }
+
+  .prayer-form-heading {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .prayer-form-heading h2 {
+    font-size: 17px;
+  }
+
+  .prayer-form-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .prayer-field-full {
+    grid-column: auto;
+  }
+
+  .prayer-submit-btn {
+    width: 100%;
+  }
+
+  .prayer-submission-success {
+    padding: 35px 18px;
+  }
+
+  .prayer-submission-success h2 {
+    font-size: 21px;
+  }
+
+  .prayer-support-intro {
+    padding: 22px 18px;
+  }
+
+  .prayer-support-heading {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .prayer-support-heading h2 {
+    font-size: 18px;
+  }
+
+  .prayer-bank-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .prayer-bank-card {
+    padding: 22px 18px;
+  }
+
+  .prayer-contact-note {
+    padding: 17px;
+  }
+}
+.prayer-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}

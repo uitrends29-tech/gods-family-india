@@ -1,0 +1,85 @@
+.ministry-hero {
+  padding: 85px 0;
+  text-align: center;
+  background: linear-gradient(135deg, #102d5e, #2456a6);
+  color: #fff;
+}
+
+.ministry-hero .ministry-eyebrow {
+  color: #f4cf79;
+}
+
+.ministry-hero h1 {
+  margin: 14px 0;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.25;
+}
+
+.ministry-hero p {
+  max-width: 780px;
+  margin: 0 auto;
+  color: #e4edff;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.ministry-content {
+  padding-top: 65px;
+  padding-bottom: 75px;
+}
+
+.ministry-intro {
+  max-width: 900px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.ministry-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  background: #eaf1fc;
+  color: #2456a6;
+}
+
+.ministry-intro h2,
+.ministry-section-heading h2 {
+  color: #173765;
+  font-size: clamp(25px, 3vw, 32px);
+  margin-bottom: 20px;
+}
+
+.ministry-intro p {
+  color: #5b6678;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 16px;
+}
+
+.ministry-eyebrow {
+  display: block;
+  color: #b58a36;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.ministry-section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+@media (max-width: 600px) {
+  .ministry-hero {
+    padding: 60px 0;
+  }
+
+  .ministry-content {
+    padding-top: 45px;
+    padding-bottom: 50px;
+  }
+}

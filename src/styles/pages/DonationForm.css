@@ -1,0 +1,679 @@
+.donation-form-page {
+  background: #f4f7fb;
+  min-height: 100vh;
+  padding-bottom: 70px;
+}
+
+/* HERO */
+
+.donation-hero {
+  background: linear-gradient(120deg, #0b1e41, #173d70);
+  padding: 75px 0;
+  color: #ffffff;
+  text-align: center;
+}
+
+.donation-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #d9b66e;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 14px;
+}
+
+.donation-hero h1 {
+  font-size: clamp(34px, 5vw, 48px);
+  margin: 0 0 12px;
+  font-weight: 700;
+}
+
+.donation-hero p {
+  color: #dce7f5;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* MAIN SECTION */
+
+.donation-form-section {
+  padding: 55px 0 0;
+}
+
+.donation-intro {
+  max-width: 900px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.donation-eyebrow {
+  display: block;
+  color: #376d9e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  margin-bottom: 10px;
+}
+
+.donation-intro h2 {
+  color: #0b1e41;
+  font-size: clamp(24px, 3vw, 32px);
+  line-height: 1.35;
+  margin: 0 0 18px;
+}
+
+.donation-intro p {
+  color: #59677a;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0 0 10px;
+}
+
+/* FORM */
+
+.donation-form {
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 8px 30px rgba(11, 30, 65, 0.05);
+}
+
+.donation-form-top {
+  margin-bottom: 28px;
+}
+
+.donation-form-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.donation-form-title-icon,
+.donation-section-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf4fb;
+  color: #376d9e;
+  border-radius: 10px;
+}
+
+.donation-form-title h2 {
+  color: #0b1e41;
+  font-size: 24px;
+  margin: 0;
+}
+
+.donation-form-top > p {
+  color: #59677a;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* COUNTRY SELECTOR */
+
+.donation-country-selector {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.donation-country-option {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 17px;
+  background: #f7f9fc;
+  border: 1px solid #e1e7ef;
+  border-radius: 10px;
+  color: #526174;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.donation-country-option > svg:first-child {
+  flex-shrink: 0;
+  color: #376d9e;
+}
+
+.donation-country-option span {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.donation-country-option strong {
+  color: #0b1e41;
+  font-size: 15px;
+}
+
+.donation-country-option small {
+  color: #718096;
+  font-size: 12px;
+}
+
+.donation-country-option.active {
+  background: #edf4fb;
+  border-color: #376d9e;
+}
+
+.donation-country-option.active > svg:last-child {
+  color: #376d9e;
+}
+
+/* FORM BLOCKS */
+
+.donation-form-block {
+  padding-top: 28px;
+  margin-top: 28px;
+  border-top: 1px solid #e9edf3;
+}
+
+.donation-form-block > h3 {
+  color: #0b1e41;
+  font-size: 19px;
+  margin: 0 0 22px;
+}
+
+.donation-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.donation-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.donation-field span {
+  color: #26364c;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.donation-field input,
+.donation-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #dce3ec;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  color: #26364c;
+  font-family: inherit;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.donation-field input {
+  height: 46px;
+}
+
+.donation-field textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.donation-field input:focus,
+.donation-field textarea:focus {
+  border-color: #376d9e;
+  box-shadow: 0 0 0 3px rgba(55, 109, 158, 0.1);
+}
+
+.donation-field input::placeholder,
+.donation-field textarea::placeholder {
+  color: #a0aaba;
+}
+
+.donation-field-full {
+  grid-column: 1 / -1;
+}
+
+/* DONATION OPTIONS */
+
+.donation-options-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.donation-options-heading h3 {
+  color: #0b1e41;
+  font-size: 19px;
+  margin: 0 0 6px;
+}
+
+.donation-options-heading p {
+  color: #718096;
+  font-size: 13px;
+  margin: 0;
+}
+
+.donation-selected-count {
+  background: #edf4fb;
+  color: #376d9e;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.donation-options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.donation-option {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 48px;
+  padding: 12px 14px;
+  background: #f7f9fc;
+  border: 1px solid #e5eaf2;
+  border-radius: 8px;
+  color: #35445a;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.donation-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.donation-custom-check {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: transparent;
+  border: 1px solid #b9c5d4;
+  border-radius: 5px;
+}
+
+.donation-custom-check svg {
+  width: 15px;
+  height: 15px;
+}
+
+.donation-option:has(input:checked) {
+  background: #edf4fb;
+  border-color: #376d9e;
+  color: #0b1e41;
+}
+
+.donation-option:has(input:checked) .donation-custom-check {
+  color: #ffffff;
+  background: #376d9e;
+  border-color: #376d9e;
+}
+
+/* PAYMENT NOTICE */
+
+.donation-payment-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 19px;
+  margin-top: 28px;
+  background: #eef6f1;
+  border: 1px solid #d8e9dd;
+  border-radius: 10px;
+  color: #376d0e;
+}
+
+.donation-payment-notice > svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.donation-payment-notice strong {
+  display: block;
+  color: #244e20;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.donation-payment-notice p {
+  color: #526b51;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* SUBMIT */
+
+.donation-submit-area {
+  display: flex;
+  justify-content: center;
+  padding-top: 30px;
+  margin-top: 28px;
+  border-top: 1px solid #e9edf3;
+}
+
+.donation-submit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 28px;
+  background: #0b1e41;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.donation-submit-button:hover {
+  background: #173d70;
+  transform: translateY(-2px);
+}
+
+/* ACKNOWLEDGEMENT */
+
+.donation-acknowledgement {
+  margin-top: 35px;
+  padding: 28px 30px;
+  background: #edf4fb;
+  border-left: 4px solid #376d9e;
+  border-radius: 12px;
+}
+
+.donation-acknowledgement h2 {
+  color: #0b1e41;
+  font-size: 21px;
+  margin: 0 0 12px;
+}
+
+.donation-acknowledgement p {
+  color: #526174;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* VERSES */
+
+.donation-verses {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.donation-verse-card {
+  padding: 23px;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 12px;
+}
+
+.donation-verse-card p {
+  color: #526174;
+  font-size: 14px;
+  line-height: 1.8;
+  font-style: italic;
+  margin: 0 0 12px;
+}
+
+.donation-verse-card strong {
+  color: #376d9e;
+  font-size: 13px;
+}
+
+/* SUPPORT SECTION */
+
+.donation-support-section {
+  margin-top: 35px;
+  padding: 35px;
+  text-align: center;
+  background: #0b1e41;
+  border-radius: 14px;
+}
+
+.donation-support-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #e1bd75;
+  margin-bottom: 15px;
+}
+
+.donation-support-section h2 {
+  color: #ffffff;
+  font-size: 23px;
+  margin: 0 0 17px;
+}
+
+.donation-support-section p {
+  max-width: 950px;
+  margin: 0 auto 18px;
+  color: #e0e8f3;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.donation-support-section > strong {
+  display: block;
+  color: #e1bd75;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* BANK DETAILS */
+
+.donation-bank-section {
+  margin-top: 45px;
+}
+
+.donation-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.donation-section-heading h2 {
+  color: #0b1e41;
+  font-size: 23px;
+  margin: 0;
+}
+
+.donation-bank-grid,
+.donation-western-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.donation-bank-card,
+.donation-western-card {
+  background: #ffffff;
+  padding: 24px;
+  border: 1px solid #e5eaf2;
+  border-radius: 12px;
+}
+
+.donation-bank-card h3 {
+  color: #0b1e41;
+  font-size: 17px;
+  margin: 0 0 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e9edf3;
+}
+
+.donation-bank-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f2f6;
+}
+
+.donation-bank-row:last-child {
+  border-bottom: none;
+}
+
+.donation-bank-row span {
+  color: #718096;
+  font-size: 12px;
+  flex: 0 0 35%;
+}
+
+.donation-bank-row strong {
+  color: #26364c;
+  font-size: 12px;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.donation-western-grid {
+  margin-top: 18px;
+}
+
+.donation-western-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #376d9e;
+  margin-bottom: 18px;
+}
+
+.donation-western-heading h3 {
+  color: #0b1e41;
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.donation-western-card > strong {
+  display: block;
+  color: #0b1e41;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.donation-western-card p {
+  color: #59677a;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 3px 0;
+}
+
+.donation-western-card p strong {
+  color: #26364c;
+}
+
+/* WORD DOCUMENT GRATITUDE */
+
+.donation-gratitude {
+  margin-top: 35px;
+  padding: 30px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 12px;
+}
+
+.donation-gratitude h2 {
+  color: #0b1e41;
+  font-size: 22px;
+  margin: 0 0 14px;
+}
+
+.donation-gratitude p {
+  color: #59677a;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 0 9px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .donation-hero {
+    padding: 55px 0;
+  }
+
+  .donation-form-section {
+    padding-top: 35px;
+  }
+
+  .donation-form {
+    padding: 22px;
+  }
+
+  .donation-country-selector,
+  .donation-fields-grid,
+  .donation-options-grid,
+  .donation-verses,
+  .donation-bank-grid,
+  .donation-western-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .donation-support-section {
+    padding: 27px 22px;
+  }
+
+  .donation-section-heading h2 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .donation-form {
+    padding: 17px;
+  }
+
+  .donation-options-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .donation-bank-card,
+  .donation-western-card {
+    padding: 19px;
+  }
+
+  .donation-bank-row {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .donation-bank-row strong {
+    text-align: left;
+  }
+
+  .donation-submit-button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,315 @@
+
+.literature-page {
+  color: #263449;
+  background: #fff;
+}
+
+.literature-hero {
+  padding: 85px 0 75px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, #0b1e41, #234d85);
+}
+
+.literature-eyebrow {
+  display: inline-block;
+  color: #f4c76b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 17px;
+}
+
+.literature-hero h1 {
+  color: #fff;
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.2;
+  margin: 0 0 18px;
+}
+
+.literature-hero-subtitle {
+  max-width: 780px;
+  margin: 0 auto;
+  color: #e3ecf8;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.literature-hero-line {
+  width: 75px;
+  height: 3px;
+  margin: 28px auto 20px;
+  background: #e5b95c;
+}
+
+.literature-hero-ministry {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.literature-intro-section,
+.literature-objectives-section,
+.literature-activities-section {
+  padding: 75px 0;
+}
+
+.literature-intro {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.literature-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #315f9c;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  margin-bottom: 18px;
+}
+
+.literature-intro h2,
+.literature-section-heading h2 {
+  color: #0b1e41;
+  font-size: clamp(27px, 3.5vw, 36px);
+  line-height: 1.3;
+  margin: 0 0 22px;
+}
+
+.literature-intro p,
+.literature-section-heading p,
+.literature-activity-content p {
+  color: #596779;
+  font-size: 15.5px;
+  line-height: 1.9;
+  margin: 0 0 17px;
+}
+
+.literature-objectives-section {
+  background: #f4f7fb;
+}
+
+.literature-section-heading {
+  max-width: 780px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.literature-objectives-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.literature-objective-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e5ebf3;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px rgba(11, 30, 65, 0.04);
+}
+
+.literature-objective-number {
+  flex: 0 0 39px;
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: #234d85;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.literature-objective-card p {
+  color: #435267;
+  font-size: 14.5px;
+  line-height: 1.75;
+  margin: 3px 0 0;
+}
+
+.literature-activities-list {
+  max-width: 950px;
+  margin: 0 auto;
+  display: grid;
+  gap: 20px;
+}
+
+.literature-activity-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 27px;
+  border: 1px solid #e5ebf3;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 7px 24px rgba(11, 30, 65, 0.05);
+}
+
+.literature-activity-icon {
+  flex: 0 0 55px;
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  color: #234d85;
+  background: #eaf1fa;
+  border-radius: 12px;
+}
+
+.literature-activity-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.literature-activity-number {
+  color: #b18434;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.literature-activity-content h3 {
+  color: #0b1e41;
+  font-size: 20px;
+  margin: 8px 0 13px;
+}
+
+.literature-activity-content p:last-child {
+  margin-bottom: 0;
+}
+
+.literature-prayer {
+  padding: 55px 0;
+  color: #fff;
+  background: #edf3fa;
+}
+
+.literature-prayer-heading {
+  text-align: center;
+}
+
+.literature-prayer-heading svg {
+  color: #315f9c;
+  margin-bottom: 12px;
+}
+
+.literature-prayer-heading h2 {
+  color: #0b1e41;
+  font-size: 27px;
+  margin: 0 0 10px;
+}
+
+.literature-prayer-heading p {
+  color: #596779;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.literature-prayer-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.literature-prayer-numbers a {
+  display: inline-block;
+  padding: 12px 19px;
+  color: #234d85;
+  background: #fff;
+  border: 1px solid #d9e4f1;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.literature-prayer-numbers a:hover {
+  color: #fff;
+  background: #234d85;
+}
+
+.literature-closing {
+  padding: 55px 0;
+  text-align: center;
+  color: #fff;
+  background: #0b1e41;
+}
+
+.literature-closing svg {
+  color: #e5b95c;
+  margin-bottom: 15px;
+}
+
+.literature-closing h2 {
+  color: #fff;
+  font-size: clamp(24px, 3vw, 32px);
+  margin: 0 0 12px;
+}
+
+.literature-closing p {
+  color: #e5b95c;
+  font-size: 17px;
+  margin: 0 0 15px;
+}
+
+.literature-closing span {
+  color: #d8e2f0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .literature-hero {
+    padding: 65px 0 55px;
+  }
+
+  .literature-intro-section,
+  .literature-objectives-section,
+  .literature-activities-section {
+    padding: 55px 0;
+  }
+
+  .literature-objectives-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .literature-activity-card {
+    padding: 21px;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .literature-activity-card {
+    flex-direction: column;
+  }
+
+  .literature-activity-content h3 {
+    font-size: 18px;
+  }
+
+  .literature-objective-card {
+    padding: 17px;
+  }
+
+  .literature-prayer-numbers {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .literature-prayer-numbers a {
+    text-align: center;
+  }
+}

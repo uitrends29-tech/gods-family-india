@@ -1,0 +1,199 @@
+
+.topbar {
+  background: #173b72;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.topbar-inner {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.topbar-message,
+.topbar-contact,
+.topbar-contact a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.topbar-message {
+  color: #e4edfa;
+}
+
+.topbar-divider {
+  color: #91b7ec;
+}
+
+.topbar-contact a {
+  color: #ffffff;
+  gap: 7px;
+}
+
+.topbar-contact a:hover {
+  color: #f2cf87;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #fff;
+}
+
+.header-inner {
+  min-height: 105px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: transparent;
+}
+
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.brand-name {
+  color: #173b72;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.brand-tagline {
+  color: #718096;
+  font-size: 12px;
+  letter-spacing: 0.3px;
+}
+
+.header-verse {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #2456a6;
+}
+
+.header-verse div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.header-verse strong {
+  color: #173b72;
+  font-size: 14px;
+}
+
+.header-verse span {
+  color: #718096;
+  font-size: 12px;
+}
+
+.header-prayer-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 20px;
+  border-radius: 4px;
+  background: #2456a6;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.25s ease;
+  box-shadow: 0 5px 15px rgba(36, 86, 166, 0.16);
+}
+
+.header-prayer-button:hover {
+  background: #173b72;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .header-verse {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .topbar-inner {
+    justify-content: center;
+    min-height: 34px;
+  }
+
+  .topbar-message {
+    font-size: 10px;
+    text-align: center;
+  }
+
+  .topbar-contact {
+    display: none;
+  }
+
+  .header-inner {
+    min-height: 82px;
+    gap: 8px;
+  }
+
+  .brand {
+    gap: 9px;
+  }
+
+  .brand-mark {
+    width: 43px;
+    height: 43px;
+  }
+
+  .brand-mark svg {
+    width: 25px;
+  }
+
+  .brand-name {
+    font-size: 16px;
+  }
+
+  .brand-tagline {
+    max-width: 190px;
+    font-size: 9px;
+  }
+
+  .header-prayer-button {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+  }
+
+  .header-prayer-button span {
+    display: none;
+  }
+}

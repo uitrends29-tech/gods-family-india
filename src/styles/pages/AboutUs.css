@@ -1,0 +1,367 @@
+
+/* PAGE BANNER */
+.about-banner {
+  padding: 75px 0 65px;
+  color: #fff;
+  background: linear-gradient(120deg, #173B72, #2456A6);
+}
+
+.about-banner > .container > span {
+  color: #E8D39B;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-banner h1 {
+  color: #fff;
+  font-size: clamp(34px, 5vw, 54px);
+  margin: 12px 0;
+}
+
+.about-banner p {
+  max-width: 750px;
+  color: #E5EDF9;
+  font-size: 17px;
+}
+
+.about-breadcrumb {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+.about-breadcrumb a {
+  color: #F0D99D;
+}
+
+.about-breadcrumb span:last-child {
+  color: #fff;
+}
+
+/* INTRODUCTION */
+.about-intro-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.about-intro-visual {
+  position: relative;
+  padding-bottom: 25px;
+  padding-right: 20px;
+}
+
+.about-intro-art {
+  min-height: 440px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(145deg, #173B72, #3B82C4);
+  border-radius: 10px;
+}
+
+.about-intro-art span {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.about-intro-art small {
+  color: #E8D39B;
+}
+
+.about-intro-caption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 17px 22px;
+  color: #173B72;
+  background: #D5A744;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+.about-eyebrow {
+  display: inline-block;
+  color: #B68A2D;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.about-intro-content h2,
+.about-service-grid h2 {
+  color: var(--heading);
+  font-size: clamp(30px, 3.5vw, 42px);
+  line-height: 1.25;
+  margin: 0 0 20px;
+}
+
+.about-intro-content p,
+.about-service-grid p {
+  line-height: 1.9;
+  color: var(--muted);
+  margin-bottom: 17px;
+}
+
+.about-intro-content .about-lead {
+  color: var(--primary);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+/* BUTTON */
+.about-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 22px;
+  margin-top: 15px;
+  border-radius: 5px;
+  color: #fff;
+  background: var(--primary);
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.about-button:hover {
+  color: #fff;
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* PURPOSE */
+.about-purpose {
+  padding: 75px 20px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(120deg, #173B72, #2456A6);
+}
+
+.about-purpose span {
+  color: #E8D39B;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-purpose h2 {
+  color: #fff;
+  font-size: clamp(27px, 4vw, 43px);
+  margin: 15px 0;
+}
+
+.about-purpose p {
+  color: #E5EDF9;
+  font-size: 17px;
+}
+
+/* COMMITMENTS */
+.about-commitments {
+  background: #F5F8FD;
+}
+
+.about-section-heading {
+  max-width: 760px;
+  text-align: center;
+  margin: 0 auto 40px;
+}
+
+.about-section-heading h2 {
+  color: var(--heading);
+  font-size: clamp(30px, 3.5vw, 42px);
+  margin: 0 0 12px;
+}
+
+.about-section-heading p {
+  color: var(--muted);
+}
+
+.about-commitment-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.about-commitment-card {
+  padding: 28px 23px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  box-shadow: 0 8px 25px rgba(23, 59, 114, 0.05);
+  transition: 0.25s ease;
+}
+
+.about-commitment-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(23, 59, 114, 0.1);
+}
+
+.about-commitment-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  color: var(--primary);
+  background: var(--primary-light);
+  border-radius: 50%;
+  margin-bottom: 18px;
+}
+
+.about-commitment-card h3 {
+  color: var(--heading);
+  font-size: 19px;
+}
+
+.about-commitment-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* PEOPLE WE SERVE */
+.about-service-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.about-service-list {
+  padding: 25px;
+  background: #F5F8FD;
+  border-radius: 9px;
+}
+
+.about-service-list div {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 5px;
+  color: var(--heading);
+  font-weight: 600;
+  border-bottom: 1px solid var(--border);
+}
+
+.about-service-list div:last-child {
+  border-bottom: 0;
+}
+
+.about-service-list svg {
+  flex-shrink: 0;
+  color: var(--primary);
+}
+
+/* FOUNDER PREVIEW */
+.about-founder-preview {
+  background: #F5F8FD;
+}
+
+.about-founder-box {
+  padding: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.about-founder-box h2 {
+  color: var(--heading);
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+.about-founder-box p {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* CALL TO ACTION */
+.about-cta {
+  padding: 75px 0;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(120deg, #173B72, #2456A6);
+}
+
+.about-cta h2 {
+  color: #fff;
+  font-size: clamp(30px, 4vw, 42px);
+  margin: 0 0 12px;
+}
+
+.about-cta p {
+  color: #E5EDF9;
+  font-size: 17px;
+}
+
+.about-button-light {
+  color: var(--primary-dark);
+  background: #fff;
+}
+
+.about-button-light:hover {
+  color: var(--primary-dark);
+  background: #F0D99D;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .about-commitment-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-intro-grid {
+    gap: 35px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-intro-grid,
+  .about-service-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-intro-art {
+    min-height: 330px;
+  }
+
+  .about-founder-box {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 28px;
+  }
+}
+
+@media (max-width: 520px) {
+  .about-commitment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-banner {
+    padding: 55px 0;
+  }
+
+  .about-intro-caption {
+    right: 0;
+    left: 15px;
+    text-align: center;
+  }
+
+  .about-button {
+    width: 100%;
+  }
+}

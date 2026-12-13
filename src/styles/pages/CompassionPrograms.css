@@ -1,0 +1,399 @@
+
+.cp-page {
+  color: #34445a;
+  background: #fff;
+}
+
+.cp-container {
+  width: min(90%, 1200px);
+  margin: 0 auto;
+}
+
+.cp-hero {
+  padding: 85px 20px;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(135deg, #102d57, #1d5790);
+}
+
+.cp-hero-content {
+  max-width: 850px;
+  margin: auto;
+}
+
+.cp-hero-label {
+  display: inline-block;
+  margin-bottom: 22px;
+  padding: 8px 16px;
+  color: #f2d18a;
+  /* border: 1px solid #8c794f;
+  border-radius: 30px; */
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.cp-hero-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 20px;
+  color: #f2d18a;
+  background: #ffffff18;
+  border-radius: 50%;
+}
+
+.cp-hero h1 {
+  margin: 0 0 16px;
+  color: #fff;
+  font-size: clamp(34px, 5vw, 52px);
+}
+
+.cp-hero p {
+  max-width: 760px;
+  margin: auto;
+  color: #e2edf8;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.cp-section {
+  padding: 75px 0;
+}
+
+.cp-soft-section,
+.cp-contact-section {
+  background: #f4f7fb;
+}
+
+.cp-intro {
+  display: grid;
+  grid-template-columns: 85px 1fr;
+  gap: 30px;
+}
+
+.cp-intro-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 85px;
+  height: 85px;
+  color: #1d5790;
+  background: #edf4fb;
+  border-radius: 20px;
+}
+
+.cp-eyebrow,
+.cp-section-heading > span {
+  color: #ad812e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.cp-intro h2,
+.cp-info-card h2,
+.cp-commitment h2 {
+  margin: 10px 0 20px;
+  color: #173d75;
+  font-size: 29px;
+}
+
+.cp-intro p,
+.cp-info-card p,
+.cp-commitment p {
+  margin: 0 0 16px;
+  color: #526174;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.cp-section-heading {
+  max-width: 760px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.cp-section-heading h2 {
+  margin: 10px 0;
+  color: #173d75;
+  font-size: clamp(27px, 4vw, 36px);
+}
+
+.cp-section-heading p {
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.cp-contact-section {
+  padding: 55px 0;
+}
+
+.cp-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.cp-contact-card {
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #e2eaf2;
+  border-radius: 13px;
+  box-shadow: 0 8px 25px #173d750d;
+}
+
+.cp-contact-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
+  color: #173d75;
+  font-size: 15px;
+}
+
+.cp-contact-card h3 svg {
+  flex-shrink: 0;
+  color: #1d5790;
+}
+
+.cp-contact-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cp-contact-numbers a {
+  padding: 9px 12px;
+  color: #1d5790;
+  background: #edf4fb;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cp-contact-numbers a:hover {
+  color: #fff;
+  background: #1d5790;
+}
+
+.cp-vision-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.cp-info-card {
+  padding: 32px;
+  background: #fff;
+  border: 1px solid #e2eaf2;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px #173d750a;
+}
+
+.cp-info-card > svg {
+  display: block;
+  margin-bottom: 20px;
+  color: #1d5790;
+}
+
+.cp-program-list {
+  display: grid;
+  gap: 20px;
+}
+
+.cp-program-card {
+  padding: 28px 30px;
+  background: #fff;
+  border: 1px solid #e2eaf2;
+  border-radius: 14px;
+  box-shadow: 0 7px 22px #173d7508;
+}
+
+.cp-program-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  margin-bottom: 15px;
+}
+
+.cp-program-heading > span {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  color: #fff;
+  background: #1d5790;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cp-program-heading h3 {
+  margin: 5px 0 0;
+  color: #173d75;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.cp-program-card > p {
+  margin: 0 0 18px;
+  color: #526174;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.cp-program-card h4 {
+  margin: 0 0 12px;
+  color: #173d75;
+  font-size: 15px;
+}
+
+.cp-program-card ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 25px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.cp-program-card li {
+  padding-left: 4px;
+  color: #526174;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.cp-program-card li::marker {
+  color: #b58a35;
+}
+
+.cp-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cp-verse-card {
+  position: relative;
+  padding: 27px;
+  background: #fff;
+  border: 1px solid #e2eaf2;
+  border-radius: 13px;
+}
+
+.cp-verse-card > svg {
+  margin-bottom: 15px;
+  color: #1d5790;
+}
+
+.cp-verse-card > span {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  color: #d9e3ee;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.cp-verse-card h3 {
+  margin: 0 0 12px;
+  color: #173d75;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.cp-verse-card p {
+  margin: 0;
+  color: #5b6879;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.9;
+}
+
+.cp-commitment {
+  max-width: 900px;
+  margin: auto;
+  padding: 42px;
+  text-align: center;
+  background: #f4f7fb;
+  border: 1px solid #e2eaf2;
+  border-radius: 18px;
+}
+
+.cp-commitment > svg {
+  margin-bottom: 18px;
+  color: #1d5790;
+}
+
+.cp-commitment h3 {
+  margin: 28px 0 12px;
+  color: #173d75;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.cp-commitment p {
+  max-width: 760px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (max-width: 750px) {
+  .cp-contact-grid,
+  .cp-vision-grid,
+  .cp-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-program-card ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .cp-hero {
+    padding: 65px 18px;
+  }
+
+  .cp-hero p {
+    font-size: 15px;
+  }
+
+  .cp-section {
+    padding: 55px 0;
+  }
+
+  .cp-intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .cp-intro-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .cp-intro h2,
+  .cp-info-card h2,
+  .cp-commitment h2 {
+    font-size: 25px;
+  }
+
+  .cp-info-card,
+  .cp-program-card,
+  .cp-verse-card,
+  .cp-commitment {
+    padding: 23px;
+  }
+
+  .cp-program-heading h3 {
+    font-size: 18px;
+  }
+}

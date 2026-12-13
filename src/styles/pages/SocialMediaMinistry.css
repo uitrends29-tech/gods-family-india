@@ -1,0 +1,409 @@
+
+.social-page {
+  color: #263449;
+  background: #fff;
+}
+
+.social-hero {
+  padding: 85px 0 75px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, #0b1e41, #234d85);
+}
+
+.social-eyebrow {
+  display: inline-block;
+  color: #f4c76b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 17px;
+}
+
+.social-hero h1 {
+  color: #fff;
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.2;
+  margin: 0 0 18px;
+}
+
+.social-hero-subtitle {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #e3ecf8;
+  font-size: 17px;
+  line-height: 1.7;
+  text-transform: uppercase;
+}
+
+.social-hero-line {
+  width: 75px;
+  height: 3px;
+  margin: 28px auto 20px;
+  background: #e5b95c;
+}
+
+.social-hero-ministry {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.social-intro-section,
+.social-objectives-section,
+.social-activities-section,
+.social-world-section,
+.social-scriptures-section {
+  padding: 75px 0;
+}
+
+.social-intro {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.social-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #315f9c;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.social-intro h2,
+.social-section-heading h2,
+.social-world-section h2 {
+  color: #0b1e41;
+  font-size: clamp(27px, 3.5vw, 36px);
+  line-height: 1.3;
+  margin: 0 0 22px;
+}
+
+.social-intro p,
+.social-section-heading p,
+.social-activity-content p,
+.social-world-section > .container > p {
+  color: #596779;
+  font-size: 15.5px;
+  line-height: 1.9;
+  margin: 0 0 17px;
+}
+
+.social-objectives-section {
+  background: #f4f7fb;
+}
+
+.social-section-heading {
+  max-width: 800px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.social-objectives-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.social-objective-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e5ebf3;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px rgba(11, 30, 65, 0.04);
+}
+
+.social-objective-number {
+  flex: 0 0 39px;
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: #234d85;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.social-objective-card p {
+  color: #435267;
+  font-size: 14.5px;
+  line-height: 1.75;
+  margin: 3px 0 0;
+}
+
+.social-activities-list {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  gap: 22px;
+}
+
+.social-activity-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 28px;
+  border: 1px solid #e5ebf3;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 7px 24px rgba(11, 30, 65, 0.05);
+}
+
+.social-activity-icon {
+  flex: 0 0 55px;
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  color: #234d85;
+  background: #eaf1fa;
+  border-radius: 12px;
+}
+
+.social-activity-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.social-activity-number {
+  color: #b18434;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.social-activity-content h3 {
+  color: #0b1e41;
+  font-size: 21px;
+  margin: 8px 0 15px;
+}
+
+.social-activity-content ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px 24px;
+  padding: 0;
+  margin: 18px 0 20px;
+  list-style: none;
+}
+
+.social-activity-content li {
+  position: relative;
+  padding-left: 22px;
+  color: #435267;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.social-activity-content li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #b18434;
+}
+
+.social-world-section {
+  background: #f4f7fb;
+}
+
+.social-world-section > .container {
+  max-width: 950px;
+}
+
+.social-world-section h2 {
+  margin-bottom: 22px;
+}
+
+.social-world-section blockquote {
+  margin: 32px 0 0;
+  padding: 25px 28px;
+  color: #0b1e41;
+  background: #fff;
+  border-left: 4px solid #d5a94e;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.9;
+  box-shadow: 0 5px 18px rgba(11, 30, 65, 0.04);
+}
+
+.social-prayer-section {
+  padding: 60px 0;
+  background: #edf3fa;
+}
+
+.social-prayer-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.social-prayer-numbers a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 19px;
+  color: #234d85;
+  background: #fff;
+  border: 1px solid #d9e4f1;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.social-prayer-numbers a:hover {
+  color: #fff;
+  background: #234d85;
+}
+
+.social-scriptures-section {
+  background: #fff;
+}
+
+.social-scriptures-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.social-scripture-card {
+  padding: 25px;
+  border: 1px solid #e5ebf3;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(11, 30, 65, 0.045);
+}
+
+.social-scripture-number {
+  color: #b18434;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.social-scripture-card h3 {
+  color: #0b1e41;
+  font-size: 17px;
+  margin: 10px 0 15px;
+}
+
+.social-scripture-card p {
+  color: #596779;
+  font-size: 14.5px;
+  line-height: 1.9;
+  white-space: pre-line;
+  margin: 0;
+}
+
+.social-closing {
+  padding: 55px 0;
+  text-align: center;
+  color: #fff;
+  background: #0b1e41;
+}
+
+.social-closing svg {
+  color: #e5b95c;
+  margin-bottom: 15px;
+}
+
+.social-closing h2 {
+  max-width: 850px;
+  margin: 0 auto 12px;
+  color: #fff;
+  font-size: clamp(24px, 3vw, 32px);
+  line-height: 1.4;
+}
+
+.social-closing p {
+  max-width: 750px;
+  margin: 0 auto 15px;
+  color: #e5b95c;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.social-closing span {
+  color: #d8e2f0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .social-hero {
+    padding: 65px 0 55px;
+  }
+
+  .social-intro-section,
+  .social-objectives-section,
+  .social-activities-section,
+  .social-world-section,
+  .social-scriptures-section {
+    padding: 55px 0;
+  }
+
+  .social-objectives-grid,
+  .social-scriptures-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .social-activity-card {
+    padding: 21px;
+    gap: 15px;
+  }
+
+  .social-activity-content ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .social-activity-card {
+    flex-direction: column;
+  }
+
+  .social-activity-content h3 {
+    font-size: 19px;
+  }
+
+  .social-objective-card {
+    padding: 17px;
+  }
+
+  .social-prayer-numbers {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .social-prayer-numbers a {
+    justify-content: center;
+  }
+
+  .social-world-section blockquote {
+    padding: 20px;
+    font-size: 14px;
+  }
+
+  .social-scripture-card {
+    padding: 20px;
+  }
+}

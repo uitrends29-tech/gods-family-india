@@ -1,0 +1,479 @@
+
+.mission-vision-page {
+  background: #f5f8fc;
+  color: #344054;
+  padding-bottom: 65px;
+}
+
+.mv-hero {
+  padding: 65px 0;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(120deg, #102b55, #1e4d83);
+}
+
+.mv-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #dcecff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.mv-hero h1 {
+  margin: 14px 0 10px;
+  font-size: clamp(32px, 5vw, 45px);
+}
+
+.mv-hero p {
+  color: #e2eaf4;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.mv-container {
+  padding-top: 45px;
+}
+
+.mv-section {
+  padding: 34px;
+  margin-bottom: 28px;
+  background: #fff;
+  border: 1px solid #e5eaf1;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(20, 48, 82, 0.045);
+}
+
+.mv-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.mv-section-icon {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #edf4fc;
+  color: #1d4e80;
+}
+
+.mv-section-icon svg {
+  width: 25px;
+  height: 25px;
+}
+
+.mv-section-label {
+  display: block;
+  margin-bottom: 5px;
+  color: #b17a27;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.mv-section-heading h2 {
+  margin: 0;
+  color: #173d6b;
+  font-size: clamp(19px, 3vw, 25px);
+  line-height: 1.35;
+}
+
+.mv-section > p {
+  margin: 0 0 17px;
+  color: #526174;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.mv-section > p:last-child {
+  margin-bottom: 0;
+}
+
+.mv-section-intro {
+  margin-bottom: 22px !important;
+}
+
+.mv-motto {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 28px;
+  padding: 23px;
+  border-left: 4px solid #c39445;
+  border-radius: 9px;
+  background: #f4f7fb;
+  color: #1d4e80;
+}
+
+.mv-motto > svg {
+  flex-shrink: 0;
+  color: #b17a27;
+}
+
+.mv-motto span {
+  display: block;
+  margin-bottom: 8px;
+  color: #a16c21;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.mv-motto h3 {
+  margin: 0;
+  color: #173d6b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.mv-contact {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin: 30px 0;
+  padding: 28px;
+  border-radius: 15px;
+  background: #173d6b;
+  color: #fff;
+}
+
+.mv-contact-icon {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #f3d59f;
+}
+
+.mv-contact .mv-section-label {
+  color: #f3d59f;
+}
+
+.mv-contact h2 {
+  margin: 5px 0 8px;
+  font-size: 22px;
+}
+
+.mv-contact-content > p {
+  margin: 0 0 17px;
+  color: #e0eaf5;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.mv-phone-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.mv-phone-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 7px;
+  color: #fff;
+  font-size: 13px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.mv-phone-list a:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.mv-subheading {
+  margin: 22px 0 17px;
+  color: #173d6b;
+  font-size: 17px;
+}
+
+/* Vision */
+.mv-vision-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.mv-vision-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 17px;
+  border: 1px solid #e5eaf1;
+  border-radius: 10px;
+  background: #fbfcfe;
+}
+
+.mv-vision-card > span {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: #edf4fc;
+  color: #1d4e80;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.mv-vision-card p {
+  margin: 3px 0 0;
+  color: #475467;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Mission */
+.mv-mission-list {
+  display: grid;
+  gap: 14px;
+}
+
+.mv-mission-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 20px;
+  border: 1px solid #e5eaf1;
+  border-radius: 11px;
+  background: #fbfcfe;
+}
+
+.mv-mission-letter {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: #173d6b;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.mv-mission-card h3 {
+  margin: 2px 0 7px;
+  color: #173d6b;
+  font-size: 16px;
+}
+
+.mv-mission-card p {
+  margin: 0;
+  color: #526174;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Bible verses */
+.mv-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.mv-verse-card {
+  position: relative;
+  padding: 23px;
+  border: 1px solid #e5eaf1;
+  border-radius: 11px;
+  background: #fbfcfe;
+}
+
+.mv-verse-number {
+  color: #c39445;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.mv-verse-card h3 {
+  margin: 10px 0;
+  color: #173d6b;
+  font-size: 15px;
+}
+
+.mv-verse-card p {
+  margin: 0;
+  color: #526174;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+/* Founder */
+.mv-founder {
+  padding: 38px 20px;
+  margin-top: 30px;
+  border-radius: 15px;
+  background: linear-gradient(120deg, #102b55, #1e4d83);
+  color: #fff;
+  text-align: center;
+}
+
+.mv-founder-icon {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: #f3d59f;
+}
+
+.mv-founder > span {
+  color: #dcecff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.mv-founder h2 {
+  margin: 8px 0;
+  font-size: 25px;
+}
+
+.mv-founder-divider {
+  width: 55px;
+  height: 2px;
+  margin: 18px auto;
+  background: #d5ad6c;
+}
+
+.mv-founder p {
+  margin: 0 0 5px;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.mv-founder strong {
+  color: #e2eaf4;
+  font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mv-hero {
+    padding: 48px 0;
+  }
+
+  .mv-container {
+    padding-top: 30px;
+  }
+
+  .mv-section {
+    padding: 25px;
+  }
+
+  .mv-vision-grid,
+  .mv-verses-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .mission-vision-page {
+    padding-bottom: 35px;
+  }
+
+  .mv-hero {
+    padding: 38px 15px;
+  }
+
+  .mv-hero p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .mv-section {
+    padding: 20px 16px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+  }
+
+  .mv-section-heading {
+    align-items: flex-start;
+    gap: 11px;
+    margin-bottom: 19px;
+  }
+
+  .mv-section-icon {
+    width: 43px;
+    height: 43px;
+  }
+
+  .mv-section-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .mv-section > p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .mv-motto {
+    gap: 10px;
+    padding: 17px 13px;
+  }
+
+  .mv-motto h3 {
+    font-size: 13px;
+  }
+
+  .mv-contact {
+    gap: 13px;
+    padding: 20px 15px;
+  }
+
+  .mv-contact-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .mv-contact h2 {
+    font-size: 19px;
+    line-height: 1.4;
+  }
+
+  .mv-phone-list {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .mv-phone-list a {
+    width: fit-content;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .mv-vision-card,
+  .mv-mission-card {
+    padding: 15px 12px;
+    gap: 11px;
+  }
+
+  .mv-verse-card {
+    padding: 19px;
+  }
+
+  .mv-founder {
+    padding: 30px 15px;
+  }
+}

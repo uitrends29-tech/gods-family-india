@@ -1,0 +1,274 @@
+
+.photo-gallery-page {
+  color: #263449;
+}
+
+.photo-gallery-hero {
+  padding: 80px 0;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(120deg, #102b55, #245a91);
+}
+
+.photo-gallery-hero span {
+  display: block;
+  margin-bottom: 13px;
+  color: #f2c879;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.photo-gallery-hero h1 {
+  margin: 0 0 15px;
+  font-size: clamp(36px, 5vw, 50px);
+}
+
+.photo-gallery-hero p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #e5edf7;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.photo-gallery-page .section-padding {
+  padding: 70px 0;
+}
+
+.photo-section-heading {
+  margin-bottom: 28px;
+}
+
+.photo-section-heading > span {
+  display: block;
+  margin-bottom: 10px;
+  color: #b88a38;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.photo-section-heading h2 {
+  margin: 0;
+  color: #15345e;
+  font-size: clamp(26px, 3vw, 35px);
+  font-weight: 700;
+}
+
+.photo-gallery-intro p,
+.photo-section-description {
+  margin: 0 0 15px;
+  color: #596779;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.photo-categories,
+.photo-purpose,
+.photo-privacy {
+  background: #f4f7fb;
+}
+
+.photo-category-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.photo-category-card {
+  position: relative;
+  padding: 26px;
+  border: 1px solid #e5eaf1;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.photo-category-number {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  color: #d5dce6;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.photo-category-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 18px;
+  border-radius: 9px;
+  background: #eaf1fb;
+  color: #245a91;
+}
+
+.photo-category-card h3 {
+  max-width: 90%;
+  margin: 0 0 10px;
+  color: #15345e;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.photo-category-card p {
+  margin: 0;
+  color: #647286;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.photo-purpose-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.photo-purpose-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 19px;
+  border: 1px solid #e5eaf1;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.photo-purpose-item span,
+.photo-album-item > span {
+  flex-shrink: 0;
+  color: #b18434;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.photo-purpose-item p {
+  margin: 0;
+  color: #596779;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.photo-album-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.photo-album-item {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  border-bottom: 1px solid #e5eaf1;
+}
+
+.photo-album-item h3 {
+  margin: 0 0 6px;
+  color: #15345e;
+  font-size: 16px;
+}
+
+.photo-album-item p {
+  margin: 0;
+  color: #647286;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.photo-album-note {
+  margin: 22px 0 0;
+  padding: 18px 20px;
+  border-radius: 8px;
+  background: #f4f7fb;
+  color: #526174;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.photo-privacy-card {
+  padding: 28px;
+  border-left: 4px solid #c49a4a;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.photo-privacy-card > svg {
+  margin-bottom: 12px;
+  color: #245a91;
+}
+
+.photo-privacy-card p {
+  margin: 0 0 14px;
+  color: #526174;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.photo-privacy-card ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.photo-privacy-card li {
+  padding: 5px 0;
+  color: #596779;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.photo-verses {
+  background: #fff;
+}
+
+.photo-verse-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.photo-verse-card {
+  padding: 23px;
+  border: 1px solid #e5eaf1;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.photo-verse-card h3 {
+  margin: 0 0 11px;
+  color: #b18434;
+  font-size: 17px;
+}
+
+.photo-verse-card p {
+  margin: 0;
+  color: #596779;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .photo-gallery-page .section-padding {
+    padding: 52px 0;
+  }
+
+  .photo-gallery-hero {
+    padding: 60px 0;
+  }
+
+  .photo-category-grid,
+  .photo-purpose-grid,
+  .photo-album-grid,
+  .photo-verse-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-category-card,
+  .photo-privacy-card {
+    padding: 22px;
+  }
+}

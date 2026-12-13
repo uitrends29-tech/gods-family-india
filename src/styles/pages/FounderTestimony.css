@@ -1,0 +1,458 @@
+
+.founder-testimony-page {
+  background: #f5f8fc;
+  color: #344054;
+  padding-bottom: 60px;
+}
+
+/* Hero */
+.ft-hero {
+  padding: 65px 0;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(120deg, #102b55, #1e4d83);
+}
+
+.ft-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #dcecff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.ft-hero h1 {
+  margin: 14px 0 9px;
+  font-size: clamp(32px, 5vw, 45px);
+}
+
+.ft-hero > .container > p {
+  margin: 0 0 8px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.ft-hero-subtitle {
+  color: #dcecff;
+  font-size: 14px;
+  font-style: italic;
+}
+
+/* Page container */
+.ft-container {
+  padding-top: 42px;
+}
+
+/* Introduction */
+.ft-introduction {
+  padding: 32px 25px;
+  margin-bottom: 25px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e5eaf1;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(20, 48, 82, 0.045);
+}
+
+.ft-intro-icon {
+  display: grid;
+  place-items: center;
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: #edf4fc;
+  color: #1d4e80;
+}
+
+.ft-introduction > span {
+  color: #b17a27;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.ft-introduction h2 {
+  color: #173d6b;
+  font-size: clamp(20px, 3vw, 26px);
+  margin: 9px 0;
+}
+
+.ft-introduction p {
+  margin: 0;
+  color: #667085;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+/* Main testimony */
+.ft-story {
+  padding: 35px;
+  background: #fff;
+  border: 1px solid #e5eaf1;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(20, 48, 82, 0.045);
+}
+
+.ft-story-heading,
+.ft-timeline-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e8edf4;
+  color: #1d4e80;
+}
+
+.ft-story-heading h2,
+.ft-timeline-heading h2 {
+  margin: 0;
+  color: #173d6b;
+  font-size: 21px;
+}
+
+.ft-story-section {
+  margin-bottom: 28px;
+}
+
+.ft-story-section:last-child {
+  margin-bottom: 0;
+}
+
+.ft-story-section > p {
+  margin: 0 0 19px;
+  color: #475467;
+  font-size: 15px;
+  line-height: 1.95;
+  text-align: left;
+}
+
+/* Scripture quotations */
+.ft-scripture {
+  margin: 25px 0 30px;
+  padding: 23px 25px;
+  border-left: 4px solid #c39445;
+  border-radius: 0 10px 10px 0;
+  background: #f4f7fb;
+}
+
+.ft-scripture-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #1d4e80;
+  margin-bottom: 12px;
+}
+
+.ft-scripture-heading strong {
+  font-size: 14px;
+}
+
+.ft-scripture > p {
+  margin: 0;
+  color: #475467;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.9;
+}
+
+/* Ministry timeline */
+.ft-timeline {
+  padding: 30px;
+  margin-top: 28px;
+  background: #fff;
+  border: 1px solid #e5eaf1;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(20, 48, 82, 0.045);
+}
+
+.ft-timeline-heading {
+  margin-bottom: 25px;
+}
+
+.ft-timeline-items {
+  display: grid;
+  gap: 18px;
+}
+
+.ft-timeline-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 18px;
+  border: 1px solid #e5eaf1;
+  border-radius: 11px;
+  background: #fbfcfe;
+}
+
+.ft-timeline-year {
+  display: grid;
+  place-items: center;
+  min-width: 65px;
+  height: 42px;
+  padding: 0 10px;
+  border-radius: 8px;
+  background: #173d6b;
+  color: #fff;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.ft-timeline-item h3 {
+  margin: 2px 0 7px;
+  color: #173d6b;
+  font-size: 16px;
+}
+
+.ft-timeline-item p {
+  margin: 0;
+  color: #526174;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Closing */
+.ft-closing {
+  padding: 38px 25px;
+  margin-top: 28px;
+  border-radius: 15px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(120deg, #102b55, #1e4d83);
+}
+
+.ft-closing > svg {
+  color: #f3d59f;
+  margin-bottom: 12px;
+}
+
+.ft-closing h2 {
+  margin: 0 0 10px;
+  font-size: 23px;
+}
+
+.ft-closing > p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #e2eaf4;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.ft-closing-divider {
+  width: 55px;
+  height: 2px;
+  margin: 22px auto;
+  background: #d5ad6c;
+}
+
+.ft-closing h3 {
+  margin: 0 0 6px;
+  font-size: 21px;
+}
+
+.ft-closing > span {
+  color: #e2eaf4;
+  font-size: 14px;
+  font-style: italic;
+}
+
+/* Prayer contact */
+.ft-contact {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 28px;
+  margin-top: 28px;
+  border-radius: 15px;
+  background: #fff;
+  border: 1px solid #e5eaf1;
+  box-shadow: 0 8px 25px rgba(20, 48, 82, 0.045);
+}
+
+.ft-contact-icon {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #edf4fc;
+  color: #1d4e80;
+}
+
+.ft-contact-content > span {
+  color: #b17a27;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.ft-contact h2 {
+  margin: 7px 0;
+  color: #173d6b;
+  font-size: 21px;
+}
+
+.ft-contact-content > p {
+  margin: 0 0 16px;
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ft-phone-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.ft-phone-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid #dce5f0;
+  border-radius: 8px;
+  color: #1d4e80;
+  font-size: 13px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.ft-phone-list a:hover {
+  background: #edf4fc;
+  border-color: #9cb5d1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ft-hero {
+    padding: 48px 0;
+  }
+
+  .ft-container {
+    padding-top: 30px;
+  }
+
+  .ft-story {
+    padding: 25px;
+  }
+
+  .ft-timeline {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 520px) {
+  .founder-testimony-page {
+    padding-bottom: 35px;
+  }
+
+  .ft-hero {
+    padding: 38px 15px;
+  }
+
+  .ft-hero > .container > p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .ft-container {
+    padding-top: 22px;
+  }
+
+  .ft-introduction {
+    padding: 25px 16px;
+  }
+
+  .ft-story {
+    padding: 20px 16px;
+  }
+
+  .ft-story-heading {
+    align-items: flex-start;
+  }
+
+  .ft-story-heading h2,
+  .ft-timeline-heading h2 {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .ft-story-section > p {
+    font-size: 14px;
+    line-height: 1.85;
+    margin-bottom: 16px;
+  }
+
+  .ft-scripture {
+    padding: 18px 15px;
+    margin: 20px 0 25px;
+  }
+
+  .ft-scripture > p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .ft-timeline {
+    padding: 20px 15px;
+  }
+
+  .ft-timeline-item {
+    gap: 12px;
+    padding: 14px 11px;
+  }
+
+  .ft-timeline-year {
+    min-width: 55px;
+    height: 38px;
+    font-size: 13px;
+  }
+
+  .ft-timeline-item h3 {
+    font-size: 14px;
+  }
+
+  .ft-timeline-item p {
+    font-size: 13px;
+  }
+
+  .ft-closing {
+    padding: 30px 17px;
+  }
+
+  .ft-closing h2 {
+    font-size: 20px;
+  }
+
+  .ft-contact {
+    gap: 13px;
+    padding: 20px 15px;
+  }
+
+  .ft-contact-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .ft-contact h2 {
+    font-size: 19px;
+  }
+
+  .ft-phone-list {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ft-phone-list a {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
