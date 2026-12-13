@@ -136,26 +136,26 @@ export default function MembershipForm({ onSubmitSuccess }) {
     );
   };
 
-  const handleSubmit = (event) => {
-    event.preventDefault();
+ const handleSubmit = (event) => {
+  event.preventDefault();
 
-    if (selectedOptions.length === 0) {
-      alert(
-        "Please select at least one Membership Subscription/Donation option.",
-      );
-      return;
-    }
+  if (selectedOptions.length === 0) {
+    alert(
+      "Please select at least one Membership Subscription/Donation option."
+    );
+    return;
+  }
 
-    const submissionData = {
-      residency: countryType,
-      ...formData,
-      selectedOptions,
-    };
-
-    console.log("Membership Form Submission:", submissionData);
-
-    onSubmitSuccess?.();
+  const submissionData = {
+    residency: countryType,
+    ...formData,
+    selectedOptions,
   };
+
+  console.log("Membership Form Submission:", submissionData);
+
+  onSubmitSuccess?.();
+};
 
   return (
     <form className="membership-form" onSubmit={handleSubmit}>
