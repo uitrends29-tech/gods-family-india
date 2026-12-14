@@ -1,5 +1,15 @@
+import { useState } from "react";
+import {
+  Video,
+  ShieldCheck,
+  PlayCircle,
+  Play,
+  Smartphone,
+  X,
+  ExternalLink,
+} from "lucide-react";
 
-import { Video, ShieldCheck, PlayCircle } from "lucide-react";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 import "../../styles/pages/VideoGallery.css";
 
 const videoCategories = [
@@ -135,6 +145,50 @@ const verses = [
 ];
 
 function VideoGallery() {
+  const [activeTab, setActiveTab] = useState("videos");
+const [activeCategory, setActiveCategory] = useState("all");
+const [selectedVideo, setSelectedVideo] = useState(null);
+const [visibleCount, setVisibleCount] = useState(12);
+
+const shortsCategoryId = "ownShortsIntroduction";
+
+const filteredCategories = youtubeVideoCategories.filter((category) =>
+  activeTab === "shorts"
+    ? category.id === shortsCategoryId
+    : category.id !== shortsCategoryId
+);
+
+const allVideos =
+  activeCategory === "all"
+    ? filteredCategories.flatMap((category) =>
+        category.videos.map((video) => ({
+          ...video,
+          categoryTitle: category.title,
+        }))
+      )
+    : (
+        filteredCategories.find(
+          (category) => category.id === activeCategory
+        )?.videos || []
+      ).map((video) => ({
+        ...video,
+        categoryTitle: filteredCategories.find(
+          (category) => category.id === activeCategory
+        ).title,
+      }));
+
+const visibleVideos = allVideos.slice(0, visibleCount);
+
+const changeTab = (tab) => {
+  setActiveTab(tab);
+  setActiveCategory("all");
+  setVisibleCount(12);
+};
+
+const changeCategory = (categoryId) => {
+  setActiveCategory(categoryId);
+  setVisibleCount(12);
+};
   return (
     <main className="video-gallery-page">
       <section className="video-gallery-hero">
@@ -304,6 +358,163 @@ function VideoGallery() {
           </p>
         </div>
       </section>
+
+
+<section className="video-library section-padding">
+  <div className="container">
+    <div className="video-section-heading">
+      <span>WATCH OUR MINISTRY</span>
+      <h2>Explore Our Videos</h2>
+      <p className="video-library-description">
+        Watch ministry activities, testimonies, introductions and
+        other videos from GOD'S FAMILY INDIA.
+      </p>
+    </div>
+
+    {/* Videos and Shorts tabs */}
+    <div className="video-library-tabs">
+      <button
+        className={activeTab === "videos" ? "active" : ""}
+        onClick={() => changeTab("videos")}
+      >
+        <Video size={18} />
+        Videos
+      </button>
+
+      <button
+        className={activeTab === "shorts" ? "active" : ""}
+        onClick={() => changeTab("shorts")}
+      >
+        <Smartphone size={18} />
+        Shorts
+      </button>
+    </div>
+
+    {/* Category filters */}
+    <div className="video-library-filters">
+      <button
+        className={activeCategory === "all" ? "active" : ""}
+        onClick={() => changeCategory("all")}
+      >
+        All {activeTab === "shorts" ? "Shorts" : "Videos"}
+      </button>
+
+      {filteredCategories.map((category) => (
+        <button
+          key={category.id}
+          className={
+            activeCategory === category.id ? "active" : ""
+          }
+          onClick={() => changeCategory(category.id)}
+        >
+          {category.title}
+        </button>
+      ))}
+    </div>
+
+    <div className="video-library-count">
+      Showing {visibleVideos.length} of {allVideos.length} videos
+    </div>
+
+    {/* Video cards */}
+    <div className="video-library-grid">
+      {visibleVideos.map((video, index) => (
+        <article
+          className="video-library-card"
+          key={`${video.id}-${index}`}
+        >
+          <button
+            className={`video-library-thumbnail ${
+              activeTab === "shorts" ? "short-thumbnail" : ""
+            }`}
+            onClick={() => setSelectedVideo(video)}
+            aria-label={`Play ${video.categoryTitle}`}
+          >
+            <img
+              src={`https://img.youtube.com/vi/${video.id}/hqdefault.jpg`}
+              alt={video.categoryTitle}
+              loading="lazy"
+            />
+
+            <span className="video-library-play">
+              <Play size={23} fill="currentColor" />
+            </span>
+          </button>
+
+          <div className="video-library-card-content">
+            <span className="video-library-category">
+              {video.categoryTitle}
+            </span>
+
+            {video.note && (
+              <span className="video-library-note">
+                {video.note}
+              </span>
+            )}
+
+            <a
+              href={video.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="video-library-link"
+            >
+              Watch on YouTube
+              <ExternalLink size={14} />
+            </a>
+          </div>
+        </article>
+      ))}
+    </div>
+
+    {allVideos.length === 0 && (
+      <p className="video-library-empty">
+        No videos available in this category.
+      </p>
+    )}
+
+    {/* Load more */}
+    {visibleCount < allVideos.length && (
+      <div className="video-library-load">
+        <button
+          onClick={() =>
+            setVisibleCount((count) => count + 12)
+          }
+        >
+          Load More Videos
+        </button>
+      </div>
+    )}
+  </div>
+</section>
+
+{/* Video player popup */}
+{selectedVideo && (
+  <div
+    className="video-library-modal"
+    onClick={() => setSelectedVideo(null)}
+  >
+    <div
+      className="video-library-modal-content"
+      onClick={(event) => event.stopPropagation()}
+    >
+      <button
+        className="video-library-close"
+        onClick={() => setSelectedVideo(null)}
+        aria-label="Close video"
+      >
+        <X size={25} />
+      </button>
+
+      <iframe
+        src={`https://www.youtube-nocookie.com/embed/${selectedVideo.id}?autoplay=1&rel=0`}
+        title="GOD'S FAMILY INDIA Video"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowFullScreen
+      />
+    </div>
+  </div>
+)}
+
 
       <section className="video-benefits section-padding">
         <div className="container">
