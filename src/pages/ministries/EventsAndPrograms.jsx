@@ -10,6 +10,7 @@ import {
   Church,
 } from "lucide-react";
 import "../../styles/pages/EventsAndPrograms.css";
+import BlindPeopleImages from "../../components/galleries/BlindPeopleImages";
 
 const contactNumbers = [
   "+918754054789",
@@ -292,6 +293,8 @@ export default function EventsAndPrograms() {
           </div>
         </div>
       </section>
+
+      <BlindPeopleImages />
 
       <section className="ep-contact-section">
         <div className="ep-container">

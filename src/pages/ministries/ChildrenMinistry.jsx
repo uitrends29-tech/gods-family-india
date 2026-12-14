@@ -9,6 +9,7 @@ import {
   School,
 } from "lucide-react";
 import "../../styles/pages/ChildrenMinistry.css";
+import PoorChildrenImages from "../../components/galleries/PoorChildrenImages";
 
 const contactNumbers = [
   "+918754054789",
@@ -357,6 +358,8 @@ export default function ChildrenMinistry() {
           </div>
         </div>
       </section>
+
+      <PoorChildrenImages/>
 
       <section className="cm-contact-section">
         <div className="cm-container">

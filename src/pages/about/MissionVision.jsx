@@ -14,6 +14,7 @@ import {
   Heart,
 } from "lucide-react";
 import "../../styles/pages/MissionVision.css";
+import CombinedMinistryImages from "../../components/galleries/CombinedMinistryImages";
 
 const visionPoints = [
   "The lost receive the message of salvation through Jesus Christ.",
@@ -341,6 +342,7 @@ export default function MissionVision() {
 
         <PrayerContact />
 
+          <CombinedMinistryImages />
         {/* Bible verses */}
         <section className="mv-section mv-bible-section">
           <div className="mv-section-heading">

@@ -2,6 +2,11 @@ import { Link } from "react-router-dom";
 import { Mail, MapPin, Phone, HeartHandshake } from "lucide-react";
 import "../../styles/layout/Footer.css";
 import logo from "../../assets/logo.png";
+import facebookIcon from "../../assets/facebook.png";
+import instagramIcon from "../../assets/instagram.png";
+import youtubeIcon from "../../assets/youtube.png";
+import xIcon from "../../assets/X_logo.png";
+import linkedInIcon from "../../assets/linkedIn.png";
 
 const prayerNumbers = [
   "+918754054789",
@@ -48,13 +53,48 @@ function Footer() {
           </p>
 
           <div className="footer-socials">
-            <a href="mailto:godsfamily2001@gmail.com" aria-label="Email">
-              <Mail size={19} />
+            <a
+              href="https://www.facebook.com/godsfamily2001"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
+              <img src={facebookIcon} alt="Facebook" />
             </a>
 
-            <Link to="/prayer-request" aria-label="Prayer request">
-              <HeartHandshake size={19} />
-            </Link>
+            <a
+              href="https://www.instagram.com/godfamilyindia.123/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
+              <img src={instagramIcon} alt="Instagram" />
+            </a>
+
+            <a
+              href="https://www.youtube.com/@GodFamilyIndia"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube"
+            >
+              <img src={youtubeIcon} alt="YouTube" />
+            </a>
+            <a
+              href="https://x.com/GODFamilyIndia"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X"
+            >
+              <img src={xIcon} alt="X" />
+            </a>
+            <a
+              href="https://www.linkedin.com/in/godsfamily/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X"
+            >
+              <img src={linkedInIcon} alt="LinkedIn" />
+            </a>
           </div>
         </div>
 

@@ -146,24 +146,29 @@
 
 .footer-socials {
   display: flex;
-  gap: 9px;
+  align-items: center;
+  gap: 8px;
   margin-top: 22px;
 }
 
 .footer-socials a {
-  width: 36px;
-  height: 36px;
-  display: grid;
-  place-items: center;
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  border-radius: 50%;
-  color: #ffffff;
-  transition: all 0.2s ease;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
 }
 
 .footer-socials a:hover {
-  background: #ffffff;
-  color: #173b72;
+  transform: translateY(-4px);
+}
+
+.footer-socials img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  display: block;
 }
 
 .footer-bottom {

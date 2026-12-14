@@ -1,6 +1,7 @@
 
 .photo-gallery-page {
   color: #263449;
+  background: #fff;
 }
 
 .photo-gallery-hero {
@@ -36,6 +37,8 @@
   padding: 70px 0;
 }
 
+/* Common Section Heading */
+
 .photo-section-heading {
   margin-bottom: 28px;
 }
@@ -54,6 +57,13 @@
   color: #15345e;
   font-size: clamp(26px, 3vw, 35px);
   font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Introduction */
+
+.photo-gallery-intro {
+  background: #fff;
 }
 
 .photo-gallery-intro p,
@@ -64,60 +74,16 @@
   line-height: 1.9;
 }
 
-.photo-categories,
-.photo-purpose,
-.photo-privacy {
+/* Photo Albums Section */
+
+.photo-albums {
   background: #f4f7fb;
 }
 
-.photo-category-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-}
+/* Purpose Section */
 
-.photo-category-card {
-  position: relative;
-  padding: 26px;
-  border: 1px solid #e5eaf1;
-  border-radius: 10px;
+.photo-purpose {
   background: #fff;
-}
-
-.photo-category-number {
-  position: absolute;
-  top: 20px;
-  right: 22px;
-  color: #d5dce6;
-  font-size: 24px;
-  font-weight: 700;
-}
-
-.photo-category-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 48px;
-  height: 48px;
-  margin-bottom: 18px;
-  border-radius: 9px;
-  background: #eaf1fb;
-  color: #245a91;
-}
-
-.photo-category-card h3 {
-  max-width: 90%;
-  margin: 0 0 10px;
-  color: #15345e;
-  font-size: 18px;
-  line-height: 1.5;
-}
-
-.photo-category-card p {
-  margin: 0;
-  color: #647286;
-  font-size: 14px;
-  line-height: 1.8;
 }
 
 .photo-purpose-grid {
@@ -137,8 +103,7 @@
   background: #fff;
 }
 
-.photo-purpose-item span,
-.photo-album-item > span {
+.photo-purpose-item span {
   flex-shrink: 0;
   color: #b18434;
   font-size: 13px;
@@ -152,76 +117,10 @@
   line-height: 1.7;
 }
 
-.photo-album-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px;
-  margin-top: 25px;
-}
-
-.photo-album-item {
-  display: flex;
-  gap: 16px;
-  padding: 20px;
-  border-bottom: 1px solid #e5eaf1;
-}
-
-.photo-album-item h3 {
-  margin: 0 0 6px;
-  color: #15345e;
-  font-size: 16px;
-}
-
-.photo-album-item p {
-  margin: 0;
-  color: #647286;
-  font-size: 14px;
-  line-height: 1.7;
-}
-
-.photo-album-note {
-  margin: 22px 0 0;
-  padding: 18px 20px;
-  border-radius: 8px;
-  background: #f4f7fb;
-  color: #526174;
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-.photo-privacy-card {
-  padding: 28px;
-  border-left: 4px solid #c49a4a;
-  border-radius: 8px;
-  background: #fff;
-}
-
-.photo-privacy-card > svg {
-  margin-bottom: 12px;
-  color: #245a91;
-}
-
-.photo-privacy-card p {
-  margin: 0 0 14px;
-  color: #526174;
-  font-size: 15px;
-  line-height: 1.8;
-}
-
-.photo-privacy-card ul {
-  margin: 0;
-  padding-left: 22px;
-}
-
-.photo-privacy-card li {
-  padding: 5px 0;
-  color: #596779;
-  font-size: 14px;
-  line-height: 1.8;
-}
+/* Bible Verses */
 
 .photo-verses {
-  background: #fff;
+  background: #f4f7fb;
 }
 
 .photo-verse-grid {
@@ -251,6 +150,8 @@
   line-height: 1.8;
 }
 
+/* Responsive */
+
 @media (max-width: 768px) {
   .photo-gallery-page .section-padding {
     padding: 52px 0;
@@ -260,15 +161,8 @@
     padding: 60px 0;
   }
 
-  .photo-category-grid,
   .photo-purpose-grid,
-  .photo-album-grid,
   .photo-verse-grid {
     grid-template-columns: 1fr;
-  }
-
-  .photo-category-card,
-  .photo-privacy-card {
-    padding: 22px;
   }
 }

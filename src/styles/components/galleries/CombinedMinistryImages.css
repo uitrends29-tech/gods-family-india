@@ -1,0 +1,142 @@
+
+.combined-ministry-slider {
+  position: relative;
+  width: 100%;
+  max-width: 1050px;
+  height: 480px;
+  margin: 35px auto;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #f4f7f9;
+}
+
+.combined-ministry-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.7s ease;
+}
+
+.combined-ministry-slide.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.combined-ministry-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.combined-ministry-overlay {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 65px 25px 45px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(
+    transparent,
+    rgba(5, 20, 45, 0.88)
+  );
+}
+
+.combined-ministry-overlay span {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.combined-ministry-overlay h2 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.combined-ministry-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  color: #0b1e41;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.combined-ministry-arrow:hover {
+  background: #fff;
+}
+
+.combined-ministry-arrow.prev {
+  left: 18px;
+}
+
+.combined-ministry-arrow.next {
+  right: 18px;
+}
+
+.combined-ministry-dots {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 2;
+}
+
+.combined-ministry-dots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+}
+
+.combined-ministry-dots button.active {
+  width: 23px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+@media (max-width: 768px) {
+  .combined-ministry-slider {
+    height: 350px;
+  }
+
+  .combined-ministry-overlay h2 {
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 480px) {
+  .combined-ministry-slider {
+    height: 260px;
+    border-radius: 10px;
+  }
+
+  .combined-ministry-overlay {
+    padding: 45px 15px 35px;
+  }
+
+  .combined-ministry-overlay h2 {
+    font-size: 18px;
+  }
+
+  .combined-ministry-arrow {
+    width: 34px;
+    height: 34px;
+  }
+}

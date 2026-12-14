@@ -16,6 +16,7 @@ import "../styles/pages/Home.css";
 import heroImage from "../assets/images/home/heroImage.png";
 import heroPrayer from "../assets/images/home/hero-prayer.png";
 import founderImage from "../assets/founder.png";
+import HomeImageSlider from "../components/HomeImageSlider";
 
 const ministries = [
   {
@@ -140,12 +141,12 @@ const ministryCommitments = [
 function Home() {
   const [activeVerse, setActiveVerse] = useState(0);
   useEffect(() => {
-  const timer = setInterval(() => {
-    setActiveVerse((current) => (current + 1) % bibleVerses.length);
-  }, 5000);
+    const timer = setInterval(() => {
+      setActiveVerse((current) => (current + 1) % bibleVerses.length);
+    }, 5000);
 
-  return () => clearInterval(timer);
-}, []);
+    return () => clearInterval(timer);
+  }, []);
 
   return (
     <main className="home-page">
@@ -633,13 +634,13 @@ function Home() {
       <section className="section home-founder">
         <div className="container">
           <div className="home-founder-profile">
-                <div className="home-founder-visual">
+            <div className="home-founder-visual">
               <img
                 src={founderImage}
                 alt="Pastor P. R. Pani - Founder Cum President"
                 className="home-founder-image"
               />
-            
+
               <div className="home-founder-label">Founder Cum President</div>
             </div>
 
@@ -832,6 +833,7 @@ function Home() {
         </div>
       </section>
 
+      <HomeImageSlider />
       {/* QUICK LINKS */}
       {/* <section className="section home-quick-links">
         <div className="container">

@@ -1,0 +1,135 @@
+
+.poor-children-slider {
+  position: relative;
+  width: 100%;
+  max-width: 1050px;
+  height: 480px;
+  margin: 35px auto;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #f4f7f9;
+}
+
+.poor-children-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.7s ease;
+}
+
+.poor-children-slide.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.poor-children-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.poor-children-overlay {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 55px 25px 35px;
+  color: #fff;
+  background: linear-gradient(
+    transparent,
+    rgba(5, 20, 45, 0.85)
+  );
+}
+
+.poor-children-overlay h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.poor-children-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  color: #0b1e41;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: background 0.3s ease;
+}
+
+.poor-children-arrow:hover {
+  background: #fff;
+}
+
+.poor-children-arrow.prev {
+  left: 18px;
+}
+
+.poor-children-arrow.next {
+  right: 18px;
+}
+
+.poor-children-dots {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 2;
+}
+
+.poor-children-dots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+}
+
+.poor-children-dots button.active {
+  width: 23px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+@media (max-width: 768px) {
+  .poor-children-slider {
+    height: 350px;
+  }
+
+  .poor-children-overlay h2 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .poor-children-slider {
+    height: 260px;
+    border-radius: 10px;
+  }
+
+  .poor-children-overlay {
+    padding: 40px 15px 30px;
+  }
+
+  .poor-children-overlay h2 {
+    font-size: 18px;
+  }
+
+  .poor-children-arrow {
+    width: 34px;
+    height: 34px;
+  }
+}

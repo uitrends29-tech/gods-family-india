@@ -8,6 +8,7 @@ import {
   Users,
 } from "lucide-react";
 import "../../styles/pages/CompassionPrograms.css";
+import CompassionImages from "../../components/galleries/CompassionImages";
 
 const contactNumbers = [
   "+918754054789",
@@ -348,6 +349,8 @@ export default function CompassionPrograms() {
           </div>
         </div>
       </section>
+
+      <CompassionImages/>
 
       <section className="cp-contact-section">
         <div className="cp-container">
