@@ -1,4 +1,3 @@
-
 import {
   HeartHandshake,
   Heart,
@@ -8,6 +7,7 @@ import {
   Phone,
 } from "lucide-react";
 import "../../styles/pages/LoveAndCompassion.css";
+import SEO from "../../components/common/SEO";
 
 const contactNumbers = [
   "+918754054789",
@@ -131,279 +131,287 @@ function SectionHeading({ eyebrow, title, description }) {
 
 function LoveAndCompassion() {
   return (
-    <main className="lac-page">
-      {/* Hero */}
-      <section className="lac-hero">
-        <div className="lac-hero-content">
-          <span className="lac-hero-label">LOVE AND COMPASSION</span>
-          <div className="lac-hero-icon">
-            <HeartHandshake size={34} />
-          </div>
-          <h1>Love and Compassion</h1>
-          <p>
-            Sharing the Infinite Love, Care, Mercy, and Compassion of Almighty
-            God with the Suffering, Needy, Rejected, and Neglected People of
-            Society
-          </p>
-        </div>
-      </section>
-
-      {/* Introduction */}
-      <section className="lac-section lac-intro-section">
-        <div className="lac-container">
-          <div className="lac-intro-layout">
-            <div className="lac-intro-icon">
-              <HandHeart size={54} />
+    <>
+      <SEO
+        title="Love and Compassion Ministry"
+        description="Explore the love and compassion ministry of GOD'S FAMILY INDIA, supporting children, families and people in need through compassionate outreach."
+        path="/love-and-compassion"
+      />
+      <main className="lac-page">
+        {/* Hero */}
+        <section className="lac-hero">
+          <div className="lac-hero-content">
+            <span className="lac-hero-label">LOVE AND COMPASSION</span>
+            <div className="lac-hero-icon">
+              <HeartHandshake size={34} />
             </div>
+            <h1>Love and Compassion</h1>
+            <p>
+              Sharing the Infinite Love, Care, Mercy, and Compassion of Almighty
+              God with the Suffering, Needy, Rejected, and Neglected People of
+              Society
+            </p>
+          </div>
+        </section>
 
-            <div className="lac-intro-content">
-              <span className="lac-eyebrow">OUR MINISTRY</span>
-              <h2>Love in Action, Compassion in Service</h2>
+        {/* Introduction */}
+        <section className="lac-section lac-intro-section">
+          <div className="lac-container">
+            <div className="lac-intro-layout">
+              <div className="lac-intro-icon">
+                <HandHeart size={54} />
+              </div>
 
-              <p>
-                This ministry is founded on the biblical truth that genuine
-                Christian faith must be demonstrated not only through words,
-                preaching, and prayer but also through practical acts of love,
-                kindness, mercy, generosity, and compassionate service.
-              </p>
+              <div className="lac-intro-content">
+                <span className="lac-eyebrow">OUR MINISTRY</span>
+                <h2>Love in Action, Compassion in Service</h2>
 
-              <p>
-                Love and compassion are fundamental expressions of the
-                Christian faith. The Holy Bible teaches us to love God and our
-                neighbours, care for those who are suffering, help the needy,
-                encourage the discouraged, and demonstrate kindness towards
-                people who are neglected, rejected, and deprived of proper care
-                and support.
-              </p>
+                <p>
+                  This ministry is founded on the biblical truth that genuine
+                  Christian faith must be demonstrated not only through words,
+                  preaching, and prayer but also through practical acts of love,
+                  kindness, mercy, generosity, and compassionate service.
+                </p>
+
+                <p>
+                  Love and compassion are fundamental expressions of the
+                  Christian faith. The Holy Bible teaches us to love God and our
+                  neighbours, care for those who are suffering, help the needy,
+                  encourage the discouraged, and demonstrate kindness towards
+                  people who are neglected, rejected, and deprived of proper
+                  care and support.
+                </p>
+
+                <p>
+                  At ONLINE PRAYER TOWER INDIA - GOD&apos;S FAMILY INDIA, we
+                  believe that serving God also means serving His people. Our
+                  desire is to demonstrate the love of Almighty God not only
+                  through preaching the Gospel and praying for people but also
+                  through practical care, kindness, support, and compassionate
+                  service.
+                </p>
+
+                <p>
+                  We desire to reach individuals and families who are suffering
+                  physically, emotionally, socially, spiritually, and
+                  economically. We especially have a concern for people who are
+                  vulnerable, neglected, rejected, or deprived of basic
+                  necessities and opportunities.
+                </p>
+
+                <p>
+                  Our special concern includes sick and suffering people, blind
+                  people, persons with physical disabilities, people affected by
+                  leprosy, beggars, destitute individuals, widows, orphans,
+                  fatherless children, children from extremely poor families,
+                  and poor and needy families.
+                </p>
+
+                <p>
+                  We also desire to encourage women and couples longing for the
+                  gift of a child and people who have been rejected or neglected
+                  by their families and society.
+                </p>
+
+                <p>
+                  Through our Compassion Programs and Children&apos;s Ministry,
+                  we seek to share God&apos;s love, care, kindness, mercy, and
+                  compassion with people and help them experience dignity, hope,
+                  encouragement, and a sense of belonging.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Contact */}
+        <section className="lac-section lac-contact-section">
+          <div className="lac-container">
+            <SectionHeading
+              eyebrow="GET IN TOUCH"
+              title="Charity Contact Information"
+            />
+            <div className="lac-contact-grid">
+              <ContactNumbers title="FOR CHARITY CONTACT NUMBER" />
+              <ContactNumbers title="FOR CHARITY MOBILE NUMBER" />
+            </div>
+          </div>
+        </section>
+
+        {/* Vision and Mission */}
+        <section className="lac-section lac-light-section">
+          <div className="lac-container">
+            <div className="lac-two-column">
+              <article className="lac-info-card">
+                <div className="lac-card-icon">
+                  <Heart size={27} />
+                </div>
+                <span className="lac-eyebrow">OUR VISION</span>
+                <h2>Our Vision</h2>
+                <p>
+                  Our vision is to demonstrate the infinite love and compassion
+                  of Almighty God by reaching suffering, poor, needy,
+                  vulnerable, rejected, and neglected people throughout India
+                  and beyond.
+                </p>
+                <p>
+                  We desire to see people who are suffering receive
+                  encouragement, families in difficulty receive compassionate
+                  support, vulnerable children receive educational
+                  opportunities, and neglected individuals experience love,
+                  dignity, hope, and care.
+                </p>
+              </article>
+
+              <article className="lac-info-card">
+                <div className="lac-card-icon">
+                  <HandHeart size={27} />
+                </div>
+                <span className="lac-eyebrow">OUR MISSION</span>
+                <h2>Our Mission</h2>
+                <p>
+                  Our mission is to serve God by serving His people, especially
+                  the poor, sick, blind, disabled, orphaned, widowed, rejected,
+                  neglected, and needy communities, through prayer,
+                  encouragement, practical assistance, educational support, and
+                  compassionate service.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        {/* Objectives */}
+        <section className="lac-section">
+          <div className="lac-container">
+            <SectionHeading
+              eyebrow="OUR PURPOSE"
+              title="Our Objectives"
+              description="Through our Love and Compassion Ministry, we seek:"
+            />
+
+            <div className="lac-number-grid">
+              {objectives.map((item, index) => (
+                <div className="lac-number-card" key={item}>
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                  <p>{item}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Special Concern */}
+        <section className="lac-section lac-light-section">
+          <div className="lac-container">
+            <SectionHeading
+              eyebrow="WHO WE SERVE"
+              title="Our Special Concern"
+              description="Our ministry desires to reach and encourage the following people and communities:"
+            />
+
+            <div className="lac-list-grid">
+              {specialConcern.map((item) => (
+                <div className="lac-list-item" key={item}>
+                  <Heart size={17} />
+                  <span>{item}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Activities */}
+        <section className="lac-section">
+          <div className="lac-container">
+            <SectionHeading
+              eyebrow="SERVING WITH LOVE"
+              title="Our Compassionate Activities"
+              description="Our compassionate activities may include:"
+            />
+
+            <div className="lac-activity-grid">
+              {activities.map((item, index) => (
+                <div className="lac-activity-card" key={item}>
+                  <div className="lac-activity-number">
+                    {String(index + 1).padStart(2, "0")}
+                  </div>
+                  <p>{item}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Compassion Contact */}
+        <section className="lac-section lac-contact-section">
+          <div className="lac-container">
+            <div className="lac-contact-grid">
+              <ContactNumbers title="FOR COMPASSION CONTACT NUMBER" />
+              <ContactNumbers title="FOR COMPASSION MOBILE NUMBER" />
+            </div>
+          </div>
+        </section>
+
+        {/* Biblical Foundation */}
+        <section className="lac-section lac-bible-section">
+          <div className="lac-container">
+            <SectionHeading
+              eyebrow="GOD'S WORD"
+              title="Our Biblical Foundation – KJV"
+            />
+
+            <div className="lac-bible-grid">
+              {bibleVerses.map((item, index) => (
+                <article className="lac-verse-card" key={item.reference}>
+                  <div className="lac-verse-icon">
+                    <BookOpen size={22} />
+                  </div>
+                  <span className="lac-verse-number">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <h3>{item.reference}</h3>
+                  <p>“{item.verse}”</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Commitment */}
+        <section className="lac-section lac-commitment-section">
+          <div className="lac-container">
+            <div className="lac-commitment-card">
+              <div className="lac-commitment-icon">
+                <HeartHandshake size={38} />
+              </div>
+              <span className="lac-eyebrow">OUR PROMISE</span>
+              <h2>Our Commitment</h2>
 
               <p>
                 At ONLINE PRAYER TOWER INDIA - GOD&apos;S FAMILY INDIA, we
-                believe that serving God also means serving His people. Our
-                desire is to demonstrate the love of Almighty God not only
-                through preaching the Gospel and praying for people but also
-                through practical care, kindness, support, and compassionate
-                service.
+                believe that every human being deserves dignity, kindness,
+                respect, and compassionate care.
               </p>
 
               <p>
-                We desire to reach individuals and families who are suffering
-                physically, emotionally, socially, spiritually, and
-                economically. We especially have a concern for people who are
-                vulnerable, neglected, rejected, or deprived of basic
-                necessities and opportunities.
+                We desire to reach people who are suffering, neglected,
+                rejected, and deprived of proper care and support. We believe
+                that even a small act of genuine kindness can bring
+                encouragement and hope to someone experiencing hardship.
               </p>
 
               <p>
-                Our special concern includes sick and suffering people, blind
-                people, persons with physical disabilities, people affected by
-                leprosy, beggars, destitute individuals, widows, orphans,
-                fatherless children, children from extremely poor families,
-                and poor and needy families.
-              </p>
-
-              <p>
-                We also desire to encourage women and couples longing for the
-                gift of a child and people who have been rejected or neglected
-                by their families and society.
-              </p>
-
-              <p>
-                Through our Compassion Programs and Children&apos;s Ministry,
-                we seek to share God&apos;s love, care, kindness, mercy, and
-                compassion with people and help them experience dignity, hope,
-                encouragement, and a sense of belonging.
+                We therefore encourage believers, churches, Christian
+                organisations, volunteers, and people of goodwill to join hands
+                in serving vulnerable communities and demonstrating the love of
+                Jesus Christ.
               </p>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Contact */}
-      <section className="lac-section lac-contact-section">
-        <div className="lac-container">
-          <SectionHeading
-            eyebrow="GET IN TOUCH"
-            title="Charity Contact Information"
-          />
-          <div className="lac-contact-grid">
-            <ContactNumbers title="FOR CHARITY CONTACT NUMBER" />
-            <ContactNumbers title="FOR CHARITY MOBILE NUMBER" />
-          </div>
-        </div>
-      </section>
-
-      {/* Vision and Mission */}
-      <section className="lac-section lac-light-section">
-        <div className="lac-container">
-          <div className="lac-two-column">
-            <article className="lac-info-card">
-              <div className="lac-card-icon">
-                <Heart size={27} />
-              </div>
-              <span className="lac-eyebrow">OUR VISION</span>
-              <h2>Our Vision</h2>
-              <p>
-                Our vision is to demonstrate the infinite love and compassion
-                of Almighty God by reaching suffering, poor, needy, vulnerable,
-                rejected, and neglected people throughout India and beyond.
-              </p>
-              <p>
-                We desire to see people who are suffering receive
-                encouragement, families in difficulty receive compassionate
-                support, vulnerable children receive educational opportunities,
-                and neglected individuals experience love, dignity, hope, and
-                care.
-              </p>
-            </article>
-
-            <article className="lac-info-card">
-              <div className="lac-card-icon">
-                <HandHeart size={27} />
-              </div>
-              <span className="lac-eyebrow">OUR MISSION</span>
-              <h2>Our Mission</h2>
-              <p>
-                Our mission is to serve God by serving His people, especially
-                the poor, sick, blind, disabled, orphaned, widowed, rejected,
-                neglected, and needy communities, through prayer,
-                encouragement, practical assistance, educational support, and
-                compassionate service.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      {/* Objectives */}
-      <section className="lac-section">
-        <div className="lac-container">
-          <SectionHeading
-            eyebrow="OUR PURPOSE"
-            title="Our Objectives"
-            description="Through our Love and Compassion Ministry, we seek:"
-          />
-
-          <div className="lac-number-grid">
-            {objectives.map((item, index) => (
-              <div className="lac-number-card" key={item}>
-                <span>{String(index + 1).padStart(2, "0")}</span>
-                <p>{item}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Special Concern */}
-      <section className="lac-section lac-light-section">
-        <div className="lac-container">
-          <SectionHeading
-            eyebrow="WHO WE SERVE"
-            title="Our Special Concern"
-            description="Our ministry desires to reach and encourage the following people and communities:"
-          />
-
-          <div className="lac-list-grid">
-            {specialConcern.map((item) => (
-              <div className="lac-list-item" key={item}>
-                <Heart size={17} />
-                <span>{item}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Activities */}
-      <section className="lac-section">
-        <div className="lac-container">
-          <SectionHeading
-            eyebrow="SERVING WITH LOVE"
-            title="Our Compassionate Activities"
-            description="Our compassionate activities may include:"
-          />
-
-          <div className="lac-activity-grid">
-            {activities.map((item, index) => (
-              <div className="lac-activity-card" key={item}>
-                <div className="lac-activity-number">
-                  {String(index + 1).padStart(2, "0")}
-                </div>
-                <p>{item}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Compassion Contact */}
-      <section className="lac-section lac-contact-section">
-        <div className="lac-container">
-          <div className="lac-contact-grid">
-            <ContactNumbers title="FOR COMPASSION CONTACT NUMBER" />
-            <ContactNumbers title="FOR COMPASSION MOBILE NUMBER" />
-          </div>
-        </div>
-      </section>
-
-      {/* Biblical Foundation */}
-      <section className="lac-section lac-bible-section">
-        <div className="lac-container">
-          <SectionHeading
-            eyebrow="GOD'S WORD"
-            title="Our Biblical Foundation – KJV"
-          />
-
-          <div className="lac-bible-grid">
-            {bibleVerses.map((item, index) => (
-              <article className="lac-verse-card" key={item.reference}>
-                <div className="lac-verse-icon">
-                  <BookOpen size={22} />
-                </div>
-                <span className="lac-verse-number">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <h3>{item.reference}</h3>
-                <p>“{item.verse}”</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Commitment */}
-      <section className="lac-section lac-commitment-section">
-        <div className="lac-container">
-          <div className="lac-commitment-card">
-            <div className="lac-commitment-icon">
-              <HeartHandshake size={38} />
-            </div>
-            <span className="lac-eyebrow">OUR PROMISE</span>
-            <h2>Our Commitment</h2>
-
-            <p>
-              At ONLINE PRAYER TOWER INDIA - GOD&apos;S FAMILY INDIA, we
-              believe that every human being deserves dignity, kindness,
-              respect, and compassionate care.
-            </p>
-
-            <p>
-              We desire to reach people who are suffering, neglected, rejected,
-              and deprived of proper care and support. We believe that even a
-              small act of genuine kindness can bring encouragement and hope
-              to someone experiencing hardship.
-            </p>
-
-            <p>
-              We therefore encourage believers, churches, Christian
-              organisations, volunteers, and people of goodwill to join hands
-              in serving vulnerable communities and demonstrating the love of
-              Jesus Christ.
-            </p>
-          </div>
-        </div>
-      </section>
-    </main>
+        </section>
+      </main>
+    </>
   );
 }
 

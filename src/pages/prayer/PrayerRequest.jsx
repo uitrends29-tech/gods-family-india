@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import "../../styles/pages/PrayerRequest.css";
 import emailjs from "@emailjs/browser";
+import SEO from "../../components/common/SEO";
 
 const initialForm = {
   fullName: "",
@@ -82,6 +83,13 @@ function PrayerRequest() {
   };
 
   return (
+    <>
+    <SEO
+        title="Prayer Request"
+        description="Submit your prayer request to GOD'S FAMILY INDIA - ONLINE PRAYER TOWER INDIA. Receive prayer support from our ministry."
+        path="/prayer-request"
+      />
+
     <main className="prayer-request-page">
       {/* Hero Section */}
       <section className="prayer-request-hero">
@@ -454,6 +462,7 @@ function PrayerRequest() {
         </div>
       </section>
     </main>
+    </>
   );
 }
 

@@ -17,6 +17,7 @@ import heroImage from "../assets/images/home/heroImage.png";
 import heroPrayer from "../assets/images/home/hero-prayer.png";
 import founderImage from "../assets/founder.png";
 import HomeImageSlider from "../components/HomeImageSlider";
+import SEO from "../components/common/SEO";
 
 const ministries = [
   {
@@ -149,6 +150,12 @@ function Home() {
   }, []);
 
   return (
+    <>
+    <SEO
+  title="Online Prayer Tower India"
+  description="Welcome to GOD'S FAMILY INDIA - ONLINE PRAYER TOWER INDIA. Join us in prayer, Gospel outreach, Christian ministry, worship and spreading God's love."
+  path="/"
+/>
     <main className="home-page">
       {/* HERO SECTION */}
       <section
@@ -857,6 +864,7 @@ function Home() {
         </div>
       </section> */}
     </main>
+    </>
   );
 }
 

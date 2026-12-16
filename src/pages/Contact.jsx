@@ -10,38 +10,46 @@ import {
 // import ContactForm from "../component/forms/ContactForm";
 import "../styles/pages/Contact.css";
 import ContactForm from "../components/forms/ContactForm";
+import SEO from "../components/common/SEO";
 
 function BankCard({ name, account, mobile }) {
   return (
-    <div className="bank-detail-card">
-      <h3>{name}</h3>
-      <div className="bank-detail-list">
-        <p>
-          <strong>Bank:</strong> State Bank of India
-        </p>
-        <p>
-          <strong>Account Number:</strong> {account}
-        </p>
-        <p>
-          <strong>IFSC:</strong> SBIN0013074
-        </p>
-        <p>
-          <strong>SWIFT Code:</strong> SBININBB473
-        </p>
-        <p>
-          <strong>Branch Code:</strong> 13074
-        </p>
-        <p>
-          <strong>MICR:</strong> 632002100
-        </p>
-        <p>
-          <strong>Branch:</strong> Katpadi Branch, Vellore, Tamil Nadu, India
-        </p>
-        <p>
-          <strong>Mobile:</strong> {mobile}
-        </p>
+    <>
+      <SEO
+        title="Contact God's Family India"
+        description="Contact GOD'S FAMILY INDIA - ONLINE PRAYER TOWER INDIA for ministry information, prayer support, enquiries and communication."
+        path="/contact"
+      />
+      <div className="bank-detail-card">
+        <h3>{name}</h3>
+        <div className="bank-detail-list">
+          <p>
+            <strong>Bank:</strong> State Bank of India
+          </p>
+          <p>
+            <strong>Account Number:</strong> {account}
+          </p>
+          <p>
+            <strong>IFSC:</strong> SBIN0013074
+          </p>
+          <p>
+            <strong>SWIFT Code:</strong> SBININBB473
+          </p>
+          <p>
+            <strong>Branch Code:</strong> 13074
+          </p>
+          <p>
+            <strong>MICR:</strong> 632002100
+          </p>
+          <p>
+            <strong>Branch:</strong> Katpadi Branch, Vellore, Tamil Nadu, India
+          </p>
+          <p>
+            <strong>Mobile:</strong> {mobile}
+          </p>
+        </div>
       </div>
-    </div>
+    </>
   );
 }
 
@@ -296,8 +304,12 @@ export default function Contact() {
                 <Globe size={24} />
               </div>
               <span className="donation-card-label">TRANSFER RECIPIENT 02</span>
-              <h3>Christadasi Pani <span className="transfer-relation">(W/O - Pranaya Ranjan Pani)</span></h3>
-              
+              <h3>
+                Christadasi Pani{" "}
+                <span className="transfer-relation">
+                  (W/O - Pranaya Ranjan Pani)
+                </span>
+              </h3>
 
               <div className="transfer-address">
                 <MapPin size={18} />
