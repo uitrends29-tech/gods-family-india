@@ -1,4 +1,3 @@
-
 import {
   Smartphone,
   Globe,
@@ -7,6 +6,9 @@ import {
   ArrowRightLeft,
 } from "lucide-react";
 import "../../styles/pages/OnlineDonation.css";
+import UpiQrPayment from "../../components/common/UpiQrPayment";
+import onlineDonationQr from "../../assets/online-donation-upi.jpeg";
+import onlineDonationQr2 from "../../assets/online-donation-upi-2.jpeg";
 
 const paymentMethods = [
   "Internet Banking",
@@ -59,18 +61,34 @@ function BankCard({ account }) {
       </div>
 
       <div className="od-card-body">
-        <p><strong>Name:</strong> {account.name}</p>
-        <p><strong>SBI A/C No.:</strong> {account.account}</p>
-        <p><strong>IFSC:</strong> SBIN0013074</p>
-        <p><strong>SWIFT Code:</strong> SBININBB473</p>
-        <p><strong>Branch Code:</strong> 13074</p>
-        <p><strong>MICR:</strong> 632002100</p>
-        <p><strong>CIF No.:</strong> 86955694425</p>
         <p>
-          <strong>Branch Name:</strong> Katpadi Branch, Vellore,
-          Tamil Nadu State, India.
+          <strong>Name:</strong> {account.name}
         </p>
-        <p><strong>Mobile No.:</strong> {account.mobile}</p>
+        <p>
+          <strong>SBI A/C No.:</strong> {account.account}
+        </p>
+        <p>
+          <strong>IFSC:</strong> SBIN0013074
+        </p>
+        <p>
+          <strong>SWIFT Code:</strong> SBININBB473
+        </p>
+        <p>
+          <strong>Branch Code:</strong> 13074
+        </p>
+        <p>
+          <strong>MICR:</strong> 632002100
+        </p>
+        <p>
+          <strong>CIF No.:</strong> 86955694425
+        </p>
+        <p>
+          <strong>Branch Name:</strong> Katpadi Branch, Vellore, Tamil Nadu
+          State, India.
+        </p>
+        <p>
+          <strong>Mobile No.:</strong> {account.mobile}
+        </p>
       </div>
     </article>
   );
@@ -85,16 +103,22 @@ function MoneyTransferCard({ details }) {
       </div>
 
       <div className="od-card-body">
-        <p><strong>Name:</strong> {details.name}</p>
+        <p>
+          <strong>Name:</strong> {details.name}
+        </p>
 
         {details.spouse && (
-          <p><strong>W/O:</strong> {details.spouse}</p>
+          <p>
+            <strong>W/O:</strong> {details.spouse}
+          </p>
         )}
 
         <p>No. 18, 3rd Main Road Bharathinagar</p>
         <p>3rd Cross, Dharapadavedu, Katpadi,</p>
         <p>Vellore-632007, Tamil Nadu State, India.</p>
-        <p><strong>Mobile No.:</strong> {details.mobile}</p>
+        <p>
+          <strong>Mobile No.:</strong> {details.mobile}
+        </p>
       </div>
     </article>
   );
@@ -147,15 +171,14 @@ export default function OnlineDonation() {
           </div>
 
           <p>
-            ONLINE PRAYER TOWER INDIA - GOD'S FAMILY INDIA welcomes
-            voluntary support through appropriate and lawful electronic
-            payment methods.
+            ONLINE PRAYER TOWER INDIA - GOD'S FAMILY INDIA welcomes voluntary
+            support through appropriate and lawful electronic payment methods.
           </p>
 
           <p>
-            Online banking and mobile banking provide convenient ways
-            for supporters to contribute to ministry activities without
-            visiting a bank or sending physical payment instruments.
+            Online banking and mobile banking provide convenient ways for
+            supporters to contribute to ministry activities without visiting a
+            bank or sending physical payment instruments.
           </p>
         </section>
 
@@ -180,6 +203,36 @@ export default function OnlineDonation() {
           </div>
         </section>
 
+        <section className="od-upi-section">
+          <div className="od-section-heading">
+            <span className="od-eyebrow">QUICK PAYMENT</span>
+            <h2>2. Donate Through UPI QR Code</h2>
+            <p>
+              Scan the QR code using any UPI-enabled payment application to make
+              your contribution.
+            </p>
+          </div>
+
+          <UpiQrPayment
+            accounts={[
+              {
+                id: "online-prayer-tower-upi",
+                title: "ONLINE PRAYER TOWER INDIA",
+                image: onlineDonationQr,
+                upiId: "godsfamily2000-1@oksbi",
+                mobileNumber: "8754054789",
+              },
+              {
+                id: "other-payment-qr",
+                title: "GOD'S FAMILY INDIA",
+                image: onlineDonationQr2,
+                upiId: "godsfamily2000-1@oksbi",
+                mobileNumber: "9677486631",
+              },
+            ]}
+          />
+
+        </section>
         <section className="od-bank-section">
           <div className="od-section-heading">
             <span className="od-eyebrow">BANKING INFORMATION</span>

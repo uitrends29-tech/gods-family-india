@@ -1,0 +1,90 @@
+
+.upi-qr-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 28px;
+}
+
+.upi-qr-card {
+  background: #fff;
+  border: 1px solid #e5eaf1;
+  border-radius: 18px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(15, 35, 65, 0.06);
+}
+
+.upi-qr-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: #2c53a1;
+}
+
+.upi-qr-heading h3 {
+  font-size: 19px;
+  margin: 0;
+}
+
+.upi-qr-image {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+.upi-qr-detail {
+  margin: 12px 0 0;
+  color: #334155;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.upi-qr-instruction {
+  color: #64748b;
+  font-size: 14px;
+  margin: 15px 0 0;
+}
+
+.upi-qr-placeholder {
+  max-width: 360px;
+  min-height: 360px;
+  margin: 0 auto;
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: #64748b;
+  background: #f8fafc;
+}
+
+.upi-qr-placeholder p {
+  font-weight: 600;
+  margin: 0;
+}
+
+.upi-qr-placeholder span {
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .upi-qr-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .upi-qr-card {
+    padding: 18px;
+  }
+
+  .upi-qr-placeholder {
+    min-height: 300px;
+  }
+}

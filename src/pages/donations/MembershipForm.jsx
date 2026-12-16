@@ -720,6 +720,8 @@ export default function MembershipForm({ onSubmitSuccess }) {
         )}
       </section>
 
+     
+
       {/* Payment information */}
       <section className="membership-payment-section">
         <div className="membership-payment-banner">
@@ -769,6 +771,8 @@ export default function MembershipForm({ onSubmitSuccess }) {
           {successMessage}
         </p>
       )}
+
+      
     </form>
   );
 }

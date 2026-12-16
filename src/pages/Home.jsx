@@ -11,6 +11,11 @@ import {
   Mail,
 } from "lucide-react";
 import { useEffect, useState } from "react";
+import UpiQrPayment from "../components/common/UpiQrPayment";
+import onlineDonationQr from "../assets/online-donation-upi.jpeg";
+import onlineDonationQr2 from "../assets/online-donation-upi-2.jpeg";
+
+
 
 import "../styles/pages/Home.css";
 import heroImage from "../assets/images/home/heroImage.png";
@@ -837,8 +842,29 @@ function Home() {
               </Link>
             </article>
           </div>
+           <UpiQrPayment
+                            accounts={[
+                              {
+                                id: "online-prayer-tower-upi",
+                                title: "ONLINE PRAYER TOWER INDIA",
+                                image: onlineDonationQr,
+                                upiId: "godsfamily2000-1@oksbi",
+                                mobileNumber: "8754054789",
+                              },
+                              {
+                                id: "other-payment-qr",
+                                title: "GOD'S FAMILY INDIA",
+                                image: onlineDonationQr2,
+                                upiId: "godsfamily2000-1@oksbi",
+                                mobileNumber: "9677486631",
+                              },
+                            ]}
+                          />
         </div>
+        
       </section>
+
+      
 
       <HomeImageSlider />
       {/* QUICK LINKS */}

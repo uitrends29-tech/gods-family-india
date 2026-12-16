@@ -3,6 +3,10 @@ import { HeartHandshake } from "lucide-react";
 import MembershipForm from "./donations/MembershipForm";
 import MembershipAdditionalContent from "./donations/MembershipAdditionalContent";
 import "../styles/pages/Membership.css";
+import UpiQrPayment from "../components/common/UpiQrPayment";
+import onlineDonationQr from "../assets/online-donation-upi.jpeg";
+import onlineDonationQr2 from "../assets/online-donation-upi-2.jpeg";
+
 
 export default function Membership() {
   const handleSuccess = () => {
@@ -40,7 +44,24 @@ export default function Membership() {
           </div>
 
           <MembershipForm onSubmitSuccess={handleSuccess} />
-
+           <UpiQrPayment
+                  accounts={[
+                    {
+                      id: "online-prayer-tower-upi",
+                      title: "ONLINE PRAYER TOWER INDIA",
+                      image: onlineDonationQr,
+                      upiId: "godsfamily2000-1@oksbi",
+                      mobileNumber: "8754054789",
+                    },
+                    {
+                      id: "other-payment-qr",
+                      title: "GOD'S FAMILY INDIA",
+                      image: onlineDonationQr2,
+                      upiId: "godsfamily2000-1@oksbi",
+                      mobileNumber: "9677486631",
+                    },
+                  ]}
+                />
           <MembershipAdditionalContent />
 
           <section className="membership-verses">
