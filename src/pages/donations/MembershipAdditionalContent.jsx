@@ -81,7 +81,7 @@ function MembershipAdditionalContent() {
       </section>
 
       {/* ACKNOWLEDGEMENT */}
-      <section className="membership-acknowledgement">
+      {/* <section className="membership-acknowledgement">
         <h2>Acknowledgement</h2>
 
         <p>
@@ -89,7 +89,7 @@ function MembershipAdditionalContent() {
           request. May the Almighty GOD be with you always and bless you more.
           Amen
         </p>
-      </section>
+      </section> */}
 
       {/* BIBLE VERSES */}
       <section className="membership-verses">

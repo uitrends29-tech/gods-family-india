@@ -497,3 +497,190 @@
   opacity: 0.7;
   cursor: not-allowed;
 }
+
+/* English / Hindi language selector */
+.prayer-language-switch {
+  display: flex;
+  gap: 10px;
+  margin: 22px 0;
+}
+
+.prayer-language-switch button {
+  padding: 10px 24px;
+  border: 1px solid #2c53a1;
+  border-radius: 8px;
+  background: #fff;
+  color: #2c53a1;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.prayer-language-switch button.active {
+  background: #2c53a1;
+  color: #fff;
+}
+
+.prayer-form-intro {
+  margin-bottom: 22px;
+  line-height: 1.7;
+}
+
+.prayer-field-error {
+  display: block;
+  margin-top: 6px;
+  color: #dc2626;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.prayer-field input[aria-invalid="true"],
+.prayer-field textarea[aria-invalid="true"],
+.prayer-field select[aria-invalid="true"] {
+  border-color: #dc2626;
+}
+
+.prayer-submit-error {
+  color: #dc2626;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.prayer-scripture {
+  margin: 18px 0;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+/* ================================
+   Donation Checkbox Options
+================================ */
+
+.prayer-donation-hint {
+  margin: 0 0 5px;
+  color: #718096;
+  font-size: 13px;
+}
+
+.prayer-donation-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.prayer-donation-option {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 48px;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #d8e0eb;
+  border-radius: 8px;
+  background: #fff;
+  color: #26364d;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.prayer-donation-option:hover {
+  border-color: #3478bd;
+  background: #f5f9ff;
+}
+
+.prayer-donation-option input {
+  width: 17px;
+  height: 17px;
+  min-height: auto;
+  flex-shrink: 0;
+  margin: 0;
+  accent-color: #1d4e80;
+  cursor: pointer;
+}
+
+.prayer-donation-option:has(input:checked) {
+  border-color: #1d4e80;
+  background: #edf4fc;
+}
+
+.prayer-donation-option span {
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .prayer-donation-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================================
+   English / Hindi Language Selector
+================================ */
+
+.prayer-language-selector {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin: 22px 0;
+}
+
+.prayer-language-option {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 17px;
+  background: #f7f9fc;
+  border: 1px solid #e1e7ef;
+  border-radius: 10px;
+  color: #526174;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.prayer-language-option > svg:first-child {
+  flex-shrink: 0;
+  color: #376d9e;
+}
+
+.prayer-language-option span {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.prayer-language-option strong {
+  color: #0b1e41;
+  font-size: 15px;
+}
+
+.prayer-language-option small {
+  color: #718096;
+  font-size: 12px;
+}
+
+.prayer-language-option.active {
+  background: #edf4fb;
+  border-color: #376d9e;
+}
+
+.prayer-language-option.active > svg:last-child {
+  color: #376d9e;
+}
+
+@media (max-width: 600px) {
+  .prayer-language-selector {
+    grid-template-columns: 1fr;
+  }
+}
+.prayer-acknowledgement {
+  margin-top: 20px;
+  padding: 0;
+  color: #276738;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.8;
+  text-align: center;
+}

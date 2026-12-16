@@ -164,49 +164,92 @@ function DonationForm() {
   const [countryType, setCountryType] = useState("india");
   const [formData, setFormData] = useState(initialForm);
   const [selectedOptions, setSelectedOptions] = useState([]);
+  const [successMessage, setSuccessMessage] = useState("");
+  const [isSending, setIsSending] = useState(false);
+  const [submitError, setSubmitError] = useState("");
 
   const options =
     countryType === "india" ? indianOptions : internationalOptions;
 
   const handleCountryChange = (type) => {
     setCountryType(type);
-    setFormData(initialForm);
+    setFormData({ ...initialForm });
     setSelectedOptions([]);
+    setSuccessMessage("");
+    setSubmitError("");
   };
 
   const handleChange = (event) => {
     const { name, value } = event.target;
+
     setFormData((previous) => ({
       ...previous,
       [name]: value,
     }));
+
+    setSuccessMessage("");
+    setSubmitError("");
   };
 
   const handleOptionChange = (option) => {
     setSelectedOptions((previous) =>
       previous.includes(option)
         ? previous.filter((item) => item !== option)
-        : [...previous, option]
+        : [...previous, option],
     );
   };
 
-  const handleSubmit = (event) => {
+  const handleSubmit = async (event) => {
     event.preventDefault();
 
     if (selectedOptions.length === 0) {
-      alert("Please select at least one donation option.");
+      setSubmitError("Please select at least one donation option.");
       return;
     }
 
-    console.log("Donation Form Submission:", {
-      countryType,
-      ...formData,
-      selectedOptions,
-    });
+    setIsSending(true);
+    setSubmitError("");
+    setSuccessMessage("");
 
-    alert(
-      "Thank you for your willingness to support God's Family Ministry. Your form details have been collected in this demo."
-    );
+    try {
+      const response = await fetch("/send-email.php", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          formType: "donation",
+          countryType,
+          ...formData,
+          selectedOptions,
+        }),
+      });
+
+      const result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(
+          result.message || "Unable to submit your donation form.",
+        );
+      }
+
+      // Clear the form after successful submission
+      setFormData({ ...initialForm });
+      setSelectedOptions([]);
+
+      // Show acknowledgement without hiding the form
+      setSuccessMessage(
+        "Thank you very much for your Subscription/Donation and prayer request. May the Almighty GOD be with you always and bless you more. Amen",
+      );
+    } catch (error) {
+      console.error("Donation form submission error:", error);
+      setSubmitError(
+        error.message ||
+          "Unable to submit your donation form. Please try again.",
+      );
+    } finally {
+      setIsSending(false);
+    }
   };
 
   return (
@@ -219,9 +262,7 @@ function DonationForm() {
             DONATIONS
           </span>
           <h1>Donation Form</h1>
-          <p>
-            Your Voluntary Contribution Can Help Support the Work of God
-          </p>
+          <p>Your Voluntary Contribution Can Help Support the Work of God</p>
         </div>
       </section>
 
@@ -230,7 +271,9 @@ function DonationForm() {
           {/* INTRODUCTION */}
           <div className="donation-intro">
             <span className="donation-eyebrow">SUPPORT OUR MINISTRY</span>
-            <h2>Your Voluntary Contribution Can Help Support the Work of God</h2>
+            <h2>
+              Your Voluntary Contribution Can Help Support the Work of God
+            </h2>
 
             <p>
               Thank you for considering a voluntary donation to ONLINE PRAYER
@@ -238,9 +281,9 @@ function DonationForm() {
             </p>
 
             <p>
-              We appreciate your willingness to partner with us in prayer and
-              in the work of Gospel proclamation, spiritual encouragement, and
-              love and compassion.
+              We appreciate your willingness to partner with us in prayer and in
+              the work of Gospel proclamation, spiritual encouragement, and love
+              and compassion.
             </p>
 
             <p>
@@ -264,8 +307,8 @@ function DonationForm() {
 
               <p>
                 To Become A Member of GOD'S FAMILY (The Universal Family) Right
-                Now Kindly Fill This Online Membership Form and Submit; and
-                Get Life Time Prayer Support.
+                Now Kindly Fill This Online Membership Form and Submit; and Get
+                Life Time Prayer Support.
               </p>
             </div>
 
@@ -298,9 +341,7 @@ function DonationForm() {
                   <strong>People Abroad</strong>
                   <small>Donation Form USD</small>
                 </span>
-                {countryType === "international" && (
-                  <CheckCircle2 size={19} />
-                )}
+                {countryType === "international" && <CheckCircle2 size={19} />}
               </button>
             </div>
 
@@ -470,38 +511,43 @@ function DonationForm() {
             )}
 
             <div className="donation-submit-area">
-              <button type="submit" className="donation-submit-button">
-                Submit Donation Form
-                <HeartHandshake size={18} />
+              {submitError && (
+                <p className="donation-submit-error" role="alert">
+                  {submitError}
+                </p>
+              )}
+
+              <button
+                type="submit"
+                className="donation-submit-button"
+                disabled={isSending}
+              >
+                {isSending ? "Submitting..." : "Submit Donation Form"}
+                {!isSending && <HeartHandshake size={18} />}
               </button>
+
+              {successMessage && (
+                <p className="donation-acknowledgement" role="status">
+                  {successMessage}
+                </p>
+              )}
             </div>
           </form>
-
-          {/* ACKNOWLEDGEMENT */}
-          <section className="donation-acknowledgement">
-            <h2>Acknowledgement</h2>
-            <p>
-              Thank you very much for your Subscription/Donation and prayer
-              request. May the Almighty GOD be with you always and bless you
-              more. Amen
-            </p>
-          </section>
 
           {/* BIBLE VERSES */}
           <section className="donation-verses">
             <article className="donation-verse-card">
               <p>
-                "But this I say: He who sows sparingly will also reap
-                sparingly, and he who sows bountifully will also reap
-                bountifully."
+                "But this I say: He who sows sparingly will also reap sparingly,
+                and he who sows bountifully will also reap bountifully."
               </p>
               <strong>2 Corinthians 9:6</strong>
             </article>
 
             <article className="donation-verse-card">
               <p>
-                "He who has pity on the poor lends to the LORD, and He will
-                pay back what he has given."
+                "He who has pity on the poor lends to the LORD, and He will pay
+                back what he has given."
               </p>
               <strong>Proverbs 19:17</strong>
             </article>
@@ -516,14 +562,14 @@ function DonationForm() {
             <h2>SUPPORT GOD'S FAMILY MINISTRY</h2>
 
             <p>
-              We humbly request your generous prayers and financial support
-              for GOD'S FAMILY MINISTRY. Your cheerful donations help us
-              spread the Gospel of Jesus Christ, win souls, support poor and
-              needy families, care for orphans, widows, blind, disabled and
-              destitute people, and extend God's love and compassion to the
-              suffering. Every contribution, however small, makes a meaningful
-              difference. Become a blessing to someone in need. May God
-              abundantly bless you and your family.
+              We humbly request your generous prayers and financial support for
+              GOD'S FAMILY MINISTRY. Your cheerful donations help us spread the
+              Gospel of Jesus Christ, win souls, support poor and needy
+              families, care for orphans, widows, blind, disabled and destitute
+              people, and extend God's love and compassion to the suffering.
+              Every contribution, however small, makes a meaningful difference.
+              Become a blessing to someone in need. May God abundantly bless you
+              and your family.
             </p>
 
             <strong>
@@ -539,14 +585,14 @@ function DonationForm() {
             <h2>Our Gratitude to Every Donor</h2>
 
             <p>
-              We sincerely thank every person who supports the ministry
-              through voluntary giving, prayer, encouragement, and partnership.
+              We sincerely thank every person who supports the ministry through
+              voluntary giving, prayer, encouragement, and partnership.
             </p>
 
             <p>
               May Almighty God guide you, strengthen you, and help you grow in
-              His grace. We pray that your life may be filled with His peace
-              and that you may continue to be a blessing to others.
+              His grace. We pray that your life may be filled with His peace and
+              that you may continue to be a blessing to others.
             </p>
           </section>
         </div>

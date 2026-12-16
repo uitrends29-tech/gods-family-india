@@ -404,12 +404,13 @@
 
 /* Acknowledgement and other page sections */
 .membership-acknowledgement {
-  margin-top: 35px;
-  padding: 28px;
+  margin: 20px 0 0;
+  padding: 0;
+  color: #276738;
+  font-size: 15px;
+  line-height: 1.8;
+  font-weight: 500;
   text-align: center;
-  background: #fff;
-  border: 1px solid #e4eaf2;
-  border-radius: 14px;
 }
 
 .membership-acknowledgement svg {
@@ -590,4 +591,128 @@
   .membership-support h2 {
     font-size: 19px;
   }
+}
+
+
+/* Membership language selector */
+.membership-form .prayer-language-selector {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.membership-form .prayer-language-option {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px;
+  background: #f7f9fc;
+  border: 1px solid #e1e7ef;
+  border-radius: 10px;
+  color: #526174;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.membership-form .prayer-language-option > svg:first-child {
+  flex-shrink: 0;
+  color: #376d9e;
+}
+
+.membership-form .prayer-language-option span {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.membership-form .prayer-language-option strong {
+  color: #173d6b;
+  font-size: 15px;
+}
+
+.membership-form .prayer-language-option small {
+  color: #718096;
+  font-size: 12px;
+}
+
+.membership-form .prayer-language-option.active {
+  background: #edf4fb;
+  border-color: #376d9e;
+}
+
+.membership-form .prayer-language-option.active > svg:last-child {
+  color: #376d9e;
+}
+
+.membership-submit-error {
+  margin-top: 20px;
+  padding: 12px 15px;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  background: #fef2f2;
+  color: #b42318;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.membership-submit-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 520px) {
+  .membership-form .prayer-language-selector {
+    grid-template-columns: 1fr;
+  }
+}
+
+.membership-error {
+  display: block;
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 5px;
+  line-height: 1.4;
+}
+
+.membership-field input.membership-invalid,
+.membership-field textarea.membership-invalid {
+  border-color: #dc2626 !important;
+  outline-color: #dc2626;
+}
+
+.membership-submit-error {
+  color: #dc2626;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.membership-submit-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+.membership-success-alert,
+.prayer-success-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 15px 18px;
+  margin: 20px 0;
+  color: #166534;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  line-height: 1.6;
+}
+
+.membership-success-alert svg,
+.prayer-success-alert svg {
+  flex-shrink: 0;
+  margin-top: 2px;
 }
