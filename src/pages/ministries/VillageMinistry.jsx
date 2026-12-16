@@ -12,6 +12,7 @@ import {
   GraduationCap,
 } from "lucide-react";
 import "../../styles/pages/VillageMinistry.css";
+import CombinedMinistryImages from "../../components/galleries/CombinedMinistryImages";
 
 const objectives = [
   "To proclaim the Gospel of Jesus Christ in rural and remote villages.",
@@ -220,6 +221,9 @@ function VillageMinistry() {
           </div>
         </div>
       </section>
+
+          <CombinedMinistryImages />
+
 
       <section className="village-closing">
   <div className="container">

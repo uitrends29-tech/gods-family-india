@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/BuildingChurches.css";
+import CompassionImages from "../../components/galleries/CompassionImages";
 
 const contactNumbers = [
   "+918754054789",
@@ -251,6 +252,8 @@ export default function BuildingChurches() {
           </div>
         </div>
       </section>
+
+      <CompassionImages />
 
       {/* Prayer Contacts */}
       <section className="building-contact-section">

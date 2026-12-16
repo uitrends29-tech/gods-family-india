@@ -1,24 +1,47 @@
-
 import { useState } from "react";
 import { ArrowLeft, Images, X } from "lucide-react";
 import CombinedMinistryImages from "./CombinedMinistryImages";
 import "../../styles/components/galleries/PhotoAlbums.css";
 import galleryCover from "../../assets/images/ministry/gallery-cover.png";
 
+const evangelismFiles = import.meta.glob(
+  "../../assets/images/ministry/evangelism-ministry/*.{jpg,jpeg,png,webp}",
+  { eager: true, query: "?url", import: "default" },
+);
+
+const babyBlessingFiles = import.meta.glob(
+  "../../assets/images/ministry/baby-blessing/*.{jpg,jpeg,png,webp}",
+  { eager: true, query: "?url", import: "default" },
+);
+
+const fastingPrayerFiles = import.meta.glob(
+  "../../assets/images/ministry/fasting-prayer/*.{jpg,jpeg,png,webp}",
+  { eager: true, query: "?url", import: "default" },
+);
+
+const tribalPeopleFiles = import.meta.glob(
+  "../../assets/images/ministry/tribal-people/*.{jpg,jpeg,png,webp}",
+  { eager: true, query: "?url", import: "default" },
+);
+
+const widowsFiles = import.meta.glob(
+  "../../assets/images/ministry/widows/*.{jpg,jpeg,png,webp}",
+  { eager: true, query: "?url", import: "default" },
+);
 
 const compassionFiles = import.meta.glob(
   "../../assets/images/ministry/compassion/*.{jpg,jpeg,png,webp}",
-  { eager: true, query: "?url", import: "default" }
+  { eager: true, query: "?url", import: "default" },
 );
 
 const blindPeopleFiles = import.meta.glob(
   "../../assets/images/ministry/blind-people/*.{jpg,jpeg,png,webp}",
-  { eager: true, query: "?url", import: "default" }
+  { eager: true, query: "?url", import: "default" },
 );
 
 const poorChildrenFiles = import.meta.glob(
   "../../assets/images/ministry/poor-children/*.{jpg,jpeg,png,webp}",
-  { eager: true, query: "?url", import: "default" }
+  { eager: true, query: "?url", import: "default" },
 );
 
 const getImages = (files, prefix, category) =>
@@ -35,22 +58,47 @@ const getImages = (files, prefix, category) =>
       alt: `${category} photograph ${index + 1}`,
     }));
 
+const evangelismImages = getImages(
+  evangelismFiles,
+  "evangelism",
+  "Evangelism Ministry",
+);
+
+const babyBlessingImages = getImages(
+  babyBlessingFiles,
+  "baby-blessing",
+  "Baby Blessing Ministry",
+);
+
+const fastingPrayerImages = getImages(
+  fastingPrayerFiles,
+  "fasting-prayer",
+  "Fasting Prayer",
+);
+
 const compassionImages = getImages(
   compassionFiles,
   "compassion",
-  "Love and Compassion"
+  "Love and Compassion",
 );
 
-const blindPeopleImages = getImages(
-  blindPeopleFiles,
-  "blind",
-  "Blind People"
+const blindPeopleImages = getImages(blindPeopleFiles, "blind", "Blind People");
+const tribalPeopleImages = getImages(
+  tribalPeopleFiles,
+  "tribal-people",
+  "Tribal People Ministry",
+);
+
+const widowsImages = getImages(
+  widowsFiles,
+  "widows",
+  "Ministry Among the Widows",
 );
 
 const poorChildrenImages = getImages(
   poorChildrenFiles,
   "children",
-  "Children Ministry"
+  "Children Ministry",
 );
 
 // All 10 original gallery categories in their original order.
@@ -60,49 +108,85 @@ const albums = [
     title: "Evangelism and Gospel Outreach Gallery",
     description:
       "Photographs related to Gospel proclamation, village outreach, street evangelism, Gospel literature distribution, and evangelistic gatherings.",
-    images: [],
+    images: evangelismImages,
   },
   {
-    id: "prayer",
-    title: "Prayer and Worship Gallery",
+    id: "baby-blessing",
+    title: "Baby Blessing Ministry Gallery",
     description:
-      "Photographs of prayer meetings, fasting prayer programs, worship gatherings, intercessory prayer, and special prayer events.",
-    images: [],
+      "Photographs of families and children who have received prayers and blessings through our Baby Blessing Ministry.",
+    images: babyBlessingImages,
   },
   {
-    id: "follow-up",
-    title: "Follow-Up Ministry Gallery",
+    id: "tribal-people",
+    title: "Tribal People Ministry Gallery",
     description:
-      "Photographs of house visits, cottage prayer meetings, fellowship gatherings, WhatsApp-related ministry activities, and Bible study groups.",
-    images: [],
+      "Photographs of our ministry outreach, fellowship, prayer, and community activities among tribal people.",
+    images: tribalPeopleImages,
   },
   {
-    id: "soul-winning",
-    title: "Soul-Winning and Baptism Gallery",
+    id: "blind-people",
+    title: "Blind People Ministry Gallery",
     description:
-      "Photographs of Gospel outreach, baptism programs, and activities encouraging people to follow Jesus Christ.",
-    images: [],
+      "Photographs of our outreach, fellowship, and support activities with visually impaired people.",
+    images: blindPeopleImages,
   },
   {
-    id: "discipleship",
-    title: "Discipleship Ministry Gallery",
+    id: "widows",
+    title: "Ministry Among the Widows Gallery",
     description:
-      "Photographs of Bible teaching, discipleship programs, spiritual training, and Christian leadership development.",
-    images: [],
+      "Photographs of our ministry activities, fellowship, prayers, and support for widows.",
+    images: widowsImages,
   },
   {
-    id: "church-planting",
-    title: "Church Planting Gallery",
+    id: "fasting-prayer",
+    title: "Fasting Prayer Gallery",
     description:
-      "Photographs of church planting activities, prayer fellowships, house churches, Christian gatherings, and church-building initiatives.",
-    images: [],
+      "Photographs of fasting prayers, spiritual gatherings, and dedicated times of prayer and worship.",
+    images: fastingPrayerImages,
   },
+  // {
+  //   id: "prayer",
+  //   title: "Prayer and Worship Gallery",
+  //   description:
+  //     "Photographs of prayer meetings, fasting prayer programs, worship gatherings, intercessory prayer, and special prayer events.",
+  //   images: [],
+  // },
+  // {
+  //   id: "follow-up",
+  //   title: "Follow-Up Ministry Gallery",
+  //   description:
+  //     "Photographs of house visits, cottage prayer meetings, fellowship gatherings, WhatsApp-related ministry activities, and Bible study groups.",
+  //   images: [],
+  // },
+  // {
+  //   id: "soul-winning",
+  //   title: "Soul-Winning and Baptism Gallery",
+  //   description:
+  //     "Photographs of Gospel outreach, baptism programs, and activities encouraging people to follow Jesus Christ.",
+  //   images: [],
+  // },
+  // {
+  //   id: "discipleship",
+  //   title: "Discipleship Ministry Gallery",
+  //   description:
+  //     "Photographs of Bible teaching, discipleship programs, spiritual training, and Christian leadership development.",
+  //   images: [],
+  // },
+  // {
+  //   id: "church-planting",
+  //   title: "Church Planting Gallery",
+  //   description:
+  //     "Photographs of church planting activities, prayer fellowships, house churches, Christian gatherings, and church-building initiatives.",
+  //   images: [],
+  // },
+
   {
     id: "compassion",
     title: "Love and Compassion Ministry Gallery",
     description:
       "Photographs of activities involving care, encouragement, and practical support for poor, needy, suffering, and vulnerable individuals.",
-    images: [...compassionImages, ...blindPeopleImages],
+    images: compassionImages,
   },
   {
     id: "children",
@@ -111,20 +195,20 @@ const albums = [
       "Photographs of Sunday School programs, Bible teaching, educational activities, children's fellowship, and suitable children's ministry events.",
     images: poorChildrenImages,
   },
-  {
-    id: "seminars",
-    title: "Seminars and Camps Gallery",
-    description:
-      "Photographs of Christian seminars, spiritual camps, revival meetings, conventions, and special ministry programs.",
-    images: [],
-  },
-  {
-    id: "special-events",
-    title: "Special Events Gallery",
-    description:
-      "Photographs of Christmas celebrations, New Year programs, thanksgiving gatherings, anniversaries, and other special occasions.",
-    images: [],
-  },
+  // {
+  //   id: "seminars",
+  //   title: "Seminars and Camps Gallery",
+  //   description:
+  //     "Photographs of Christian seminars, spiritual camps, revival meetings, conventions, and special ministry programs.",
+  //   images: [],
+  // },
+  // {
+  //   id: "special-events",
+  //   title: "Special Events Gallery",
+  //   description:
+  //     "Photographs of Christmas celebrations, New Year programs, thanksgiving gatherings, anniversaries, and other special occasions.",
+  //   images: [],
+  // },
 ];
 
 function PhotoAlbums() {
@@ -175,9 +259,13 @@ function PhotoAlbums() {
               >
                 <div className="visual-gallery-album-image">
                   <img
-  src={album.images.length > 0 ? album.images[0].src : galleryCover}
-  alt={album.title}
-/>
+                    src={
+                      album.images.length > 0
+                        ? album.images[0].src
+                        : galleryCover
+                    }
+                    alt={album.title}
+                  />
                   <span className="visual-gallery-album-number">
                     {String(index + 1).padStart(2, "0")}
                   </span>
@@ -189,15 +277,13 @@ function PhotoAlbums() {
 
                   <div className="visual-gallery-album-footer">
                     {album.images.length > 0 && (
-  <span>
-    <Images size={15} />
-    {album.images.length} Photos
-  </span>
-)}
+                      <span>
+                        <Images size={15} />
+                        {album.images.length} Photos
+                      </span>
+                    )}
 
-                    <span className="visual-gallery-open">
-                      View Album →
-                    </span>
+                    <span className="visual-gallery-open">View Album →</span>
                   </div>
                 </div>
               </button>
@@ -242,11 +328,8 @@ function PhotoAlbums() {
             </>
           ) : (
             <div className="visual-gallery-cover-detail">
-  <img
-    src={galleryCover}
-    alt={activeAlbum.title}
-  />
-</div>
+              <img src={galleryCover} alt={activeAlbum.title} />
+            </div>
           )}
         </div>
       )}
@@ -278,4 +361,3 @@ function PhotoAlbums() {
 }
 
 export default PhotoAlbums;
-

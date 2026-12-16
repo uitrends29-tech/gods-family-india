@@ -17,6 +17,8 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import "../../styles/pages/PrayerTowerMinistry.css";
+import YouTubeMedia from "../../components/common/YouTubeMedia";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 
 const phoneNumbers = [
   "+918754054789",
@@ -328,6 +330,15 @@ function PrayerTowerMinistry() {
         <div className="container">
           <PrayerContacts />
 
+           <YouTubeMedia
+          categories={youtubeVideoCategories.filter((category) =>
+            ["googleMeetRecordings"].includes(category.id),
+          )}
+          title="Our Ministry Videos"
+          type="videos"
+          limit={3}
+        />
+
           <div className="prayer-section-heading prayer-verses-heading">
             <div className="prayer-section-icon">
               <BookOpen size={28} />
@@ -335,6 +346,8 @@ function PrayerTowerMinistry() {
             <span className="prayer-section-label">HOLY BIBLE – KJV</span>
             <h2>Our Inspiring Bible Verses</h2>
           </div>
+
+          
 
           <div className="prayer-verses-grid">
             {bibleVerses.map((verse, index) => (
@@ -346,9 +359,14 @@ function PrayerTowerMinistry() {
                 <p>“{verse.text}”</p>
               </article>
             ))}
+
+            
           </div>
         </div>
+       
       </section>
+
+       
 
       <section className="prayer-tower-closing">
         <div className="container">

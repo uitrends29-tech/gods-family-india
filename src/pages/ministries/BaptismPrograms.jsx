@@ -15,6 +15,8 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/BaptismPrograms.css";
+import YouTubeMedia from "../../components/common/YouTubeMedia";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 
 const prayerNumbers = [
   "+918754054789",
@@ -256,6 +258,7 @@ export default function BaptismPrograms() {
                 <h3>Prayer Help WhatsApp Number</h3>
               </div>
               <ContactNumbers numbers={prayerNumbers} />
+              
             </div>
 
             <div className="baptism-contact-card">
@@ -268,6 +271,7 @@ export default function BaptismPrograms() {
           </div>
         </div>
       </section>
+      
 
       <section className="baptism-section baptism-soft-section">
         <div className="container">
@@ -327,6 +331,7 @@ export default function BaptismPrograms() {
               Soul-winning is important because:
             </p>
           </div>
+          
 
           <div className="baptism-reasons-grid">
             {whySoulWinning.map((reason, index) => (
@@ -343,6 +348,7 @@ export default function BaptismPrograms() {
           </div>
         </div>
       </section>
+      
 
       <section className="baptism-section">
         <div className="container">
@@ -356,6 +362,15 @@ export default function BaptismPrograms() {
           </div>
 
           <NumberedList items={activities} />
+
+          <YouTubeMedia
+                          categories={youtubeVideoCategories.filter((category) =>
+                            ["childGodTestimonies"].includes(category.id),
+                          )}
+                          title="Our Ministry Videos"
+                          type="videos"
+                          limit={3}
+                        />
         </div>
       </section>
 

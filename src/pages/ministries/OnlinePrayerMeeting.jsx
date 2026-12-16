@@ -11,6 +11,8 @@ import {
   Monitor,
 } from "lucide-react";
 import "../../styles/pages/OnlinePrayerMeeting.css";
+import YouTubeMedia from "../../components/common/YouTubeMedia";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 
 const objectives = [
   "To unite believers through prayer and Christian fellowship.",
@@ -169,6 +171,14 @@ function OnlinePrayerMeeting() {
       <section className="online-prayer-section">
         <div className="container">
           <PrayerMeetingContacts />
+           <YouTubeMedia
+                    categories={youtubeVideoCategories.filter((category) =>
+                      ["googleMeetRecordings"].includes(category.id),
+                    )}
+                    title="Our Ministry Videos"
+                    type="videos"
+                    limit={3}
+                  />
         </div>
       </section>
 

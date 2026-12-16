@@ -9,6 +9,7 @@ import {
   BookText,
 } from "lucide-react";
 import "../../styles/pages/GospelLiterature.css";
+import PoorChildrenImages from "../../components/galleries/PoorChildrenImages";
 
 const objectives = [
   "To communicate the Gospel of Jesus Christ through printed Christian literature.",
@@ -251,6 +252,8 @@ function GospelLiterature() {
         </div>
       </section>
 
+      <PoorChildrenImages />
+      
       <PrayerContacts />
 
       <section className="literature-closing">

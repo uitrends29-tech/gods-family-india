@@ -1,12 +1,7 @@
-
-import {
-  Heart,
-  BookOpen,
-  HandHeart,
-  MessageCircle,
-  Cross,
-} from "lucide-react";
+import { Heart, BookOpen, HandHeart, MessageCircle, Cross } from "lucide-react";
 import "../../styles/pages/FounderNewLife.css";
+import YouTubeMedia from "../../components/common/YouTubeMedia";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 
 const sections = [
   {
@@ -105,7 +100,8 @@ const sections = [
       "We visit people staying in lodges and guest houses, offer prayer and encouragement, and invite those who wish to join us to fellowship and prayer. We also pray with people using anointing oil, which we provide without charge. We do not charge sick or needy people for prayer. We serve freely because we have received God’s grace, love, mercy, and spiritual gifts as gifts from Him.",
       "Our desire is to stand beside people who are frightened, lonely, sick, or broken-hearted; to remind them that they are not forgotten; and to point them to the love and comfort found in Jesus Christ. We pray with faith and compassion, while recognising that healing and the outcome of every situation are in God’s hands.",
     ],
-    highlight: "Our ministry motto is simple: WE PRAY, BUT GOD HEALS! All glory belongs to Him.",
+    highlight:
+      "Our ministry motto is simple: WE PRAY, BUT GOD HEALS! All glory belongs to Him.",
   },
   {
     title: "A Word of Encouragement to You",
@@ -216,15 +212,14 @@ export default function FounderNewLife() {
             <h2>Dear brothers and sisters in Christ,</h2>
             <p>
               My name is Pranaya Ranjan Pani. I am a missionary originally from
-              the state of Odisha, India, and the Founder and President of
-              GOD’S FAMILY. With a heart filled with gratitude to Almighty God,
-              I would like to share the testimony of how the Lord sustained me
-              through a life-threatening illness, brought me to Vellore, and
-              led me into a ministry of prayer, comfort, and compassionate
-              service to sick people and their families. I humbly request you
-              to take a few moments to read my testimony. My prayer is that it
-              will encourage you to trust God even in the darkest seasons of
-              life.
+              the state of Odisha, India, and the Founder and President of GOD’S
+              FAMILY. With a heart filled with gratitude to Almighty God, I
+              would like to share the testimony of how the Lord sustained me
+              through a life-threatening illness, brought me to Vellore, and led
+              me into a ministry of prayer, comfort, and compassionate service
+              to sick people and their families. I humbly request you to take a
+              few moments to read my testimony. My prayer is that it will
+              encourage you to trust God even in the darkest seasons of life.
             </p>
           </div>
         </section>
@@ -236,6 +231,14 @@ export default function FounderNewLife() {
             index={index}
           />
         ))}
+
+        <YouTubeMedia
+          categories={youtubeVideoCategories}
+          title="Watch Our Shorts"
+          type="shorts"
+          limit={3}
+          columns={3}
+        />
 
         <section className="fnl-contact">
           <div className="fnl-contact-icon">
@@ -253,7 +256,10 @@ export default function FounderNewLife() {
           <h2>Pranaya Ranjan Pani</h2>
           <p>Minister of the Living God</p>
           <strong>Founder and President, GOD’S FAMILY</strong>
-          <span>Originally from Odisha, India; residing in Vellore, Tamil Nadu, India</span>
+          <span>
+            Originally from Odisha, India; residing in Vellore, Tamil Nadu,
+            India
+          </span>
         </section>
       </div>
     </main>

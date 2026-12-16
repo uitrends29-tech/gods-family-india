@@ -7,6 +7,8 @@ import {
   Cross,
 } from "lucide-react";
 import "../../styles/pages/FounderWifeTestimony.css";
+import YouTubeMedia from "../../components/common/YouTubeMedia";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 
 const sections = [
   {
@@ -219,6 +221,15 @@ export default function FounderWifeTestimony() {
           />
         ))}
 
+
+  <YouTubeMedia
+           categories={youtubeVideoCategories.filter((category) =>
+             ["christinaPani"].includes(category.id),
+           )}
+           title="Our Ministry Videos"
+           type="videos"
+           limit={3}
+         />
         <section className="fwt-contact">
           <div className="fwt-contact-icon">
             <MessageCircle size={27} />
@@ -227,6 +238,7 @@ export default function FounderWifeTestimony() {
           <PrayerContact title="ONLINE PRAYER PHONE NUMBER" />
           {/* <PrayerContact title="EMERGENCY PRAYER CALL NUMBER" /> */}
         </section>
+
 
         <section className="fwt-signature">
           <p>With kind regards,</p>

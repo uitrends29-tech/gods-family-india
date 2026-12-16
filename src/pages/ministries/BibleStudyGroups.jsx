@@ -1,4 +1,3 @@
-
 import {
   BookOpen,
   Target,
@@ -11,6 +10,8 @@ import {
   Lightbulb,
 } from "lucide-react";
 import "../../styles/pages/BibleStudyGroups.css";
+import YouTubeMedia from "../../components/common/YouTubeMedia";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 
 const contacts = [
   "+918754054789",
@@ -121,18 +122,14 @@ function BibleStudyGroups() {
     <main className="bible-study-page">
       <section className="bible-hero">
         <div className="container">
-          <span className="bible-eyebrow">
-            FOLLOW-UP MINISTRY
-          </span>
+          <span className="bible-eyebrow">FOLLOW-UP MINISTRY</span>
 
           <div className="bible-hero-icon">
             <BookOpen size={38} />
           </div>
 
           <h1>Bible Study Groups</h1>
-          <p>
-            Learning, Understanding and Living According to the Holy Bible
-          </p>
+          <p>Learning, Understanding and Living According to the Holy Bible</p>
         </div>
       </section>
 
@@ -140,27 +137,27 @@ function BibleStudyGroups() {
         <div className="container">
           <div className="bible-intro">
             <p>
-              The Holy Bible is the inspired Word of God and the foundation
-              of Christian faith, doctrine, spiritual growth and godly living.
+              The Holy Bible is the inspired Word of God and the foundation of
+              Christian faith, doctrine, spiritual growth and godly living.
             </p>
             <p>
-              Every believer needs to read, study, understand, meditate upon
-              and obey the Word of God. Prayer is essential in Christian life,
-              but believers must also develop a strong understanding of
-              Scripture so that they can recognise biblical truth and live
-              according to God's commandments.
+              Every believer needs to read, study, understand, meditate upon and
+              obey the Word of God. Prayer is essential in Christian life, but
+              believers must also develop a strong understanding of Scripture so
+              that they can recognise biblical truth and live according to God's
+              commandments.
             </p>
             <p>
-              ONLINE PRAYER TOWER INDIA - GOD’S FAMILY INDIA encourages
-              Bible Study Groups to help individuals and families grow in
-              their knowledge of the Holy Bible and develop a deeper
-              relationship with Jesus Christ.
+              ONLINE PRAYER TOWER INDIA - GOD’S FAMILY INDIA encourages Bible
+              Study Groups to help individuals and families grow in their
+              knowledge of the Holy Bible and develop a deeper relationship with
+              Jesus Christ.
             </p>
             <p>
               Through group Bible studies, believers can read Scripture
               together, understand its teachings, ask questions, discuss
-              biblical principles and encourage one another to apply God's
-              Word in everyday life.
+              biblical principles and encourage one another to apply God's Word
+              in everyday life.
             </p>
             <p>
               Our desire is to help people become spiritually mature, firmly
@@ -177,7 +174,9 @@ function BibleStudyGroups() {
       <section className="bible-section bible-soft-section">
         <div className="container">
           <div className="bible-section-heading">
-            <span><Target size={20} /> Our Vision</span>
+            <span>
+              <Target size={20} /> Our Vision
+            </span>
             <h2>Our Vision</h2>
             <p>
               Our vision is to encourage every believer to become a faithful
@@ -193,7 +192,9 @@ function BibleStudyGroups() {
       <section className="bible-section">
         <div className="container">
           <div className="bible-section-heading">
-            <span><GraduationCap size={20} /> Our Objectives</span>
+            <span>
+              <GraduationCap size={20} /> Our Objectives
+            </span>
             <h2>Objectives of Our Bible Study Groups</h2>
             <p>Our Bible Study Groups aim to:</p>
           </div>
@@ -206,13 +207,23 @@ function BibleStudyGroups() {
         <div className="container">
           <PrayerSupportContacts title="Prayer Help Contact Number" />
           <PrayerSupportContacts title="Prayer Line Phone Number" />
+          <YouTubeMedia
+            categories={youtubeVideoCategories.filter((category) =>
+              ["ministryIntroduction"].includes(category.id),
+            )}
+            title="Our Ministry Videos"
+            type="videos"
+            limit={3}
+          />
         </div>
       </section>
 
       <section className="bible-verses-section">
         <div className="container">
           <div className="bible-section-heading">
-            <span><BookOpen size={20} /> God's Word</span>
+            <span>
+              <BookOpen size={20} /> God's Word
+            </span>
             <h2>Our Inspiring Bible Verses (KJV)</h2>
           </div>
 

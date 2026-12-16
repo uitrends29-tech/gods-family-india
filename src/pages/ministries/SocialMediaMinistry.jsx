@@ -12,6 +12,8 @@ import {
   Monitor,
 } from "lucide-react";
 import "../../styles/pages/SocialMediaMinistry.css";
+import YouTubeMedia from "../../components/common/YouTubeMedia";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 
 const objectives = [
   "To proclaim the Gospel of Jesus Christ through digital platforms.",
@@ -456,6 +458,14 @@ function SocialMediaMinistry() {
           </div>
         </div>
       </section>
+
+      <YouTubeMedia
+          categories={youtubeVideoCategories}
+          title="Watch Our Shorts"
+          type="shorts"
+          limit={3}
+          columns={3}
+        />
 
       <section className="social-closing">
         <div className="container">

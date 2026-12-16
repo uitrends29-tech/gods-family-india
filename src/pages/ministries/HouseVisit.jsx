@@ -12,6 +12,7 @@ import {
   CalendarCheck,
 } from "lucide-react";
 import "../../styles/pages/HouseVisit.css";
+import CombinedMinistryImages from "../../components/galleries/CombinedMinistryImages";
 
 const contacts = [
   "+918754054789",
@@ -399,6 +400,7 @@ function HouseVisit() {
         <div className="container">
           <ContactLinks title="Send Your Prayer Request" />
           <ContactLinks title="Contact for Prayer Request" />
+          <CombinedMinistryImages />
         </div>
       </section>
 

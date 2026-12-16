@@ -1,4 +1,3 @@
-
 import {
   BookOpen,
   Heart,
@@ -10,6 +9,8 @@ import {
   CalendarDays,
 } from "lucide-react";
 import "../../styles/pages/FounderTestimony.css";
+import YouTubeMedia from "../../components/common/YouTubeMedia";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 
 const testimonySections = [
   {
@@ -137,9 +138,7 @@ export default function FounderTestimony() {
           </div>
           <span>MY PERSONAL TESTIMONY</span>
           <h2>MY TESTIMONY AND THE CALLING OF GOD</h2>
-          <p>
-            A Testimony of God’s Grace, Healing, and Calling
-          </p>
+          <p>A Testimony of God’s Grace, Healing, and Calling</p>
         </section>
 
         <section className="ft-story">
@@ -167,6 +166,15 @@ export default function FounderTestimony() {
           ))}
         </section>
 
+        <YouTubeMedia
+          categories={youtubeVideoCategories.filter((category) =>
+            ["ministryIntroduction", "babyBlessings"].includes(category.id),
+          )}
+          title="Our Ministry Videos"
+          type="videos"
+          limit={3}
+        />
+
         <section className="ft-timeline">
           <div className="ft-timeline-heading">
             <CalendarDays size={23} />
@@ -190,9 +198,9 @@ export default function FounderTestimony() {
               <div>
                 <h3>Moved to Vellore, Tamil Nadu</h3>
                 <p>
-                  After prayer and what I understood to be the guidance of
-                  the Holy Spirit, resigned from that organisation and moved
-                  to Vellore, Tamil Nadu.
+                  After prayer and what I understood to be the guidance of the
+                  Holy Spirit, resigned from that organisation and moved to
+                  Vellore, Tamil Nadu.
                 </p>
               </div>
             </article>
@@ -203,8 +211,8 @@ export default function FounderTestimony() {
           <HandHeart size={34} />
           <h2>All Glory to the Lord Jesus Christ</h2>
           <p>
-            Every opportunity to serve is a privilege, and all the glory
-            belongs to the Lord Jesus Christ.
+            Every opportunity to serve is a privilege, and all the glory belongs
+            to the Lord Jesus Christ.
           </p>
           <div className="ft-closing-divider" />
           <h3>Pranaya Ranjan Pani</h3>

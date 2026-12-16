@@ -12,6 +12,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import "../../styles/pages/OnlineFastingPrayerMeeting.css";
+import FastingPrayerImages from "../../components/galleries/FastingPrayerImages";
 
 const phoneNumbers = [
   "+918754054789",
@@ -302,6 +303,7 @@ function OnlineFastingPrayerMeeting() {
       <section className="fasting-section">
         <div className="container">
           <FastingPrayerContacts />
+          <FastingPrayerImages limit={5} />
         </div>
       </section>
 

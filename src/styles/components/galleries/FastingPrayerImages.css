@@ -1,0 +1,102 @@
+
+.fasting-slider {
+  width: 100%;
+  margin: 25px auto;
+}
+
+.fasting-slide {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #0b1e41;
+}
+
+.fasting-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.fasting-slide-overlay {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 45px 25px 22px;
+  color: #fff;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+}
+
+.fasting-slide-overlay h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.fasting-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  color: #fff;
+  background: rgba(11, 30, 65, 0.75);
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.fasting-arrow:hover {
+  background: #376d0e;
+}
+
+.fasting-prev {
+  left: 15px;
+}
+
+.fasting-next {
+  right: 15px;
+}
+
+.fasting-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.fasting-dots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: #cbd5e1;
+  cursor: pointer;
+}
+
+.fasting-dots button.active {
+  background: #376d0e;
+  transform: scale(1.25);
+}
+
+@media (max-width: 768px) {
+  .fasting-slide {
+    height: 320px;
+  }
+
+  .fasting-slide-overlay h3 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .fasting-slide {
+    height: 250px;
+  }
+}

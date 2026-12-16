@@ -761,3 +761,26 @@
     padding: 22px;
   }
 }
+
+.contact-error-text {
+  display: block;
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 5px;
+  line-height: 1.4;
+}
+
+.contact-field input.input-error,
+.contact-field textarea.input-error {
+  border: 1px solid #dc2626 !important;
+}
+
+.contact-error {
+  color: #dc2626;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: 12px 15px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}

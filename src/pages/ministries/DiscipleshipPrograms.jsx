@@ -1,4 +1,3 @@
-
 import {
   BookOpen,
   Cross,
@@ -12,6 +11,8 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/DiscipleshipPrograms.css";
+import YouTubeMedia from "../../components/common/YouTubeMedia";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 
 const objectives = [
   "To help new believers understand the meaning and importance of following Jesus Christ.",
@@ -112,9 +113,7 @@ export default function DiscipleshipPrograms() {
       <section className="discipleship-hero">
         <div className="discipleship-hero-overlay">
           <div className="container">
-            <span className="discipleship-hero-label">
-              DISCIPLESHIP
-            </span>
+            <span className="discipleship-hero-label">DISCIPLESHIP</span>
 
             <h1>Discipleship Programs</h1>
 
@@ -152,8 +151,8 @@ export default function DiscipleshipPrograms() {
                 that our responsibility does not end when a person hears the
                 Gospel or receives Jesus Christ as their personal Saviour. We
                 also desire to help new believers and other Christians grow
-                spiritually, become firmly established in the Word of God,
-                and live a life that pleases Almighty God.
+                spiritually, become firmly established in the Word of God, and
+                live a life that pleases Almighty God.
               </p>
 
               <p>
@@ -165,8 +164,8 @@ export default function DiscipleshipPrograms() {
 
               <p>
                 Our desire is to see every believer become a faithful disciple
-                who not only follows Jesus Christ but also encourages and
-                helps others to follow Him.
+                who not only follows Jesus Christ but also encourages and helps
+                others to follow Him.
               </p>
             </div>
           </div>
@@ -214,10 +213,10 @@ export default function DiscipleshipPrograms() {
 
           <div className="discipleship-mission-panel">
             <p>
-              Our mission is to make faithful disciples of Jesus Christ,
-              equip them with the Word of God, strengthen their spiritual
-              lives, develop Christ-like character, and prepare them for
-              effective Christian service and leadership.
+              Our mission is to make faithful disciples of Jesus Christ, equip
+              them with the Word of God, strengthen their spiritual lives,
+              develop Christ-like character, and prepare them for effective
+              Christian service and leadership.
             </p>
           </div>
         </div>
@@ -241,6 +240,14 @@ export default function DiscipleshipPrograms() {
             These objectives reflect the discipleship vision and activities
             described in our ministry's website information.
           </p>
+
+          <YouTubeMedia
+            categories={youtubeVideoCategories}
+            title="Watch Our Shorts"
+            type="shorts"
+            limit={3}
+            columns={3}
+          />
         </div>
       </section>
 
@@ -257,10 +264,7 @@ export default function DiscipleshipPrograms() {
 
           <div className="discipleship-verses-grid">
             {bibleVerses.map((item, index) => (
-              <article
-                className="discipleship-verse-card"
-                key={item.reference}
-              >
+              <article className="discipleship-verse-card" key={item.reference}>
                 <span className="discipleship-verse-number">
                   {String(index + 1).padStart(2, "0")}
                 </span>
@@ -288,14 +292,14 @@ export default function DiscipleshipPrograms() {
               At ONLINE PRAYER TOWER INDIA - GOD’S FAMILY INDIA, we desire to
               encourage every believer to become a faithful follower of Jesus
               Christ. We are committed to teaching the Word of God,
-              strengthening spiritual lives, encouraging Christian
-              fellowship, and preparing believers for fruitful service in the
-              Kingdom of God.
+              strengthening spiritual lives, encouraging Christian fellowship,
+              and preparing believers for fruitful service in the Kingdom of
+              God.
             </p>
 
             <p>
-              We believe that every Christian should continue growing in
-              faith, knowledge, holiness, love, and obedience throughout life.
+              We believe that every Christian should continue growing in faith,
+              knowledge, holiness, love, and obedience throughout life.
             </p>
 
             <p>
@@ -322,8 +326,8 @@ export default function DiscipleshipPrograms() {
           </span>
 
           <h2>
-            Equipping Believers Through Biblical Teaching, Spiritual Growth,
-            and Christian Leadership Training
+            Equipping Believers Through Biblical Teaching, Spiritual Growth, and
+            Christian Leadership Training
           </h2>
 
           <div className="discipleship-program-intro">
@@ -334,23 +338,23 @@ export default function DiscipleshipPrograms() {
 
             <p>
               Discipleship Programs are designed to help believers develop a
-              strong spiritual foundation and grow into mature followers of
-              our Lord Jesus Christ.
+              strong spiritual foundation and grow into mature followers of our
+              Lord Jesus Christ.
             </p>
 
             <p>
-              Receiving the message of salvation is the beginning of a new
-              life in Christ. Every believer needs continuous spiritual
-              nourishment, biblical instruction, prayer, fellowship, guidance,
-              and encouragement to grow in faith and become fruitful in
-              Christian life.
+              Receiving the message of salvation is the beginning of a new life
+              in Christ. Every believer needs continuous spiritual nourishment,
+              biblical instruction, prayer, fellowship, guidance, and
+              encouragement to grow in faith and become fruitful in Christian
+              life.
             </p>
 
             <p>
               At GOD’S FAMILY INDIA – ONLINE PRAYER TOWER INDIA, we desire to
               conduct various discipleship and spiritual development programs
-              for new believers, growing Christians, committed prayer
-              partners, and those who desire to serve God.
+              for new believers, growing Christians, committed prayer partners,
+              and those who desire to serve God.
             </p>
 
             <p>
@@ -371,7 +375,9 @@ export default function DiscipleshipPrograms() {
               <HandHeart size={27} />
             </div>
 
-            <span className="discipleship-eyebrow">GROW TOGETHER IN CHRIST</span>
+            <span className="discipleship-eyebrow">
+              GROW TOGETHER IN CHRIST
+            </span>
             <h2>An Invitation to Grow in Christ</h2>
 
             <p className="discipleship-dear-text">
@@ -382,15 +388,15 @@ export default function DiscipleshipPrograms() {
               God desires every believer to grow spiritually and become a
               faithful follower of Jesus Christ. Our Christian journey should
               not remain limited to hearing the Gospel; it should lead us
-              towards a transformed life, spiritual maturity, faithful
-              service, and obedience to God's Word.
+              towards a transformed life, spiritual maturity, faithful service,
+              and obedience to God's Word.
             </p>
 
             <p>
               We warmly encourage new believers, young Christians, prayer
               partners, and all those who desire to grow spiritually to
-              participate in our Bible teaching, discipleship, spiritual
-              growth, and leadership development programs.
+              participate in our Bible teaching, discipleship, spiritual growth,
+              and leadership development programs.
             </p>
 
             <p>
@@ -428,8 +434,8 @@ export default function DiscipleshipPrograms() {
 
           <p>
             Our ultimate desire is to see believers become spiritually mature,
-            fruitful, faithful, and obedient servants of Jesus Christ,
-            bringing glory, honour, praise, and majesty to His Holy Name.
+            fruitful, faithful, and obedient servants of Jesus Christ, bringing
+            glory, honour, praise, and majesty to His Holy Name.
           </p>
 
           <div className="discipleship-service-motto">

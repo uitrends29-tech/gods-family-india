@@ -9,6 +9,7 @@ import {
   MessageCircle,
 } from "lucide-react";
 import "../../styles/pages/SundaySchoolPrograms.css";
+import PoorChildrenImages from "../../components/galleries/PoorChildrenImages";
 
 const contactNumbers = [
   "+918754054789",
@@ -158,6 +159,8 @@ export default function SundaySchoolPrograms() {
             obedience, faithfulness, and respect for others.
           </p>
         </section>
+
+        <PoorChildrenImages/>
 
         <ContactSupport title="Phone Call Prayer Help Contact Number" />
         <ContactSupport title="Phone Call Prayer Help Support Number" />

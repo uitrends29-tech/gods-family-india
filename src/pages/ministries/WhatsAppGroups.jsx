@@ -12,6 +12,8 @@ import {
   HandHeart,
 } from "lucide-react";
 import "../../styles/pages/WhatsAppGroups.css";
+import YouTubeMedia from "../../components/common/YouTubeMedia";
+import youtubeVideoCategories from "../../data/youtubeVideos";
 
 const contacts = [
   "+918754054789",
@@ -313,6 +315,15 @@ function WhatsAppGroups() {
         <div className="container">
           <WhatsAppContacts title="Prayer Request Mobile Number" />
           <WhatsAppContacts title="Prayer Request WhatsApp Number" />
+
+           <YouTubeMedia
+          categories={youtubeVideoCategories.filter((category) =>
+            ["googleMeetRecordings"].includes(category.id),
+          )}
+          title="Our Ministry Videos"
+          type="videos"
+          limit={3}
+        />
         </div>
       </section>
 
