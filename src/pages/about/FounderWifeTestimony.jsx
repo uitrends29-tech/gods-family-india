@@ -1,14 +1,9 @@
-
-import {
-  Heart,
-  BookOpen,
-  HandHeart,
-  MessageCircle,
-  Cross,
-} from "lucide-react";
+import { Heart, BookOpen, HandHeart, MessageCircle, Cross } from "lucide-react";
 import "../../styles/pages/FounderWifeTestimony.css";
 import YouTubeMedia from "../../components/common/YouTubeMedia";
 import youtubeVideoCategories from "../../data/youtubeVideos";
+import founderWifeImage from "../../assets/founder-wife.jpg";
+import "../../styles/pages/Home.css";
 
 const sections = [
   {
@@ -192,6 +187,40 @@ export default function FounderWifeTestimony() {
       </section>
 
       <div className="fwt-container">
+        {/* FOUNDER WIFE PROFILE */}
+<section className="section home-founder">
+  <div className="container">
+    <div className="home-founder-profile">
+      <div className="home-founder-visual">
+        <img
+          src={founderWifeImage}
+          alt="Evangelist Christadasi Pani"
+          className="home-founder-image"
+        />
+
+        <div className="home-founder-label">
+          Founder Cum President's Wife
+        </div>
+      </div>
+
+      <div className="home-founder-content">
+        <span className="home-eyebrow">OUR LEADERSHIP</span>
+
+        <h2>Serving God by Serving His People</h2>
+
+        <div className="home-founder-divider" />
+
+        <h3>Evangelist Christadasi Pani</h3>
+
+        <p className="home-founder-role">Co-Labourer in Ministry</p>
+
+        <p>GOD’S FAMILY INDIA</p>
+
+        <p>ONLINE PRAYER TOWER INDIA</p>
+      </div>
+    </div>
+  </div>
+</section>
         <section className="fwt-introduction">
           <div className="fwt-intro-icon">
             <HandHeart size={28} />
@@ -200,15 +229,15 @@ export default function FounderWifeTestimony() {
             <h2>Dear brothers and sisters in Christ,</h2>
             <p>
               My name is Christadasi Pani. I was born and brought up in a very
-              poor family in the village of Gumma, in Gajapati District,
-              Odisha, India. With a heart full of gratitude to Almighty God, I
-              would like to share my life testimony—a journey marked by
-              poverty, family struggles, rejection, suffering, prayer, and,
-              above all, the sustaining grace of God. My life has taught me
-              that even in seasons of deep darkness, the Lord can strengthen
-              us, shape our character, and lead us according to His purpose. I
-              pray that my testimony will encourage everyone who is passing
-              through trials and remind them never to lose hope in God.
+              poor family in the village of Gumma, in Gajapati District, Odisha,
+              India. With a heart full of gratitude to Almighty God, I would
+              like to share my life testimony—a journey marked by poverty,
+              family struggles, rejection, suffering, prayer, and, above all,
+              the sustaining grace of God. My life has taught me that even in
+              seasons of deep darkness, the Lord can strengthen us, shape our
+              character, and lead us according to His purpose. I pray that my
+              testimony will encourage everyone who is passing through trials
+              and remind them never to lose hope in God.
             </p>
           </div>
         </section>
@@ -221,15 +250,14 @@ export default function FounderWifeTestimony() {
           />
         ))}
 
-
-  <YouTubeMedia
-           categories={youtubeVideoCategories.filter((category) =>
-             ["christinaPani"].includes(category.id),
-           )}
-           title="Our Ministry Videos"
-           type="videos"
-           limit={3}
-         />
+        <YouTubeMedia
+          categories={youtubeVideoCategories.filter((category) =>
+            ["christinaPani"].includes(category.id),
+          )}
+          title="Our Ministry Videos"
+          type="videos"
+          limit={3}
+        />
         <section className="fwt-contact">
           <div className="fwt-contact-icon">
             <MessageCircle size={27} />
@@ -238,7 +266,6 @@ export default function FounderWifeTestimony() {
           <PrayerContact title="ONLINE PRAYER PHONE NUMBER" />
           {/* <PrayerContact title="EMERGENCY PRAYER CALL NUMBER" /> */}
         </section>
-
 
         <section className="fwt-signature">
           <p>With kind regards,</p>

@@ -195,7 +195,7 @@ function AboutUs() {
               </p>
             </div>
 
-            <Link to="/founders-testimony" className="about-button">
+            <Link to="/about-us/founder-testimony" className="about-button">
               Read Founder’s Testimony <ArrowRight size={18} />
             </Link>
           </div>
