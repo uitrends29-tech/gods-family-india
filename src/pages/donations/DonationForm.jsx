@@ -8,6 +8,10 @@ import {
   CheckCircle2,
 } from "lucide-react";
 import "../../styles/pages/DonationForm.css";
+import UpiQrPayment from "../../components/common/UpiQrPayment";
+import onlineDonationQr from "../../assets/online-donation-upi.jpeg";
+import onlineDonationQr2 from "../../assets/online-donation-upi-2.jpeg";
+
 
 const indianOptions = [
   "Monthly 300/- Rupees",
@@ -531,8 +535,29 @@ function DonationForm() {
                   {successMessage}
                 </p>
               )}
+
+              
             </div>
           </form>
+
+           <UpiQrPayment
+                                accounts={[
+                                  {
+                                    id: "online-prayer-tower-upi",
+                                    title: "ONLINE PRAYER TOWER INDIA",
+                                    image: onlineDonationQr,
+                                    upiId: "godsfamily2000-1@oksbi",
+                                    mobileNumber: "8754054789",
+                                  },
+                                  {
+                                    id: "other-payment-qr",
+                                    title: "GOD'S FAMILY INDIA",
+                                    image: onlineDonationQr2,
+                                    upiId: "godsfamily2000-1@oksbi",
+                                    mobileNumber: "9677486631",
+                                  },
+                                ]}
+                              />
 
           {/* BIBLE VERSES */}
           <section className="donation-verses">
