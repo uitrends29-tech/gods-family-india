@@ -54,7 +54,7 @@ function Footer() {
 
           <div className="footer-socials">
             <a
-              href="https://www.facebook.com/godsfamily2001"
+              href="https://www.facebook.com/OnlinePrayerTowerIndia/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
@@ -72,7 +72,7 @@ function Footer() {
             </a>
 
             <a
-              href="https://www.youtube.com/@GodFamilyIndia"
+              href="https://www.youtube.com/@OnlinePrayerTowerIndia"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="YouTube"
