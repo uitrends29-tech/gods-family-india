@@ -1,29 +1,55 @@
 
-import "../../styles/components/galleries/CompassionImages.css";
-
-
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import "../../styles/components/galleries/CompassionImages.css";
 
-const images = [
-  { src: "/src/assets/images/ministry/compassion/compassion-1.jpg", title: "Love and Compassion" },
-  { src: "/src/assets/images/ministry/compassion/compassion-2.jpeg", title: "Serving with Love" },
-  { src: "/src/assets/images/ministry/compassion/compassion-3.jpg", title: "Sharing God's Love" },
-  { src: "/src/assets/images/ministry/compassion/compassion-4.jpg", title: "Caring for Others" },
-  { src: "/src/assets/images/ministry/compassion/compassion-5.jpg", title: "Compassion in Action" },
-  { src: "/src/assets/images/ministry/compassion/compassion-6.jpg", title: "Serving People" },
-  { src: "/src/assets/images/ministry/compassion/compassion-7.jpg", title: "Extending a Helping Hand" },
-  { src: "/src/assets/images/ministry/compassion/compassion-8.jpg", title: "Sharing Hope" },
-  { src: "/src/assets/images/ministry/compassion/compassion-9.jpeg", title: "Together in Compassion" },
-  { src: "/src/assets/images/ministry/compassion/compassion-10.jpeg", title: "A Heart to Serve" },
-  { src: "/src/assets/images/ministry/compassion/compassion-11.jpeg", title: "Care and Encouragement" },
-  { src: "/src/assets/images/ministry/compassion/compassion-12.jpeg", title: "Serving the Community" },
-  { src: "/src/assets/images/ministry/compassion/compassion-13.jpeg", title: "Love Through Action" },
+const imageModules = import.meta.glob(
+  "../../assets/images/ministry/compassion/*.{jpg,jpeg,png,webp}",
+  {
+    eager: true,
+    query: "?url",
+    import: "default",
+  }
+);
+
+const imageTitles = [
+  "Love and Compassion",
+  "Serving with Love",
+  "Sharing God's Love",
+  "Caring for Others",
+  "Compassion in Action",
+  "Serving People",
+  "Extending a Helping Hand",
+  "Sharing Hope",
+  "Together in Compassion",
+  "A Heart to Serve",
+  "Care and Encouragement",
+  "Serving the Community",
+  "Love Through Action",
 ];
 
+const images = Object.entries(imageModules)
+  .sort(([a], [b]) => {
+    const getNumber = (path) =>
+      Number(path.match(/compassion-(\d+)/)?.[1] || 0);
+
+    return getNumber(a) - getNumber(b);
+  })
+  .map(([path, src], index) => ({
+    src,
+    title: imageTitles[index] || `Love and Compassion ${index + 1}`,
+  }));
+
 function CompassionImages({ limit }) {
-  const displayedImages = limit ? images.slice(0, limit) : images;
+  const displayedImages = limit
+    ? images.slice(0, limit)
+    : images;
+
   const [current, setCurrent] = useState(0);
+
+  useEffect(() => {
+    setCurrent(0);
+  }, [limit]);
 
   useEffect(() => {
     if (displayedImages.length <= 1) return;
@@ -34,6 +60,10 @@ function CompassionImages({ limit }) {
 
     return () => clearInterval(timer);
   }, [displayedImages.length]);
+
+  if (!displayedImages.length) {
+    return <p>No Compassion Ministry images found.</p>;
+  }
 
   const previousSlide = () => {
     setCurrent((prev) =>
@@ -57,33 +87,39 @@ function CompassionImages({ limit }) {
           <h3>{displayedImages[current].title}</h3>
         </div>
 
-        <button
-          className="compassion-arrow compassion-prev"
-          onClick={previousSlide}
-          aria-label="Previous image"
-        >
-          <ChevronLeft />
-        </button>
+        {displayedImages.length > 1 && (
+          <>
+            <button
+              className="compassion-arrow compassion-prev"
+              onClick={previousSlide}
+              aria-label="Previous image"
+            >
+              <ChevronLeft />
+            </button>
 
-        <button
-          className="compassion-arrow compassion-next"
-          onClick={nextSlide}
-          aria-label="Next image"
-        >
-          <ChevronRight />
-        </button>
+            <button
+              className="compassion-arrow compassion-next"
+              onClick={nextSlide}
+              aria-label="Next image"
+            >
+              <ChevronRight />
+            </button>
+          </>
+        )}
       </div>
 
-      <div className="compassion-dots">
-        {displayedImages.map((_, index) => (
-          <button
-            key={index}
-            className={current === index ? "active" : ""}
-            onClick={() => setCurrent(index)}
-            aria-label={`Go to image ${index + 1}`}
-          />
-        ))}
-      </div>
+      {displayedImages.length > 1 && (
+        <div className="compassion-dots">
+          {displayedImages.map((image, index) => (
+            <button
+              key={image.src}
+              className={current === index ? "active" : ""}
+              onClick={() => setCurrent(index)}
+              aria-label={`Go to image ${index + 1}`}
+            />
+          ))}
+        </div>
+      )}
     </div>
   );
 }
