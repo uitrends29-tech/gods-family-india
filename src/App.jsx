@@ -43,6 +43,7 @@ import { navigationItems } from "./data/navigation";
 import ScrollToTop from "./components/layout/ScrollToTop";
 import "./App.css";
 import PrayerRequest from "./pages/prayer/PrayerRequest";
+import CMC from "./pages/ministries/CMC";
 
 function PlaceholderPage() {
   const location = useLocation();
@@ -113,7 +114,7 @@ function AppRoutes() {
             path !== "/gallery" &&
             path !== "/gallery/photo-gallery" &&
             path !== "/gallery/video-gallery" &&
-            path !== "/prayer-request",
+            path !== "/prayer-request"
         ),
     ),
   ];
@@ -127,6 +128,7 @@ function AppRoutes() {
     "/church-planting": <ChurchPlanting />,
     "/love-and-compassion": <LoveAndCompassion />,
     "/meetings-programs": <MeetingsPrograms />,
+    "/compassion-mercy-care" : <CMC/>
   };
 
   return (

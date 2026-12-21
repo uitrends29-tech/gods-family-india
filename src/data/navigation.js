@@ -99,6 +99,10 @@ export const navigationItems = [
         label: "Children Ministry",
         path: "/love-and-compassion/children-ministry",
       },
+      {
+        label: "C.M.C.",
+        path: "/compassion-mercy-care"
+      }
     ],
   },
   {
