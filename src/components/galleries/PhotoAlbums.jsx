@@ -44,6 +44,13 @@ const poorChildrenFiles = import.meta.glob(
   { eager: true, query: "?url", import: "default" },
 );
 
+
+const christmasFiles = import.meta.glob(
+  "../../assets/images/ministry/christmas/*.{jpg,jpeg,png,webp}",
+  { eager: true, query: "?url", import: "default" },
+);
+
+
 const getImages = (files, prefix, category) =>
   Object.entries(files)
     .sort((a, b) => {
@@ -101,6 +108,12 @@ const poorChildrenImages = getImages(
   "Children Ministry",
 );
 
+const christmasImages = getImages(
+  christmasFiles,
+  "christmas",
+  "Christmas Program",
+);
+
 // All 10 original gallery categories in their original order.
 const albums = [
   {
@@ -145,6 +158,13 @@ const albums = [
       "Photographs of fasting prayers, spiritual gatherings, and dedicated times of prayer and worship.",
     images: fastingPrayerImages,
   },
+   {
+  id: "christmas",
+  title: "Christmas Program Gallery",
+  description:
+    "Photographs of Christmas celebrations, special worship services, Christmas songs, cultural programmes, decorations, fellowship and joyful moments shared with the GOD’S FAMILY community.",
+  images: christmasImages,
+},
   // {
   //   id: "prayer",
   //   title: "Prayer and Worship Gallery",
@@ -195,6 +215,7 @@ const albums = [
       "Photographs of Sunday School programs, Bible teaching, educational activities, children's fellowship, and suitable children's ministry events.",
     images: poorChildrenImages,
   },
+  
   // {
   //   id: "seminars",
   //   title: "Seminars and Camps Gallery",
