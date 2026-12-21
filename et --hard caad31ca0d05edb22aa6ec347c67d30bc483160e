@@ -1,0 +1,65 @@
+[33mcommit 1e66431622a610fc45fad4f458d7277c6ea834ee[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m)[m
+Author: Vishwani Patel <vishwanipatel494@gmail.com>
+Date:   Mon Dec 21 22:53:29 2026 +0530
+
+    feat: added new page CMC
+
+ dist.zip | Bin [31m243459675[m -> [32m0[m bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+[33mcommit ca0bf49e399e18c47d3f017fd43e1e99caac22ac[m
+Author: Vishwani Patel <vishwanipatel494@gmail.com>
+Date:   Mon Dec 21 22:51:30 2026 +0530
+
+    feat: added new page CMC
+
+ dist.zip | Bin [31m0[m -> [32m243459675[m bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+[33mcommit caad31ca0d05edb22aa6ec347c67d30bc483160e[m[33m ([m[1;31morigin/main[m[33m)[m
+Author: Vishwani Patel <vishwanipatel494@gmail.com>
+Date:   Mon Dec 21 21:46:22 2026 +0530
+
+    feat: added new page CMC
+
+ src/components/galleries/CompassionImages.jsx | 122 [32m+++++++++++++++++[m[31m---------[m
+ 1 file changed, 79 insertions(+), 43 deletions(-)
+
+[33mcommit 57b31fc7de5b3d45a6b99a65e9433ad2e3269334[m
+Author: Vishwani Patel <vishwanipatel494@gmail.com>
+Date:   Mon Dec 21 21:23:43 2026 +0530
+
+    feat: added new page CMC
+
+ .../images/ministry/christmas/christmas-1.jpg      | Bin [31m0[m -> [32m497246[m bytes
+ .../images/ministry/christmas/christmas-10.jpg     | Bin [31m0[m -> [32m857104[m bytes
+ .../images/ministry/christmas/christmas-11.jpg     | Bin [31m0[m -> [32m739179[m bytes
+ .../images/ministry/christmas/christmas-12.jpg     | Bin [31m0[m -> [32m760218[m bytes
+ .../images/ministry/christmas/christmas-13.jpg     | Bin [31m0[m -> [32m877889[m bytes
+ .../images/ministry/christmas/christmas-14.jpg     | Bin [31m0[m -> [32m679047[m bytes
+ .../images/ministry/christmas/christmas-15.jpg     | Bin [31m0[m -> [32m848212[m bytes
+ .../images/ministry/christmas/christmas-16.jpg     | Bin [31m0[m -> [32m731515[m bytes
+ .../images/ministry/christmas/christmas-17.jpg     | Bin [31m0[m -> [32m887561[m bytes
+ .../images/ministry/christmas/christmas-18.jpg     | Bin [31m0[m -> [32m877592[m bytes
+ .../images/ministry/christmas/christmas-19.jpg     | Bin [31m0[m -> [32m888546[m bytes
+ .../images/ministry/christmas/christmas-2.jpg      | Bin [31m0[m -> [32m658777[m bytes
+ .../images/ministry/christmas/christmas-20.jpg     | Bin [31m0[m -> [32m1139623[m bytes
+ .../images/ministry/christmas/christmas-21.jpg     | Bin [31m0[m -> [32m702199[m bytes
+ .../images/ministry/christmas/christmas-22.jpg     | Bin [31m0[m -> [32m169232[m bytes
+ .../images/ministry/christmas/christmas-23.jpg     | Bin [31m0[m -> [32m374501[m bytes
+ .../images/ministry/christmas/christmas-24.jpg     | Bin [31m0[m -> [32m379037[m bytes
+ .../images/ministry/christmas/christmas-25.jpg     | Bin [31m0[m -> [32m415170[m bytes
+ .../images/ministry/christmas/christmas-26.jpg     | Bin [31m0[m -> [32m354370[m bytes
+ .../images/ministry/christmas/christmas-27.jpg     | Bin [31m0[m -> [32m401830[m bytes
+ .../images/ministry/christmas/christmas-28.jpg     | Bin [31m0[m -> [32m461056[m bytes
+ .../images/ministry/christmas/christmas-29.jpg     | Bin [31m0[m -> [32m362466[m bytes
+ .../images/ministry/christmas/christmas-3.jpg      | Bin [31m0[m -> [32m711379[m bytes
+ .../images/ministry/christmas/christmas-4.jpg      | Bin [31m0[m -> [32m772583[m bytes
+ .../images/ministry/christmas/christmas-5.jpg      | Bin [31m0[m -> [32m757179[m bytes
+ .../images/ministry/christmas/christmas-6.jpg      | Bin [31m0[m -> [32m794825[m bytes
+ .../images/ministry/christmas/christmas-7.jpg      | Bin [31m0[m -> [32m706182[m bytes
+ .../images/ministry/christmas/christmas-8.jpg      | Bin [31m0[m -> [32m839150[m bytes
+ .../images/ministry/christmas/christmas-9.jpg      | Bin [31m0[m -> [32m802730[m bytes
+ src/components/galleries/PhotoAlbums.jsx           |  21 [32m+++++++++++++++++++++[m
+ src/pages/gallery/PhotoGallery.jsx                 |   1 [32m+[m
+ 31 files changed, 22 insertions(+)
