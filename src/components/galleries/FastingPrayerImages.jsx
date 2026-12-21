@@ -1,15 +1,38 @@
 
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+
 import "../../styles/components/galleries/FastingPrayerImages.css";
 
-const images = Array.from({ length: 20 }, (_, index) => ({
-  src: `/src/assets/images/ministry/fasting-prayer/fasting-prayer-${index + 1}.jpg`,
-  title: "Fasting Prayer Ministry",
-}));
+// Load images through Vite
+const fastingPrayerFiles = import.meta.glob(
+  "../../assets/images/ministry/fasting-prayer/*.{jpg,jpeg,png,webp}",
+  {
+    eager: true,
+    query: "?url",
+    import: "default",
+  }
+);
+
+// Sort images numerically
+const images = Object.entries(fastingPrayerFiles)
+  .sort(([a], [b]) => {
+    const getNumber = (path) =>
+      Number(path.match(/fasting-prayer-(\d+)/)?.[1] || 0);
+
+    return getNumber(a) - getNumber(b);
+  })
+  .map(([path, src], index) => ({
+    id: `fasting-prayer-${index + 1}`,
+    src,
+    title: "Fasting Prayer Ministry",
+  }));
 
 function FastingPrayerImages({ limit }) {
-  const displayedImages = limit ? images.slice(0, limit) : images;
+  const displayedImages = limit
+    ? images.slice(0, limit)
+    : images;
+
   const [current, setCurrent] = useState(0);
 
   useEffect(() => {
@@ -26,7 +49,9 @@ function FastingPrayerImages({ limit }) {
     return () => clearInterval(timer);
   }, [displayedImages.length]);
 
-  if (displayedImages.length === 0) return null;
+  if (!displayedImages.length) {
+    return <p>No Fasting Prayer Ministry images found.</p>;
+  }
 
   const previousSlide = () => {
     setCurrent((prev) =>
@@ -71,16 +96,18 @@ function FastingPrayerImages({ limit }) {
         )}
       </div>
 
-      <div className="fasting-dots">
-        {displayedImages.map((_, index) => (
-          <button
-            key={index}
-            className={current === index ? "active" : ""}
-            onClick={() => setCurrent(index)}
-            aria-label={`Go to image ${index + 1}`}
-          />
-        ))}
-      </div>
+      {displayedImages.length > 1 && (
+        <div className="fasting-dots">
+          {displayedImages.map((image, index) => (
+            <button
+              key={image.id}
+              className={current === index ? "active" : ""}
+              onClick={() => setCurrent(index)}
+              aria-label={`Go to image ${index + 1}`}
+            />
+          ))}
+        </div>
+      )}
     </div>
   );
 }
