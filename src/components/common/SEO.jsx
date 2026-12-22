@@ -5,7 +5,7 @@ export default function SEO({
   title,
   description,
   path = "",
-  image = "/og-image.jpg",
+  image = "/og-image.png",
 }) {
   const siteName = "GOD'S FAMILY INDIA";
   const siteUrl = "https://www.onlineprayertower.org";

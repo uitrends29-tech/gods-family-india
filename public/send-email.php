@@ -27,8 +27,8 @@ try {
     // LOAD CONFIGURATION
     // ==========================================
 
-    $config = require __DIR__ . '/../../email-config.php';
-require __DIR__ . '/../../vendor/autoload.php';
+    $config = require __DIR__ . '/../email-config.php';
+require __DIR__ . '/../vendor/autoload.php';
 
     $input = json_decode(file_get_contents('php://input'), true);
 
