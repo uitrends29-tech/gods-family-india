@@ -1,11 +1,28 @@
 
 <IfModule mod_rewrite.c>
-  RewriteEngine On
-  RewriteBase /
+    RewriteEngine On
 
-  RewriteRule ^index\.html$ - [L]
+    # Do not interfere with existing files and directories.
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
 
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule ^.*$ /index.html [L]
+    # Social media crawlers: Prayer Request
+    RewriteCond %{HTTP_USER_AGENT} (WhatsApp|facebookexternalhit|Facebot|Twitterbot|LinkedInBot|TelegramBot|Pinterest) [NC]
+    RewriteRule ^prayer-request/?$ social-preview.php [L]
+
+    # Social media crawlers: Contact Form
+    RewriteCond %{HTTP_USER_AGENT} (WhatsApp|facebookexternalhit|Facebot|Twitterbot|LinkedInBot|TelegramBot|Pinterest) [NC]
+    RewriteRule ^contact-us/?$ social-preview.php [L]
+
+    # Social media crawlers: Membership Form
+    RewriteCond %{HTTP_USER_AGENT} (WhatsApp|facebookexternalhit|Facebot|Twitterbot|LinkedInBot|TelegramBot|Pinterest) [NC]
+    RewriteRule ^donations/membership-form/?$ social-preview.php [L]
+
+    # Social media crawlers: Donation Form
+    RewriteCond %{HTTP_USER_AGENT} (WhatsApp|facebookexternalhit|Facebot|Twitterbot|LinkedInBot|TelegramBot|Pinterest) [NC]
+    RewriteRule ^donations/donation-form/?$ social-preview.php [L]
+
+    # React / Vite SPA fallback
+    RewriteRule ^ index.html [L]
 </IfModule>
