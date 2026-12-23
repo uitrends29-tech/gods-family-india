@@ -6,7 +6,6 @@ import "../styles/pages/Membership.css";
 import UpiQrPayment from "../components/common/UpiQrPayment";
 import onlineDonationQr from "../assets/online-donation-upi.jpeg";
 import onlineDonationQr2 from "../assets/online-donation-upi-2.jpeg";
-import logo from "../assets/logo.png";
 import SEO from "../components/common/SEO";
 
 export default function Membership() {
@@ -17,10 +16,10 @@ export default function Membership() {
   return (
     <>
     <SEO
-  title="Membership Form"
-  description="Become a member of GOD'S FAMILY INDIA. Join our worldwide prayer fellowship and support our ministry of prayer, evangelism, love and compassion."
+  title="Membership Form For NRI"
+  description="Become a member of GOD'S FAMILY INDIA. Join our worldwide prayer fellowship and receive lifetime prayer support."
   path="/donations/membership-form"
-  image={logo}
+  image="/images/membership-og.png"
 />
     <main className="membership-page">
       <section className="membership-hero">
