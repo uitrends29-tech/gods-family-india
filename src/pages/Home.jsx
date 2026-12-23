@@ -9,8 +9,10 @@ import {
   HandHeart,
   Church,
   Mail,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useCallback } from "react";
 import UpiQrPayment from "../components/common/UpiQrPayment";
 import onlineDonationQr from "../assets/online-donation-upi.jpeg";
 import onlineDonationQr2 from "../assets/online-donation-upi-2.jpeg";
@@ -25,6 +27,93 @@ import CombinedMinistryImages from "../components/galleries/CombinedMinistryImag
 import contactImage from "../assets/images/home/contact-us.png";
 import supportImage from "../assets/images/home/support-ministry.png";
 import membershipImage from "../assets/images/home/membership.png";
+const heroSlides = [
+  {
+    id: "home",
+    image: heroPrayer,
+    label: "GOD'S FAMILY INDIA PRESENTS",
+    title: "ONLINE PRAYER TOWER INDIA",
+    subtitle: "Serving God by Serving His People",
+    description:
+      "Healing, Baby Blessing / Gift of Child, Deliverance, Anointing, Miracle, Prophecy, Divine Peace, Divine Comfort and Family Blessings.",
+    scripture: "“For with God nothing shall be impossible.” — Luke 1:37 (KJV)",
+    primaryText: "Submit Prayer Request",
+    primaryPath: "/prayer-request",
+    secondaryText: "Discover Our Ministry",
+    secondaryPath: "/about-us",
+  },
+  {
+    id: "evangelism",
+    image: "/images/hero/evangelism.png",
+    label: "REACHING THE UNREACHED",
+    title: "EVANGELISM MINISTRY",
+    subtitle: "Proclaiming the Gospel of Jesus Christ",
+    description:
+      "Sharing the message of salvation, spreading the Gospel and reaching people with the love and truth of Jesus Christ.",
+    scripture:
+      "“Go ye into all the world, and preach the gospel.” — Mark 16:15 (KJV)",
+    primaryText: "Explore Evangelism",
+    primaryPath: "/evangelism",
+    secondaryText: "Join Our Mission",
+    secondaryPath: "/contact",
+  },
+  {
+    id: "compassion",
+    image: "/images/hero/love-and-compassion.png",
+    label: "SERVING HUMANITY WITH LOVE",
+    title: "LOVE AND COMPASSION",
+    subtitle: "Sharing God's Love With The Needy",
+    description:
+      "Extending love, mercy, care and practical support to poor, vulnerable and suffering communities.",
+    scripture: "“By love serve one another.” — Galatians 5:13 (KJV)",
+    primaryText: "Explore Our Ministry",
+    primaryPath: "/love-and-compassion",
+    secondaryText: "Support Our Ministry",
+    secondaryPath: "/donations",
+  },
+  {
+    id: "prayer",
+    image: "/images/hero/prayer-ministry.png",
+    label: "UNITED TOGETHER IN PRAYER",
+    title: "PRAYER AND COUNSELLING",
+    subtitle: "We Are Here To Pray With You",
+    description:
+      "Praying for individuals and families, offering biblical encouragement and sharing hope through the Word of God.",
+    scripture: "“Pray one for another.” — James 5:16 (KJV)",
+    primaryText: "Submit Prayer Request",
+    primaryPath: "/prayer-request",
+    secondaryText: "Prayer Ministry",
+    secondaryPath: "/prayer-counselling",
+  },
+  {
+    id: "discipleship",
+    image: "/images/hero/discipleship.png",
+    label: "GROWING TOGETHER IN CHRIST",
+    title: "DISCIPLESHIP MINISTRY",
+    subtitle: "Teaching God's Word and Making Disciples",
+    description:
+      "Encouraging believers to grow in faith, understand the Holy Bible and become faithful followers of Jesus Christ.",
+    scripture: "“Make disciples of all nations.” — Matthew 28:19 (KJV)",
+    primaryText: "Explore Discipleship",
+    primaryPath: "/discipleship",
+    secondaryText: "Connect With Us",
+    secondaryPath: "/contact",
+  },
+  {
+    id: "church",
+    image: "/images/hero/church-planting.png",
+    label: "BUILDING CHRISTIAN FELLOWSHIPS",
+    title: "CHURCH PLANTING MINISTRY",
+    subtitle: "Establishing Churches and Prayer Fellowships",
+    description:
+      "Working towards establishing churches, house churches, prayer cells and Christian fellowships among unreached communities.",
+    scripture: "“I will build my church.” — Matthew 16:18 (KJV)",
+    primaryText: "Explore Church Planting",
+    primaryPath: "/church-planting",
+    secondaryText: "Join Our Mission",
+    secondaryPath: "/contact",
+  },
+];
 
 const ministries = [
   {
@@ -148,6 +237,34 @@ const ministryCommitments = [
 
 function Home() {
   const [activeVerse, setActiveVerse] = useState(0);
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  const nextSlide = useCallback(() => {
+    setActiveSlide((current) => (current + 1) % heroSlides.length);
+  }, []);
+
+  const previousSlide = () => {
+    setActiveSlide(
+      (current) => (current - 1 + heroSlides.length) % heroSlides.length,
+    );
+  };
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setActiveVerse((current) => (current + 1) % bibleVerses.length);
+    }, 5000);
+
+    return () => clearInterval(timer);
+  }, []);
+
+  useEffect(() => {
+    const timer = setInterval(nextSlide, 6000);
+
+    return () => clearInterval(timer);
+  }, [nextSlide]);
+
+  const currentSlide = heroSlides[activeSlide];
+
   useEffect(() => {
     const timer = setInterval(() => {
       setActiveVerse((current) => (current + 1) % bibleVerses.length);
@@ -165,50 +282,87 @@ function Home() {
       />
       <main className="home-page">
         {/* HERO SECTION */}
-        <section
-          className="home-hero"
-          style={{ backgroundImage: `url(${heroPrayer})` }}
-        >
+        {/* HERO IMAGE SLIDER */}
+        <section className="home-hero">
+          {heroSlides.map((slide, index) => (
+            <div
+              key={slide.id}
+              className={`home-hero-slide ${
+                activeSlide === index ? "active" : ""
+              }`}
+              style={{ backgroundImage: `url("${slide.image}")` }}
+              aria-hidden={activeSlide !== index}
+            />
+          ))}
+
           <div className="home-hero-overlay">
-            <div className="container home-hero-content">
-              <span className="home-hero-label">
-                GOD'S FAMILY INDIA PRESENTS
-              </span>
+            <div className="container home-hero-content" key={currentSlide.id}>
+              <span className="home-hero-label">{currentSlide.label}</span>
 
-              <h1>ONLINE PRAYER TOWER INDIA</h1>
+              <h1>{currentSlide.title}</h1>
 
-              <p className="home-hero-subtitle">
-                Serving God by Serving His People
-              </p>
+              <p className="home-hero-subtitle">{currentSlide.subtitle}</p>
 
               <p className="home-hero-description">
-                Healing, Baby Blessing / Gift of Child, Deliverance, Anointing,
-                Miracle, Prophecy, Divine Peace, Divine Comfort and Family
-                Blessings.
+                {currentSlide.description}
               </p>
 
               <div className="home-hero-buttons">
                 <Link
-                  to="/prayer-request"
+                  to={currentSlide.primaryPath}
                   className="home-button home-button-primary"
                 >
                   <HeartHandshake size={19} />
-                  Submit Prayer Request
+                  {currentSlide.primaryText}
                 </Link>
 
                 <Link
-                  to="/about-us"
+                  to={currentSlide.secondaryPath}
                   className="home-button home-button-outline"
                 >
-                  Discover Our Ministry
+                  {currentSlide.secondaryText}
                   <ArrowRight size={18} />
                 </Link>
               </div>
 
-              <p className="home-hero-scripture">
-                “For with God nothing shall be impossible.” — Luke 1:37 (KJV)
-              </p>
+              <p className="home-hero-scripture">{currentSlide.scripture}</p>
             </div>
+          </div>
+
+          {/* Previous button */}
+          <button
+            type="button"
+            className="home-hero-arrow home-hero-prev"
+            onClick={previousSlide}
+            aria-label="Previous slide"
+          >
+            <ChevronLeft size={26} />
+          </button>
+
+          {/* Next button */}
+          <button
+            type="button"
+            className="home-hero-arrow home-hero-next"
+            onClick={nextSlide}
+            aria-label="Next slide"
+          >
+            <ChevronRight size={26} />
+          </button>
+
+          {/* Slide indicators */}
+          <div className="home-hero-dots">
+            {heroSlides.map((slide, index) => (
+              <button
+                type="button"
+                key={slide.id}
+                className={`home-hero-dot ${
+                  activeSlide === index ? "active" : ""
+                }`}
+                onClick={() => setActiveSlide(index)}
+                aria-label={`Go to slide ${index + 1}`}
+                aria-current={activeSlide === index ? "true" : undefined}
+              />
+            ))}
           </div>
         </section>
 

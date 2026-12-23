@@ -12,7 +12,6 @@ import UpiQrPayment from "../../components/common/UpiQrPayment";
 import onlineDonationQr from "../../assets/online-donation-upi.jpeg";
 import onlineDonationQr2 from "../../assets/online-donation-upi-2.jpeg";
 
-
 const indianOptions = [
   "Monthly 300/- Rupees",
   "Monthly 500/- Rupees",
@@ -259,7 +258,7 @@ function DonationForm() {
   return (
     <main className="donation-form-page">
       {/* HERO */}
-      <section className="donation-hero">
+      {/* <section className="donation-hero">
         <div className="container">
           <span className="donation-hero-label">
             <HeartHandshake size={17} />
@@ -268,296 +267,324 @@ function DonationForm() {
           <h1>Donation Form</h1>
           <p>Your Voluntary Contribution Can Help Support the Work of God</p>
         </div>
-      </section>
+      </section> */}
 
       <section className="donation-form-section">
         <div className="container">
-          {/* INTRODUCTION */}
-          <div className="donation-intro">
-            <span className="donation-eyebrow">SUPPORT OUR MINISTRY</span>
-            <h2>
-              Your Voluntary Contribution Can Help Support the Work of God
-            </h2>
+          <div className="donation-layout">
+            {/* LEFT INFORMATION PANEL */}
+            <aside className="donation-info-panel">
+              <div className="donation-info-content">
+                <span className="donation-hero-label">
+                  <HeartHandshake size={17} />
+                  GOD'S FAMILY INDIA
+                </span>
 
-            <p>
-              Thank you for considering a voluntary donation to ONLINE PRAYER
-              TOWER INDIA - GOD'S FAMILY INDIA.
-            </p>
+                <h1>Support God's Family Ministry</h1>
 
-            <p>
-              We appreciate your willingness to partner with us in prayer and in
-              the work of Gospel proclamation, spiritual encouragement, and love
-              and compassion.
-            </p>
+                <p className="donation-info-lead">
+                  Your voluntary contribution can help support the work of God
+                  and extend love, care and compassion to people in need.
+                </p>
 
-            <p>
-              Please complete the following suggested form to inform the
-              ministry about your contribution.
-            </p>
+                <div className="donation-info-divider" />
+
+                <h2>SUPPORT OUR MINISTRY</h2>
+
+                <p>
+                  Thank you for considering a voluntary donation to ONLINE
+                  PRAYER TOWER INDIA - GOD'S FAMILY INDIA.
+                </p>
+
+                <p>
+                  We appreciate your willingness to partner with us in prayer
+                  and in the work of Gospel proclamation, spiritual
+                  encouragement, and love and compassion.
+                </p>
+
+                <p>
+                  Your support helps us reach poor and needy families, children,
+                  widows, orphaned people and others who need care and
+                  encouragement.
+                </p>
+
+                <div className="donation-info-bottom">
+                  <HeartHandshake size={24} />
+                  <div>
+                    <strong>Every Contribution Matters</strong>
+                    <span>
+                      Become a blessing to someone in need through your prayers
+                      and voluntary support.
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </aside>
+
+            {/* RIGHT DONATION FORM */}
+            <div className="donation-form-column">
+              <div className="donation-mobile-intro">
+                <span className="donation-mobile-label">
+                  <HeartHandshake size={16} />
+                  GOD'S FAMILY INDIA
+                </span>
+
+                <p>
+                  KINDLY JOIN WITH US to share GOD'S truth, power, glory,
+                  holiness, righteousness, love, care and compassion, and the
+                  message of salvation and eternal hope with people and families
+                  around the world.
+                </p>
+
+                <h2>KINDLY FILL THIS DONATION FORM</h2>
+              </div>
+              <form className="donation-form" onSubmit={handleSubmit}>
+                {/* COUNTRY SELECTOR */}
+                <div className="donation-country-selector">
+                  <button
+                    type="button"
+                    className={`donation-country-option ${
+                      countryType === "india" ? "active" : ""
+                    }`}
+                    onClick={() => handleCountryChange("india")}
+                  >
+                    <Smartphone size={19} />
+                    <span>
+                      <strong>Indian Residency</strong>
+                      <small>Donation Form English INR</small>
+                    </span>
+                    {countryType === "india" && <CheckCircle2 size={19} />}
+                  </button>
+
+                  <button
+                    type="button"
+                    className={`donation-country-option ${
+                      countryType === "international" ? "active" : ""
+                    }`}
+                    onClick={() => handleCountryChange("international")}
+                  >
+                    <Globe size={19} />
+                    <span>
+                      <strong>People Abroad</strong>
+                      <small>Donation Form USD</small>
+                    </span>
+                    {countryType === "international" && (
+                      <CheckCircle2 size={19} />
+                    )}
+                  </button>
+                </div>
+
+                {/* PERSONAL DETAILS */}
+                <div className="donation-form-block">
+                  <h3>Personal Information</h3>
+
+                  <div className="donation-fields-grid">
+                    <label className="donation-field">
+                      <span>Full Name *</span>
+                      <input
+                        name="fullName"
+                        value={formData.fullName}
+                        onChange={handleChange}
+                        placeholder="Write Your Full Name"
+                        required
+                      />
+                    </label>
+
+                    <label className="donation-field">
+                      <span>Father Name *</span>
+                      <input
+                        name="fatherName"
+                        value={formData.fatherName}
+                        onChange={handleChange}
+                        placeholder="Write Your Father Name"
+                        required
+                      />
+                    </label>
+
+                    <label className="donation-field">
+                      <span>Spouse Name</span>
+                      <input
+                        name="spouseName"
+                        value={formData.spouseName}
+                        onChange={handleChange}
+                        placeholder="Your Spouse Name (If Married)"
+                      />
+                    </label>
+
+                    <label className="donation-field">
+                      <span>Age *</span>
+                      <input
+                        type="number"
+                        name="age"
+                        value={formData.age}
+                        onChange={handleChange}
+                        placeholder="Write Your Age"
+                        min="1"
+                        required
+                      />
+                    </label>
+
+                    <label className="donation-field">
+                      <span>Occupation *</span>
+                      <input
+                        name="occupation"
+                        value={formData.occupation}
+                        onChange={handleChange}
+                        placeholder="Write Your Occupation"
+                        required
+                      />
+                    </label>
+
+                    <label className="donation-field">
+                      <span>State & Country Name *</span>
+                      <input
+                        name="stateCountry"
+                        value={formData.stateCountry}
+                        onChange={handleChange}
+                        placeholder="Write Your State & Country Name"
+                        required
+                      />
+                    </label>
+
+                    <label className="donation-field donation-field-full">
+                      <span>Permanent Address *</span>
+                      <textarea
+                        name="permanentAddress"
+                        value={formData.permanentAddress}
+                        onChange={handleChange}
+                        placeholder="Write Your Permanent Address"
+                        rows="3"
+                        required
+                      />
+                    </label>
+
+                    <label className="donation-field">
+                      <span>Mobile Number *</span>
+                      <input
+                        type="tel"
+                        name="mobile"
+                        value={formData.mobile}
+                        onChange={handleChange}
+                        placeholder="Write Your Mobile Number"
+                        required
+                      />
+                    </label>
+
+                    <label className="donation-field">
+                      <span>
+                        Email ID {countryType === "international" && "*"}
+                      </span>
+                      <input
+                        type="email"
+                        name="email"
+                        value={formData.email}
+                        onChange={handleChange}
+                        placeholder="Write Your Email ID"
+                        required={countryType === "international"}
+                      />
+                    </label>
+
+                    <label className="donation-field donation-field-full">
+                      <span>Prayer Request *</span>
+                      <textarea
+                        name="prayerRequest"
+                        value={formData.prayerRequest}
+                        onChange={handleChange}
+                        placeholder="Write Your Prayer Request in Brief"
+                        rows="4"
+                        required
+                      />
+                    </label>
+                  </div>
+                </div>
+
+                {/* DONATION OPTIONS */}
+                <div className="donation-form-block">
+                  <div className="donation-options-heading">
+                    <div>
+                      <h3>Membership Subscription / Donation</h3>
+                      <p>Select one or more donation options.</p>
+                    </div>
+                    <span className="donation-selected-count">
+                      {selectedOptions.length} Selected
+                    </span>
+                  </div>
+
+                  <div className="donation-options-grid">
+                    {options.map((option) => (
+                      <label className="donation-option" key={option}>
+                        <input
+                          type="checkbox"
+                          checked={selectedOptions.includes(option)}
+                          onChange={() => handleOptionChange(option)}
+                        />
+                        <span className="donation-custom-check">
+                          <CheckCircle2 size={17} />
+                        </span>
+                        <span>{option}</span>
+                      </label>
+                    ))}
+                  </div>
+                </div>
+
+                {/* PAYMENT INSTRUCTION */}
+                {countryType === "india" && (
+                  <div className="donation-payment-notice">
+                    <Smartphone size={23} />
+                    <div>
+                      <strong>GPay / PhonePe / Paytm</strong>
+                      <p>
+                        You may send your donation through GPay/Phone/Paytym No.
+                        8754054789 / 9677486631
+                      </p>
+                    </div>
+                  </div>
+                )}
+
+                <div className="donation-submit-area">
+                  {submitError && (
+                    <p className="donation-submit-error" role="alert">
+                      {submitError}
+                    </p>
+                  )}
+
+                  <button
+                    type="submit"
+                    className="donation-submit-button"
+                    disabled={isSending}
+                  >
+                    {isSending ? "Submitting..." : "Submit Donation Form"}
+                    {!isSending && <HeartHandshake size={18} />}
+                  </button>
+
+                  {successMessage && (
+                    <p className="donation-acknowledgement" role="status">
+                      {successMessage}
+                    </p>
+                  )}
+                </div>
+              </form>
+            </div>
           </div>
 
-          {/* FORM */}
-          <form className="donation-form" onSubmit={handleSubmit}>
-            <div className="donation-form-top">
-              <div className="donation-form-title">
-                <span className="donation-form-title-icon">
-                  <UserRound size={22} />
-                </span>
-                <div>
-                  <span className="donation-eyebrow">DONATION DETAILS</span>
-                  <h2>Donation Form</h2>
-                </div>
-              </div>
-
-              <p>
-                To Become A Member of GOD'S FAMILY (The Universal Family) Right
-                Now Kindly Fill This Online Membership Form and Submit; and Get
-                Life Time Prayer Support.
-              </p>
-            </div>
-
-            {/* COUNTRY SELECTOR */}
-            <div className="donation-country-selector">
-              <button
-                type="button"
-                className={`donation-country-option ${
-                  countryType === "india" ? "active" : ""
-                }`}
-                onClick={() => handleCountryChange("india")}
-              >
-                <Smartphone size={19} />
-                <span>
-                  <strong>Indian Residency</strong>
-                  <small>Donation Form English INR</small>
-                </span>
-                {countryType === "india" && <CheckCircle2 size={19} />}
-              </button>
-
-              <button
-                type="button"
-                className={`donation-country-option ${
-                  countryType === "international" ? "active" : ""
-                }`}
-                onClick={() => handleCountryChange("international")}
-              >
-                <Globe size={19} />
-                <span>
-                  <strong>People Abroad</strong>
-                  <small>Donation Form USD</small>
-                </span>
-                {countryType === "international" && <CheckCircle2 size={19} />}
-              </button>
-            </div>
-
-            {/* PERSONAL DETAILS */}
-            <div className="donation-form-block">
-              <h3>Personal Information</h3>
-
-              <div className="donation-fields-grid">
-                <label className="donation-field">
-                  <span>Full Name *</span>
-                  <input
-                    name="fullName"
-                    value={formData.fullName}
-                    onChange={handleChange}
-                    placeholder="Write Your Full Name"
-                    required
-                  />
-                </label>
-
-                <label className="donation-field">
-                  <span>Father Name *</span>
-                  <input
-                    name="fatherName"
-                    value={formData.fatherName}
-                    onChange={handleChange}
-                    placeholder="Write Your Father Name"
-                    required
-                  />
-                </label>
-
-                <label className="donation-field">
-                  <span>Spouse Name</span>
-                  <input
-                    name="spouseName"
-                    value={formData.spouseName}
-                    onChange={handleChange}
-                    placeholder="Your Spouse Name (If Married)"
-                  />
-                </label>
-
-                <label className="donation-field">
-                  <span>Age *</span>
-                  <input
-                    type="number"
-                    name="age"
-                    value={formData.age}
-                    onChange={handleChange}
-                    placeholder="Write Your Age"
-                    min="1"
-                    required
-                  />
-                </label>
-
-                <label className="donation-field">
-                  <span>Occupation *</span>
-                  <input
-                    name="occupation"
-                    value={formData.occupation}
-                    onChange={handleChange}
-                    placeholder="Write Your Occupation"
-                    required
-                  />
-                </label>
-
-                <label className="donation-field">
-                  <span>State & Country Name *</span>
-                  <input
-                    name="stateCountry"
-                    value={formData.stateCountry}
-                    onChange={handleChange}
-                    placeholder="Write Your State & Country Name"
-                    required
-                  />
-                </label>
-
-                <label className="donation-field donation-field-full">
-                  <span>Permanent Address *</span>
-                  <textarea
-                    name="permanentAddress"
-                    value={formData.permanentAddress}
-                    onChange={handleChange}
-                    placeholder="Write Your Permanent Address"
-                    rows="3"
-                    required
-                  />
-                </label>
-
-                <label className="donation-field">
-                  <span>Mobile Number *</span>
-                  <input
-                    type="tel"
-                    name="mobile"
-                    value={formData.mobile}
-                    onChange={handleChange}
-                    placeholder="Write Your Mobile Number"
-                    required
-                  />
-                </label>
-
-                <label className="donation-field">
-                  <span>Email ID {countryType === "international" && "*"}</span>
-                  <input
-                    type="email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleChange}
-                    placeholder="Write Your Email ID"
-                    required={countryType === "international"}
-                  />
-                </label>
-
-                <label className="donation-field donation-field-full">
-                  <span>Prayer Request *</span>
-                  <textarea
-                    name="prayerRequest"
-                    value={formData.prayerRequest}
-                    onChange={handleChange}
-                    placeholder="Write Your Prayer Request in Brief"
-                    rows="4"
-                    required
-                  />
-                </label>
-              </div>
-            </div>
-
-            {/* DONATION OPTIONS */}
-            <div className="donation-form-block">
-              <div className="donation-options-heading">
-                <div>
-                  <h3>Membership Subscription / Donation</h3>
-                  <p>Select one or more donation options.</p>
-                </div>
-                <span className="donation-selected-count">
-                  {selectedOptions.length} Selected
-                </span>
-              </div>
-
-              <div className="donation-options-grid">
-                {options.map((option) => (
-                  <label className="donation-option" key={option}>
-                    <input
-                      type="checkbox"
-                      checked={selectedOptions.includes(option)}
-                      onChange={() => handleOptionChange(option)}
-                    />
-                    <span className="donation-custom-check">
-                      <CheckCircle2 size={17} />
-                    </span>
-                    <span>{option}</span>
-                  </label>
-                ))}
-              </div>
-            </div>
-
-            {/* PAYMENT INSTRUCTION */}
-            {countryType === "india" && (
-              <div className="donation-payment-notice">
-                <Smartphone size={23} />
-                <div>
-                  <strong>GPay / PhonePe / Paytm</strong>
-                  <p>
-                    You may send your donation through GPay/Phone/Paytym No.
-                    8754054789 / 9677486631
-                  </p>
-                </div>
-              </div>
-            )}
-
-            <div className="donation-submit-area">
-              {submitError && (
-                <p className="donation-submit-error" role="alert">
-                  {submitError}
-                </p>
-              )}
-
-              <button
-                type="submit"
-                className="donation-submit-button"
-                disabled={isSending}
-              >
-                {isSending ? "Submitting..." : "Submit Donation Form"}
-                {!isSending && <HeartHandshake size={18} />}
-              </button>
-
-              {successMessage && (
-                <p className="donation-acknowledgement" role="status">
-                  {successMessage}
-                </p>
-              )}
-
-              
-            </div>
-          </form>
-
-           <UpiQrPayment
-                                accounts={[
-                                  {
-                                    id: "online-prayer-tower-upi",
-                                    title: "ONLINE PRAYER TOWER INDIA",
-                                    image: onlineDonationQr,
-                                    upiId: "godsfamily2000-1@oksbi",
-                                    mobileNumber: "8754054789",
-                                  },
-                                  {
-                                    id: "other-payment-qr",
-                                    title: "GOD'S FAMILY INDIA",
-                                    image: onlineDonationQr2,
-                                    upiId: "godsfamily2000-1@oksbi",
-                                    mobileNumber: "9677486631",
-                                  },
-                                ]}
-                              />
+          <UpiQrPayment
+            accounts={[
+              {
+                id: "online-prayer-tower-upi",
+                title: "ONLINE PRAYER TOWER INDIA",
+                image: onlineDonationQr,
+                upiId: "godsfamily2000-1@oksbi",
+                mobileNumber: "8754054789",
+              },
+              {
+                id: "other-payment-qr",
+                title: "GOD'S FAMILY INDIA",
+                image: onlineDonationQr2,
+                upiId: "godsfamily2000-1@oksbi",
+                mobileNumber: "9677486631",
+              },
+            ]}
+          />
 
           {/* BIBLE VERSES */}
           <section className="donation-verses">

@@ -1,3 +1,4 @@
+
 import { useMemo, useState } from "react";
 import {
   HeartHandshake,
@@ -9,6 +10,7 @@ import {
   Globe,
   CheckCircle2,
 } from "lucide-react";
+
 import "../../styles/pages/PrayerRequest.css";
 import SEO from "../../components/common/SEO";
 
@@ -62,6 +64,7 @@ const translations = {
     another: "Submit Another Prayer Request",
     sendError: "Unable to submit your prayer request. Please try again.",
   },
+
   hi: {
     eyebrow: "हम आपके साथ प्रार्थना करने के लिए यहाँ हैं",
     heading: "प्रार्थना अनुरोध फॉर्म",
@@ -112,6 +115,7 @@ function PrayerRequest() {
 
   const errors = useMemo(() => {
     const next = {};
+
     const requiredFields = [
       "fullName",
       "fatherName",
@@ -124,7 +128,9 @@ function PrayerRequest() {
     ];
 
     requiredFields.forEach((field) => {
-      if (!String(formData[field] || "").trim()) next[field] = t.required;
+      if (!String(formData[field] || "").trim()) {
+        next[field] = t.required;
+      }
     });
 
     if (
@@ -136,14 +142,18 @@ function PrayerRequest() {
 
     if (formData.mobile.trim()) {
       const digits = formData.mobile.replace(/\D/g, "");
-      if (digits.length < 7 || digits.length > 15)
+
+      if (digits.length < 7 || digits.length > 15) {
         next.mobile = t.invalidMobile;
+      }
     }
 
     if (formData.age.trim()) {
       const age = Number(formData.age);
-      if (!Number.isInteger(age) || age < 1 || age > 120)
+
+      if (!Number.isInteger(age) || age < 1 || age > 120) {
         next.age = t.invalidAge;
+      }
     }
 
     return next;
@@ -166,11 +176,15 @@ function PrayerRequest() {
     setShowErrors(true);
 
     if (Object.keys(errors).length > 0) {
-      const firstInvalid = document.querySelector(".prayer-field-error");
+      const firstInvalid = document.querySelector(
+        ".prayer-field-error"
+      );
+
       firstInvalid?.scrollIntoView({
         behavior: "smooth",
         block: "center",
       });
+
       return;
     }
 
@@ -197,11 +211,8 @@ function PrayerRequest() {
         throw new Error(result.message || t.sendError);
       }
 
-      // Clear all fields after successful submission
       setFormData({ ...initialForm });
       setShowErrors(false);
-
-      // Display acknowledgement below the submit button
       setSuccessMessage(t.success);
     } catch (error) {
       console.error("Prayer request email error:", error);
@@ -227,36 +238,95 @@ function PrayerRequest() {
       />
 
       <main className="prayer-request-page">
-        <section className="prayer-request-hero">
-          <div className="container">
-            <div className="prayer-request-hero-content">
-              <span className="prayer-request-eyebrow">
-                ONLINE PRAYER TOWER INDIA
-              </span>
-              <h1>
-                {language === "hi"
-                  ? "प्रार्थना अनुरोध फॉर्म"
-                  : "Prayer Request Form"}
-              </h1>
-              <p>{t.intro}</p>
-            </div>
-          </div>
-        </section>
-
         <section className="prayer-request-section">
           <div className="container">
+
+            {/* Desktop: Left Introduction + Right Form */}
             <div className="prayer-request-layout">
+
+              {/* LEFT SIDE HERO CONTENT */}
+              <aside className="prayer-request-info">
+                <div className="prayer-info-content">
+
+                  <span className="prayer-request-eyebrow">
+                    ONLINE PRAYER TOWER INDIA
+                  </span>
+
+                  <div className="prayer-info-icon">
+                    <HeartHandshake size={36} />
+                  </div>
+
+                  <h1>
+                    {language === "hi"
+                      ? "प्रार्थना अनुरोध फॉर्म"
+                      : "Prayer Request Form"}
+                  </h1>
+
+                  <p className="prayer-info-intro">
+                    {t.intro}
+                  </p>
+
+                  <div className="prayer-info-divider"></div>
+
+                  <h3>
+                    WE ARE HERE TO PRAY WITH YOU
+                  </h3>
+
+                  <p>
+                    Kindly fill out this prayer request form to receive
+                    our 24/7 Online Prayer Support for Divine Healing,
+                    Baby Blessing, Deliverance from Witchcraft and
+                    Black Magic, Divine Comfort, Spiritual Counselling
+                    and Guidance, the Message of Salvation and Eternal
+                    Hope during difficult circumstances, the Anointing
+                    of the Holy Spirit, Miracles, and All Kinds of
+                    Heavenly Blessings from the Almighty GOD.
+                  </p>
+
+                  <div className="prayer-info-bottom">
+                    <HandHeart size={23} />
+                    <span>
+                      Serving God by Serving His People.
+                    </span>
+                  </div>
+
+                </div>
+              </aside>
+
+              {/* RIGHT SIDE FORM CARD */}
               <div className="prayer-form-card">
+
+                {/* MOBILE INTRODUCTION */}
+                <div className="prayer-mobile-intro">
+                  <p>PRAYER REQUEST FORM</p>
+
+                  <p>
+                    KINDLY FILL OUT THIS PRAYER REQUEST FORM to receive
+                    our 24/7 Online Prayer Support for Divine Healing,
+                    Baby Blessing, Deliverance from Witchcraft and
+                    Black Magic, Divine Comfort, Spiritual Counselling
+                    and Guidance, the Message of Salvation and Eternal
+                    Hope during difficult circumstances, the Anointing
+                    of the Holy Spirit, Miracles, and All Kinds of
+                    Heavenly Blessings from the Almighty GOD.
+                  </p>
+
+                  <h2>KINDLY FILL THIS PRAYER REQUEST FORM</h2>
+                </div>
+
+                {/* FORM HEADING */}
                 <div className="prayer-form-heading">
                   <div className="prayer-form-icon">
                     <HeartHandshake size={25} />
                   </div>
+
                   <div>
                     <span>{t.eyebrow}</span>
                     <h2>{t.heading}</h2>
                   </div>
                 </div>
 
+                {/* LANGUAGE SELECTOR */}
                 <div
                   className="prayer-language-selector"
                   role="group"
@@ -264,37 +334,57 @@ function PrayerRequest() {
                 >
                   <button
                     type="button"
-                    className={`prayer-language-option ${language === "en" ? "active" : ""}`}
+                    className={`prayer-language-option ${
+                      language === "en" ? "active" : ""
+                    }`}
                     onClick={() => setLanguage("en")}
                   >
                     <Globe size={19} />
+
                     <span>
                       <strong>English</strong>
                       <small>Prayer Request Form</small>
                     </span>
-                    {language === "en" && <CheckCircle2 size={19} />}
+
+                    {language === "en" && (
+                      <CheckCircle2 size={19} />
+                    )}
                   </button>
 
                   <button
                     type="button"
-                    className={`prayer-language-option ${language === "hi" ? "active" : ""}`}
+                    className={`prayer-language-option ${
+                      language === "hi" ? "active" : ""
+                    }`}
                     onClick={() => setLanguage("hi")}
                   >
                     <Globe size={19} />
+
                     <span>
                       <strong>हिंदी</strong>
                       <small>प्रार्थना अनुरोध फॉर्म</small>
                     </span>
-                    {language === "hi" && <CheckCircle2 size={19} />}
+
+                    {language === "hi" && (
+                      <CheckCircle2 size={19} />
+                    )}
                   </button>
                 </div>
 
-                <p className="prayer-form-intro">{t.intro}</p>
+                <p className="prayer-form-intro">
+                  {t.intro}
+                </p>
 
+                {/* PRAYER REQUEST FORM */}
                 <form onSubmit={handleSubmit} noValidate>
+
                   <div className="prayer-form-grid">
+
                     <div className="prayer-field">
-                      <label htmlFor="fullName">{t.fullName} *</label>
+                      <label htmlFor="fullName">
+                        {t.fullName} *
+                      </label>
+
                       <input
                         id="fullName"
                         name="fullName"
@@ -302,13 +392,19 @@ function PrayerRequest() {
                         placeholder={t.fullNamePlaceholder}
                         value={formData.fullName}
                         onChange={handleChange}
-                        aria-invalid={Boolean(showErrors && errors.fullName)}
+                        aria-invalid={Boolean(
+                          showErrors && errors.fullName
+                        )}
                       />
+
                       {fieldError("fullName")}
                     </div>
 
                     <div className="prayer-field">
-                      <label htmlFor="fatherName">{t.fatherName} *</label>
+                      <label htmlFor="fatherName">
+                        {t.fatherName} *
+                      </label>
+
                       <input
                         id="fatherName"
                         name="fatherName"
@@ -316,13 +412,19 @@ function PrayerRequest() {
                         placeholder={t.fatherNamePlaceholder}
                         value={formData.fatherName}
                         onChange={handleChange}
-                        aria-invalid={Boolean(showErrors && errors.fatherName)}
+                        aria-invalid={Boolean(
+                          showErrors && errors.fatherName
+                        )}
                       />
+
                       {fieldError("fatherName")}
                     </div>
 
                     <div className="prayer-field">
-                      <label htmlFor="spouseName">{t.spouseName}</label>
+                      <label htmlFor="spouseName">
+                        {t.spouseName}
+                      </label>
+
                       <input
                         id="spouseName"
                         name="spouseName"
@@ -334,7 +436,10 @@ function PrayerRequest() {
                     </div>
 
                     <div className="prayer-field">
-                      <label htmlFor="age">{t.age} *</label>
+                      <label htmlFor="age">
+                        {t.age} *
+                      </label>
+
                       <input
                         id="age"
                         name="age"
@@ -345,13 +450,19 @@ function PrayerRequest() {
                         placeholder={t.agePlaceholder}
                         value={formData.age}
                         onChange={handleChange}
-                        aria-invalid={Boolean(showErrors && errors.age)}
+                        aria-invalid={Boolean(
+                          showErrors && errors.age
+                        )}
                       />
+
                       {fieldError("age")}
                     </div>
 
                     <div className="prayer-field">
-                      <label htmlFor="occupation">{t.occupation} *</label>
+                      <label htmlFor="occupation">
+                        {t.occupation} *
+                      </label>
+
                       <input
                         id="occupation"
                         name="occupation"
@@ -359,13 +470,19 @@ function PrayerRequest() {
                         placeholder={t.occupationPlaceholder}
                         value={formData.occupation}
                         onChange={handleChange}
-                        aria-invalid={Boolean(showErrors && errors.occupation)}
+                        aria-invalid={Boolean(
+                          showErrors && errors.occupation
+                        )}
                       />
+
                       {fieldError("occupation")}
                     </div>
 
                     <div className="prayer-field">
-                      <label htmlFor="stateCountry">{t.stateCountry} *</label>
+                      <label htmlFor="stateCountry">
+                        {t.stateCountry} *
+                      </label>
+
                       <input
                         id="stateCountry"
                         name="stateCountry"
@@ -374,14 +491,18 @@ function PrayerRequest() {
                         value={formData.stateCountry}
                         onChange={handleChange}
                         aria-invalid={Boolean(
-                          showErrors && errors.stateCountry,
+                          showErrors && errors.stateCountry
                         )}
                       />
+
                       {fieldError("stateCountry")}
                     </div>
 
                     <div className="prayer-field prayer-field-full">
-                      <label htmlFor="address">{t.address} *</label>
+                      <label htmlFor="address">
+                        {t.address} *
+                      </label>
+
                       <textarea
                         id="address"
                         name="address"
@@ -389,13 +510,19 @@ function PrayerRequest() {
                         placeholder={t.addressPlaceholder}
                         value={formData.address}
                         onChange={handleChange}
-                        aria-invalid={Boolean(showErrors && errors.address)}
+                        aria-invalid={Boolean(
+                          showErrors && errors.address
+                        )}
                       />
+
                       {fieldError("address")}
                     </div>
 
                     <div className="prayer-field">
-                      <label htmlFor="mobile">{t.mobile} *</label>
+                      <label htmlFor="mobile">
+                        {t.mobile} *
+                      </label>
+
                       <input
                         id="mobile"
                         name="mobile"
@@ -404,13 +531,19 @@ function PrayerRequest() {
                         placeholder={t.mobilePlaceholder}
                         value={formData.mobile}
                         onChange={handleChange}
-                        aria-invalid={Boolean(showErrors && errors.mobile)}
+                        aria-invalid={Boolean(
+                          showErrors && errors.mobile
+                        )}
                       />
+
                       {fieldError("mobile")}
                     </div>
 
                     <div className="prayer-field">
-                      <label htmlFor="email">{t.email}</label>
+                      <label htmlFor="email">
+                        {t.email}
+                      </label>
+
                       <input
                         id="email"
                         name="email"
@@ -418,13 +551,19 @@ function PrayerRequest() {
                         placeholder={t.emailPlaceholder}
                         value={formData.email}
                         onChange={handleChange}
-                        aria-invalid={Boolean(showErrors && errors.email)}
+                        aria-invalid={Boolean(
+                          showErrors && errors.email
+                        )}
                       />
+
                       {fieldError("email")}
                     </div>
 
                     <div className="prayer-field prayer-field-full">
-                      <label htmlFor="prayerRequest">{t.prayerRequest} *</label>
+                      <label htmlFor="prayerRequest">
+                        {t.prayerRequest} *
+                      </label>
+
                       <textarea
                         id="prayerRequest"
                         name="prayerRequest"
@@ -433,15 +572,20 @@ function PrayerRequest() {
                         value={formData.prayerRequest}
                         onChange={handleChange}
                         aria-invalid={Boolean(
-                          showErrors && errors.prayerRequest,
+                          showErrors && errors.prayerRequest
                         )}
                       />
+
                       {fieldError("prayerRequest")}
                     </div>
+
                   </div>
 
                   {submitError && (
-                    <p className="prayer-submit-error" role="alert">
+                    <p
+                      className="prayer-submit-error"
+                      role="alert"
+                    >
                       {submitError}
                     </p>
                   )}
@@ -452,176 +596,212 @@ function PrayerRequest() {
                     disabled={isSending}
                   >
                     {isSending ? t.sending : t.submit}
+
                     {!isSending && <Send size={17} />}
                   </button>
+
                   {successMessage && (
-                    <p className="prayer-acknowledgement" role="status">
+                    <p
+                      className="prayer-acknowledgement"
+                      role="status"
+                    >
                       {successMessage}
                     </p>
                   )}
+
                 </form>
               </div>
-
-              {/* Ministry Support Section */}
-              <section className="prayer-support-section">
-                <div className="prayer-support-intro">
-                  <div className="prayer-support-heading">
-                    <div className="prayer-support-icon">
-                      <HandHeart size={27} />
-                    </div>
-
-                    <div>
-                      <span>YOUR SUPPORT MAKES A DIFFERENCE</span>
-                      <h2>SUPPORT GOD'S FAMILY MINISTRY</h2>
-                    </div>
-                  </div>
-
-                  <p>
-                    We humbly request your generous prayers and financial
-                    support for GOD'S FAMILY MINISTRY. Your cheerful donations
-                    help us spread the Gospel of Jesus Christ, win souls,
-                    support poor and needy families, care for orphans, widows,
-                    blind, disabled and destitute people, and extend God's love
-                    and compassion to the suffering. Every contribution, however
-                    small, makes a meaningful difference. Become a blessing to
-                    someone in need. May God abundantly bless you and your
-                    family.
-                  </p>
-
-                  <strong>
-                    Thank you for your love, prayers and generous support!
-                  </strong>
-                </div>
-
-                {/* Bank and Money Transfer Cards */}
-                <div className="prayer-bank-grid">
-                  {/* Bank Account 1 */}
-                  <div className="prayer-bank-card">
-                    <div className="prayer-bank-heading">
-                      <Landmark size={21} />
-                      <h3>Bank Detail for Direct Transaction</h3>
-                    </div>
-
-                    <div className="prayer-bank-person">
-                      <h4>Pranaya Ranjan Pani P</h4>
-
-                      <p>
-                        <b>SBI A/C No.:</b> 33321029851
-                      </p>
-                      <p>
-                        <b>IFSC:</b> SBIN0013074
-                      </p>
-                      <p>
-                        <b>SWIFT Code:</b> SBININBB473
-                      </p>
-                      <p>
-                        <b>Branch Code:</b> 13074
-                      </p>
-                      <p>
-                        <b>MICR:</b> 632002100
-                      </p>
-                      <p>
-                        <b>CIF No:</b> 86955694425
-                      </p>
-                      <p>
-                        <b>Branch Name:</b> Katpadi Branch Vellore, Tamilnadu
-                        State, India.
-                      </p>
-                      <p>
-                        <b>Mobile No.:</b> +918754054789
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Bank Account 2 */}
-                  <div className="prayer-bank-card">
-                    <div className="prayer-bank-heading">
-                      <Landmark size={21} />
-                      <h3>Bank Detail for Direct Transaction</h3>
-                    </div>
-
-                    <div className="prayer-bank-person">
-                      <h4>CHRISTADASI PANI</h4>
-
-                      <p>
-                        <b>SBI A/C No.:</b> 20270942294
-                      </p>
-                      <p>
-                        <b>IFSC:</b> SBIN0013074
-                      </p>
-                      <p>
-                        <b>SWIFT Code:</b> SBININBB473
-                      </p>
-                      <p>
-                        <b>Branch Code:</b> 13074
-                      </p>
-                      <p>
-                        <b>MICR:</b> 632002100
-                      </p>
-                      <p>
-                        <b>CIF No:</b> 86955694425
-                      </p>
-                      <p>
-                        <b>Branch Name:</b> Katpadi Branch Vellore, Tamilnadu
-                        State, India.
-                      </p>
-                      <p>
-                        <b>Mobile No.:</b> +919677486631
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Western Union 1 */}
-                  <div className="prayer-bank-card">
-                    <div className="prayer-bank-heading">
-                      <MapPin size={21} />
-                      <h3>Western Union Money and Money Graham Details</h3>
-                    </div>
-
-                    <div className="prayer-bank-person">
-                      <h4>Pranaya Ranjan Pani</h4>
-
-                      <p>No. 18, 3rd Main Road Bharathinagar</p>
-                      <p>3rd Cross, Dharapadavedu, Katpadi,</p>
-                      <p>Vellore-632007, Tamilnadu State, India.</p>
-                      <p>
-                        <b>Mobile No.:</b> +918754054789
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Western Union 2 */}
-                  <div className="prayer-bank-card">
-                    <div className="prayer-bank-heading">
-                      <MapPin size={21} />
-                      <h3>Western Union Money and Money Graham Details</h3>
-                    </div>
-
-                    <div className="prayer-bank-person">
-                      <h4>CHRISTADASI PANI</h4>
-
-                      <p>W/O - Pranaya Ranjan Pani</p>
-                      <p>No. 18, 3rd Main Road Bharathinagar</p>
-                      <p>3rd Cross, Dharapadavedu, Katpadi,</p>
-                      <p>Vellore-632007, Tamilnadu State, India.</p>
-                      <p>
-                        <b>Mobile No.:</b> +919677486631
-                      </p>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Urgent Prayer Contact */}
-                <div className="prayer-contact-note">
-                  <Phone size={21} />
-
-                  <p>
-                    If your prayer request is very urgent, then you can call us
-                    over the phone.
-                  </p>
-                </div>
-              </section>
             </div>
+
+            {/* MINISTRY SUPPORT SECTION - BELOW BOTH COLUMNS */}
+            <section className="prayer-support-section">
+
+              <div className="prayer-support-intro">
+
+                <div className="prayer-support-heading">
+                  <div className="prayer-support-icon">
+                    <HandHeart size={27} />
+                  </div>
+
+                  <div>
+                    <span>
+                      YOUR SUPPORT MAKES A DIFFERENCE
+                    </span>
+
+                    <h2>
+                      SUPPORT GOD'S FAMILY MINISTRY
+                    </h2>
+                  </div>
+                </div>
+
+                <p>
+                  We humbly request your generous prayers and financial
+                  support for GOD'S FAMILY MINISTRY. Your cheerful donations
+                  help us spread the Gospel of Jesus Christ, win souls,
+                  support poor and needy families, care for orphans, widows,
+                  blind, disabled and destitute people, and extend God's love
+                  and compassion to the suffering. Every contribution, however
+                  small, makes a meaningful difference. Become a blessing to
+                  someone in need. May God abundantly bless you and your
+                  family.
+                </p>
+
+                <strong>
+                  Thank you for your love, prayers and generous support!
+                </strong>
+              </div>
+
+              {/* BANK AND MONEY TRANSFER CARDS */}
+              <div className="prayer-bank-grid">
+
+                {/* BANK ACCOUNT 1 */}
+                <div className="prayer-bank-card">
+                  <div className="prayer-bank-heading">
+                    <Landmark size={21} />
+                    <h3>Bank Detail for Direct Transaction</h3>
+                  </div>
+
+                  <div className="prayer-bank-person">
+                    <h4>Pranaya Ranjan Pani P</h4>
+
+                    <p>
+                      <b>SBI A/C No.:</b> 33321029851
+                    </p>
+
+                    <p>
+                      <b>IFSC:</b> SBIN0013074
+                    </p>
+
+                    <p>
+                      <b>SWIFT Code:</b> SBININBB473
+                    </p>
+
+                    <p>
+                      <b>Branch Code:</b> 13074
+                    </p>
+
+                    <p>
+                      <b>MICR:</b> 632002100
+                    </p>
+
+                    <p>
+                      <b>CIF No:</b> 86955694425
+                    </p>
+
+                    <p>
+                      <b>Branch Name:</b> Katpadi Branch Vellore,
+                      Tamilnadu State, India.
+                    </p>
+
+                    <p>
+                      <b>Mobile No.:</b> +918754054789
+                    </p>
+                  </div>
+                </div>
+
+                {/* BANK ACCOUNT 2 */}
+                <div className="prayer-bank-card">
+                  <div className="prayer-bank-heading">
+                    <Landmark size={21} />
+                    <h3>Bank Detail for Direct Transaction</h3>
+                  </div>
+
+                  <div className="prayer-bank-person">
+                    <h4>CHRISTADASI PANI</h4>
+
+                    <p>
+                      <b>SBI A/C No.:</b> 20270942294
+                    </p>
+
+                    <p>
+                      <b>IFSC:</b> SBIN0013074
+                    </p>
+
+                    <p>
+                      <b>SWIFT Code:</b> SBININBB473
+                    </p>
+
+                    <p>
+                      <b>Branch Code:</b> 13074
+                    </p>
+
+                    <p>
+                      <b>MICR:</b> 632002100
+                    </p>
+
+                    <p>
+                      <b>CIF No:</b> 86955694425
+                    </p>
+
+                    <p>
+                      <b>Branch Name:</b> Katpadi Branch Vellore,
+                      Tamilnadu State, India.
+                    </p>
+
+                    <p>
+                      <b>Mobile No.:</b> +919677486631
+                    </p>
+                  </div>
+                </div>
+
+                {/* WESTERN UNION 1 */}
+                <div className="prayer-bank-card">
+                  <div className="prayer-bank-heading">
+                    <MapPin size={21} />
+                    <h3>
+                      Western Union Money and Money Graham Details
+                    </h3>
+                  </div>
+
+                  <div className="prayer-bank-person">
+                    <h4>Pranaya Ranjan Pani</h4>
+
+                    <p>No. 18, 3rd Main Road Bharathinagar</p>
+                    <p>3rd Cross, Dharapadavedu, Katpadi,</p>
+                    <p>Vellore-632007, Tamilnadu State, India.</p>
+
+                    <p>
+                      <b>Mobile No.:</b> +918754054789
+                    </p>
+                  </div>
+                </div>
+
+                {/* WESTERN UNION 2 */}
+                <div className="prayer-bank-card">
+                  <div className="prayer-bank-heading">
+                    <MapPin size={21} />
+                    <h3>
+                      Western Union Money and Money Graham Details
+                    </h3>
+                  </div>
+
+                  <div className="prayer-bank-person">
+                    <h4>CHRISTADASI PANI</h4>
+
+                    <p>W/O - Pranaya Ranjan Pani</p>
+                    <p>No. 18, 3rd Main Road Bharathinagar</p>
+                    <p>3rd Cross, Dharapadavedu, Katpadi,</p>
+                    <p>Vellore-632007, Tamilnadu State, India.</p>
+
+                    <p>
+                      <b>Mobile No.:</b> +919677486631
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+
+              {/* URGENT PRAYER CONTACT */}
+              <div className="prayer-contact-note">
+                <Phone size={21} />
+
+                <p>
+                  If your prayer request is very urgent, then you can
+                  call us over the phone.
+                </p>
+              </div>
+
+            </section>
           </div>
         </section>
       </main>

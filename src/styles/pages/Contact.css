@@ -59,7 +59,7 @@
 
 .contact-info > p {
   margin-bottom: 30px;
-  color: #64748b;
+  color: #fff;
   line-height: 1.8;
 }
 
@@ -783,4 +783,327 @@
   border-radius: 6px;
   margin-bottom: 15px;
   font-size: 14px;
+}
+/* Mobile Contact Form Introduction */
+.contact-mobile-intro {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .contact-form-section {
+    padding: 18px 0 35px;
+  }
+
+  .contact-mobile-intro {
+    display: block;
+    margin-bottom: 20px;
+    padding: 20px 16px;
+    background: #0b1e41;
+    border-radius: 12px;
+    text-align: center;
+  }
+
+  .contact-mobile-intro h2 {
+    margin: 0 0 13px;
+    color: #e1bd75;
+    font-size: 19px;
+    line-height: 1.4;
+  }
+
+  .contact-mobile-intro p {
+    margin: 0;
+    color: #fff;
+    font-size: 12.5px;
+    line-height: 1.75;
+    text-align: left;
+  }
+
+  .contact-mobile-intro h3 {
+    margin: 15px 0 0;
+    padding-top: 13px;
+    border-top: 1px solid rgba(255,255,255,0.25);
+    color: #e1bd75;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* Form appears before contact information */
+  .contact-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .contact-form-wrapper {
+    width: 100%;
+    order: 1;
+  }
+
+  .contact-info {
+    width: 100%;
+    max-width: none;
+    order: 2;
+    padding: 10px 5px;
+  }
+
+  .contact-form-card {
+    width: 100%;
+    padding: 18px 14px;
+    border-radius: 12px;
+  }
+
+  .contact-form-heading {
+    gap: 10px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+  }
+
+  .contact-form-heading h2 {
+    font-size: 19px;
+  }
+
+  .contact-fields-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .contact-field-full {
+    grid-column: auto;
+  }
+
+  .contact-info h2 {
+    font-size: 24px;
+  }
+
+  .contact-info-item {
+    margin-top: 20px;
+  }
+
+  /* Donation section follows the contact information */
+  .contact-donation-section {
+    padding: 35px 0;
+  }
+
+  .upi-donation-card {
+    margin-bottom: 40px;
+    padding: 20px;
+  }
+
+  .donation-section-title {
+    margin-bottom: 22px;
+  }
+
+  .international-title {
+    margin-top: 45px;
+  }
+
+  .donation-account-grid,
+  .donation-transfer-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .donation-account-card,
+  .transfer-detail-card {
+    padding: 20px 16px;
+  }
+
+  .account-info-grid {
+    gap: 15px 10px;
+  }
+
+  .account-number-box strong {
+    font-size: 18px;
+    overflow-wrap: anywhere;
+  }
+
+  .donation-thankyou {
+    margin-top: 35px;
+    padding: 25px 16px;
+  }
+}
+
+@media (max-width: 380px) {
+  .contact-mobile-intro {
+    padding: 17px 12px;
+  }
+
+  .contact-mobile-intro h2 {
+    font-size: 17px;
+  }
+
+  .contact-mobile-intro p {
+    font-size: 12px;
+  }
+
+  .contact-mobile-intro h3 {
+    font-size: 13px;
+  }
+}
+
+/* =================================
+   CONTACT HERO + FORM LAYOUT
+================================= */
+
+.contact-form-section {
+  padding: 65px 0;
+  background: #f4f7fb;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 30px;
+  align-items: stretch;
+}
+
+/* LEFT HERO PANEL */
+
+.contact-info {
+  padding: 42px 35px;
+  background: #0b1e41;
+  border-radius: 16px;
+  color: #ffffff;
+}
+
+.contact-info .contact-eyebrow {
+  color: #e1bd75;
+}
+
+.contact-info h2 {
+  margin: 12px 0 20px;
+  color: #ffffff;
+  font-size: clamp(27px, 3vw, 36px);
+  line-height: 1.3;
+}
+
+.contact-hero-description {
+  margin-bottom: 15px;
+  color: #dce5f3;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.contact-serving-message {
+  margin-top: 25px;
+  color: #e1bd75;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.contact-info-divider {
+  height: 1px;
+  margin: 28px 0;
+  background: rgba(255,255,255,0.2);
+}
+
+.contact-info .contact-info-item {
+  margin-top: 22px;
+  gap: 15px;
+}
+
+.contact-info .contact-info-item > svg {
+  color: #e1bd75;
+}
+
+.contact-info .contact-info-item h3 {
+  margin-bottom: 7px;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.contact-info .contact-info-item p {
+  margin-bottom: 4px;
+  color: #dce5f3;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+/* RIGHT FORM PANEL */
+
+.contact-form-wrapper {
+  min-width: 0;
+  padding: 35px;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(20,45,85,0.07);
+}
+
+.contact-form-intro {
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e8edf5;
+}
+
+.contact-form-intro .contact-eyebrow {
+  margin-bottom: 8px;
+}
+
+.contact-form-intro h2 {
+  margin: 0 0 10px;
+  color: #173765;
+  font-size: 27px;
+}
+
+.contact-form-intro p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Existing ContactForm card */
+.contact-form-wrapper .contact-form-card {
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .contact-info {
+    padding: 30px 25px;
+  }
+
+  .contact-form-wrapper {
+    padding: 28px 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-form-section {
+    padding: 25px 0 35px;
+  }
+
+  .contact-grid {
+    gap: 18px;
+  }
+
+  .contact-info {
+    padding: 25px 20px;
+  }
+
+  .contact-info h2 {
+    font-size: 27px;
+  }
+
+  .contact-form-wrapper {
+    padding: 23px 16px;
+  }
+
+  .contact-form-intro h2 {
+    font-size: 23px;
+  }
+
+  .contact-info-divider {
+    margin: 22px 0;
+  }
 }

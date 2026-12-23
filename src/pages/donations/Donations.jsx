@@ -103,6 +103,7 @@ function Donations() {
         </section>
 
         <div className="container donations-content">
+          
           {/* INTRODUCTION */}
           <section className="donations-intro">
             <span className="donations-eyebrow">SUPPORT THE MINISTRY</span>
