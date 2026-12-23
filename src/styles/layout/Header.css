@@ -41,8 +41,10 @@
 .site-header {
   position: sticky;
   top: 0;
-  z-index: 1000;
-  background: #fff;
+  z-index: 9999;
+  width: 100%;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 .header-inner {
@@ -139,12 +141,6 @@
   transform: translateY(-2px);
 }
 
-@media (max-width: 900px) {
-  .header-verse {
-    display: none;
-  }
-}
-
 @media (max-width: 600px) {
   .topbar-inner {
     justify-content: center;
@@ -191,6 +187,52 @@
     width: 42px;
     height: 42px;
     padding: 0;
+  }
+
+  .header-prayer-button span {
+    display: none;
+  }
+}
+/* MOBILE HEADER */
+@media (max-width: 600px) {
+  /* Completely hide topbar */
+  .topbar {
+    display: none !important;
+  }
+
+  .header-inner {
+    min-height: 82px;
+    gap: 8px;
+  }
+
+  .brand {
+    gap: 9px;
+    min-width: 0;
+  }
+
+  .brand-mark {
+    width: 43px;
+    height: 43px;
+  }
+
+  .brand-name {
+    font-size: 16px;
+  }
+
+  .brand-tagline {
+    max-width: 190px;
+    font-size: 9px;
+  }
+
+  .header-verse {
+    display: none;
+  }
+
+  .header-prayer-button {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    flex-shrink: 0;
   }
 
   .header-prayer-button span {

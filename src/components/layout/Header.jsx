@@ -1,11 +1,14 @@
+
 import { Link } from "react-router-dom";
 import { HeartHandshake, Mail, Phone, Clock3 } from "lucide-react";
 import "../../styles/layout/Header.css";
 import ministryLogo from "../../assets/images/logo_blue.gif";
+import Navbar from "./Navbar";
 
 function Header() {
   return (
-    <>
+    <header className="site-header">
+      {/* Top Information Bar */}
       <div className="topbar">
         <div className="container topbar-inner">
           <div className="topbar-message">
@@ -27,7 +30,8 @@ function Header() {
         </div>
       </div>
 
-      <header className="site-header">
+      {/* Main Branding */}
+      <div className="header-main">
         <div className="container header-inner">
           <Link to="/" className="brand">
             <div className="brand-mark">
@@ -56,8 +60,11 @@ function Header() {
             <span>Submit Prayer Request</span>
           </Link>
         </div>
-      </header>
-    </>
+      </div>
+
+      {/* Navigation stays inside the sticky header */}
+      <Navbar />
+    </header>
   );
 }
 

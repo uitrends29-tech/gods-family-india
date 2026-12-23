@@ -188,11 +188,23 @@
   font-size: clamp(29px, 3.5vw, 42px);
   line-height: 1.25;
 }
+.home-section-images {
+  max-width: 900px;
+  margin: 40px auto 45px;
+  text-align: center;
+}
 
-.home-section-heading p {
+.home-section-images h2 {
+  margin: 0 0 15px;
+  color: var(--heading);
+  font-size: clamp(24px, 3.5vw, 34px);
+  line-height: 1.25;
+}
+
+.home-section-images p {
   margin: 0 auto;
   color: var(--muted);
-  font-size: 16px;
+  font-size: 20px;
   line-height: 1.9;
 }
 
@@ -1317,4 +1329,29 @@
   object-position: center top;
   display: block;
   border-radius: 16px;
+}
+.home-action-image {
+  width: 100%;
+  height: 160px;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.home-action-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.home-action-card:hover .home-action-image img {
+  transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+  .home-action-image {
+    height: 145px;
+  }
 }

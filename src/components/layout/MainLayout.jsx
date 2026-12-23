@@ -8,7 +8,7 @@ function MainLayout() {
   return (
     <>
       <Header />
-      <Navbar />
+      {/* <Navbar /> */}
 
       <main>
         <Outlet />
