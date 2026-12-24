@@ -94,7 +94,7 @@ export const requestedVideos = {
 
   houseVisit: createCategory(
     "requestedHouseVisit",
-    "House Visit – Ministry Videos",
+    "Ministry Videos",
     [
       "Hp9DSoR8sek",
       "ccfeMfzh7n4",
@@ -104,7 +104,7 @@ export const requestedVideos = {
 
   whatsappGroups: createCategory(
     "requestedWhatsAppGroups",
-    "WhatsApp Spiritual Groups – Ministry Videos",
+    "Ministry Videos",
     [
       "OFdE7zHN560",
       "VJuX0QitceA",
@@ -118,7 +118,7 @@ export const requestedVideos = {
 
   bibleStudyGroup: createCategory(
     "requestedBibleStudyGroup",
-    "Bible Study Group – Google Meet Recordings",
+    "Ministry Videos",
     [
       "kNtUYLwqSWM",
       "TenTXMEtjO8",
@@ -132,7 +132,7 @@ export const requestedVideos = {
 
   baptismProgram: createCategory(
     "requestedBaptismProgram",
-    "Baptism Program – Ministry Videos",
+    "Ministry Videos",
     [
       "MvceKo0jlUc",
       "zGraJuVMO_w",
@@ -149,7 +149,7 @@ export const requestedVideos = {
 
   discipleshipProgram: createCategory(
     "requestedDiscipleshipProgram",
-    "Discipleship Program – Ministry Videos",
+    "Ministry Videos",
     [
       "tYH1_OD5VFw",
       "p0UO60KOF3Q",
@@ -163,7 +163,7 @@ export const requestedVideos = {
 
   buildingChurches: createCategory(
     "requestedBuildingChurches",
-    "Building Churches – Ministry Videos",
+    "Ministry Videos",
     [
       "MvceKo0jlUc",
       "zGraJuVMO_w",
@@ -176,7 +176,7 @@ export const requestedVideos = {
 
   sundaySchool: createCategory(
     "requestedSundaySchool",
-    "Sunday School Programs – Ministry Videos",
+    "Ministry Videos",
     [
       "MvceKo0jlUc",
       "zGraJuVMO_w",
@@ -193,7 +193,7 @@ export const requestedVideos = {
 
   compassionPrograms: createCategory(
     "requestedCompassionPrograms",
-    "Compassion Programs – Ministry Videos",
+    "Ministry Videos",
     [
       "O7_XmPaqF3k",
       "74FBAtEXuaE",
@@ -206,7 +206,7 @@ export const requestedVideos = {
 
   childrenMinistry: createCategory(
     "requestedChildrenMinistry",
-    "Children Ministry – Videos",
+    "Ministry Videos",
     [
       "oIARTnEuPEg",
       "d9QbscT8JJg",
@@ -218,7 +218,7 @@ export const requestedVideos = {
 
   cmc: createCategory(
     "requestedCMC",
-    "CMC – Ministry Videos",
+    "Ministry Videos",
     [
       "D7_tIl-mCVY",
       "nQzmLeL_fes",
@@ -235,7 +235,7 @@ export const requestedVideos = {
 
   eventsAndPrograms: createCategory(
     "requestedEventsAndPrograms",
-    "Events and Programs – Videos",
+    "Ministry Videos",
     [
       "FKphJjjBfSI",
       "f589MZOez-4",
@@ -252,7 +252,7 @@ export const requestedVideos = {
 
   donationVideos: createCategory(
     "requestedDonationVideos",
-    "Donation – Ministry Videos",
+    "Ministry Videos",
     [
       "V3oUM9AAblk",
       "iS66RArTRyI",
@@ -269,7 +269,7 @@ export const requestedVideos = {
 
   membershipDonationFormVideos: createCategory(
     "requestedMembershipDonationFormVideos",
-    "Membership and Donation – Ministry Videos",
+    "Ministry Videos",
     [
       "yEYY7J4XqiY",
       "OH-fLu-o-Js",

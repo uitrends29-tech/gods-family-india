@@ -408,7 +408,7 @@ export default function ChildrenMinistry() {
       </section>
 
       <VideoContainer
-        title="Children Ministry – Videos"
+        title="Ministry Videos"
         categories={[requestedVideos.childrenMinistry]}
         columns={3}
       />

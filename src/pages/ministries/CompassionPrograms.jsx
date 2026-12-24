@@ -1,4 +1,3 @@
-
 import {
   HeartHandshake,
   Heart,
@@ -137,7 +136,8 @@ const programs = [
     ],
   },
   {
-    title: "10. Prayer and Encouragement for Women and Couples Longing for a Child",
+    title:
+      "10. Prayer and Encouragement for Women and Couples Longing for a Child",
     description:
       "We desire to pray for women and couples who are longing for the gift of a child and are experiencing sorrow, disappointment, or emotional difficulties.",
     activities: [
@@ -197,7 +197,9 @@ const bibleVerses = [
 function ContactNumbers({ title }) {
   return (
     <div className="cp-contact-card">
-      <h3><Phone size={19} /> {title}</h3>
+      <h3>
+        <Phone size={19} /> {title}
+      </h3>
       <div className="cp-contact-numbers">
         {contactNumbers.map((number) => (
           <a
@@ -230,7 +232,9 @@ export default function CompassionPrograms() {
       <section className="cp-hero">
         <div className="cp-hero-content">
           <span className="cp-hero-label">LOVE AND COMPASSION</span>
-          <div className="cp-hero-icon"><HeartHandshake size={36} /></div>
+          <div className="cp-hero-icon">
+            <HeartHandshake size={36} />
+          </div>
           <h1>Compassion Programs</h1>
           <p>
             Demonstrating the Love of Jesus Christ Through Practical Care,
@@ -241,14 +245,16 @@ export default function CompassionPrograms() {
 
       <section className="cp-section">
         <div className="cp-container cp-intro">
-          <div className="cp-intro-icon"><HandHeart size={48} /></div>
+          <div className="cp-intro-icon">
+            <HandHeart size={48} />
+          </div>
           <div>
             <span className="cp-eyebrow">OUR LOVE AND COMPASSION MISSION</span>
             <h2>Serving God by Serving His People</h2>
             <p>
               To serve God by serving His people, especially the poor, sick,
-              blind, disabled, orphaned, widowed, rejected, neglected, and
-              needy communities.
+              blind, disabled, orphaned, widowed, rejected, neglected, and needy
+              communities.
             </p>
             <p>
               The love of Almighty God is infinite, unconditional, and
@@ -270,9 +276,9 @@ export default function CompassionPrograms() {
               We believe that the ministry of the Gospel should be accompanied
               by genuine love and concern for people who are facing difficult
               circumstances. Therefore, we desire to encourage those who are
-              sick, support those who are weak, comfort those who are
-              sorrowful, help those who are needy, and stand with people who
-              have been rejected or neglected by society.
+              sick, support those who are weak, comfort those who are sorrowful,
+              help those who are needy, and stand with people who have been
+              rejected or neglected by society.
             </p>
             <p>
               Our Compassion Programs are intended to express the love of God
@@ -286,7 +292,10 @@ export default function CompassionPrograms() {
 
       <section className="cp-contact-section">
         <div className="cp-container">
-          <SectionHeading eyebrow="GET IN TOUCH" title="Donation Contact Information" />
+          <SectionHeading
+            eyebrow="GET IN TOUCH"
+            title="Donation Contact Information"
+          />
           <div className="cp-contact-grid">
             <ContactNumbers title="DONATION FOR ORPHANS CONTACT NUMBER" />
             <ContactNumbers title="DONATION FOR POOR AND NEEDY CONTACT NUMBER" />
@@ -352,7 +361,7 @@ export default function CompassionPrograms() {
         </div>
       </section>
 
-      <CompassionImages/>
+      <CompassionImages />
 
       <section className="cp-contact-section">
         <div className="cp-container">
@@ -365,7 +374,10 @@ export default function CompassionPrograms() {
 
       <section className="cp-section cp-soft-section">
         <div className="cp-container">
-          <SectionHeading eyebrow="GOD'S WORD" title="Our Biblical Foundation – KJV" />
+          <SectionHeading
+            eyebrow="GOD'S WORD"
+            title="Our Biblical Foundation – KJV"
+          />
           <div className="cp-verses-grid">
             {bibleVerses.map((item, index) => (
               <article className="cp-verse-card" key={item.reference}>
@@ -386,15 +398,15 @@ export default function CompassionPrograms() {
             <span className="cp-eyebrow">OUR COMMITMENT</span>
             <h2>Serving with Genuine Compassion</h2>
             <p>
-              We believe that genuine compassion is demonstrated through
-              sincere love, practical kindness, and a willingness to stand
-              beside people who are suffering.
+              We believe that genuine compassion is demonstrated through sincere
+              love, practical kindness, and a willingness to stand beside people
+              who are suffering.
             </p>
             <p>
               At ONLINE PRAYER TOWER INDIA - GOD'S FAMILY INDIA, we desire to
               encourage churches, Christian organisations, believers,
-              volunteers, and people of goodwill to participate in
-              compassionate service.
+              volunteers, and people of goodwill to participate in compassionate
+              service.
             </p>
             <p>
               We do not want people to feel forgotten, rejected, or neglected.
@@ -403,18 +415,18 @@ export default function CompassionPrograms() {
             </p>
             <h3>OUR COMPASSION MISSION</h3>
             <p>
-              To share the love, mercy, kindness, and compassion of Almighty
-              God with the suffering, poor, needy, rejected, neglected, and
+              To share the love, mercy, kindness, and compassion of Almighty God
+              with the suffering, poor, needy, rejected, neglected, and
               vulnerable people of society.
             </p>
           </div>
         </div>
       </section>
       <VideoContainer
-  title="Compassion Programs – Ministry Videos"
-  categories={[requestedVideos.compassionPrograms]}
-  columns={3}
-/>
+        title="Ministry Videos"
+        categories={[requestedVideos.compassionPrograms]}
+        columns={3}
+      />
     </main>
   );
 }

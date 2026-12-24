@@ -429,7 +429,7 @@ function HouseVisit() {
         </div>
       </section>
       <VideoContainer
-        title="House Visit – Ministry Videos"
+        title="Ministry Videos"
         categories={[requestedVideos.houseVisit]}
         columns={3}
       />

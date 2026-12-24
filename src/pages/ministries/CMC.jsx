@@ -758,7 +758,7 @@ export default function CMC() {
         </div>
       </section>
       <VideoContainer
-        title="Christian Medical Centre (CMC) – Ministry Videos"
+        title="Ministry Videos"
         categories={[requestedVideos.cmc]}
         columns={3}
       />

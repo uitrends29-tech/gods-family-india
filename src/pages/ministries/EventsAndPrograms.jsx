@@ -325,7 +325,7 @@ export default function EventsAndPrograms() {
        
       </section>
         <VideoContainer
-        title="Events and Programs – Ministry Videos"
+        title="Ministry Videos"
         categories={[requestedVideos.eventsAndPrograms]}
         columns={3}
       />

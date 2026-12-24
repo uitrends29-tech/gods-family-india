@@ -118,14 +118,31 @@ function BankAccount({ name, account, mobile }) {
       </div>
 
       <div className="gd-bank-details">
-        <p><strong>Name:</strong> {name}</p>
-        <p><strong>SBI A/C No.:</strong> {account}</p>
-        <p><strong>IFSC:</strong> SBIN0013074</p>
-        <p><strong>SWIFT Code:</strong> SBININBB473</p>
-        <p><strong>Branch Code:</strong> 13074</p>
-        <p><strong>MICR:</strong> 632002100</p>
-        <p><strong>Branch Name:</strong> Katpadi Branch, Vellore, Tamil Nadu State, India</p>
-        <p><strong>Mobile No.:</strong> {mobile}</p>
+        <p>
+          <strong>Name:</strong> {name}
+        </p>
+        <p>
+          <strong>SBI A/C No.:</strong> {account}
+        </p>
+        <p>
+          <strong>IFSC:</strong> SBIN0013074
+        </p>
+        <p>
+          <strong>SWIFT Code:</strong> SBININBB473
+        </p>
+        <p>
+          <strong>Branch Code:</strong> 13074
+        </p>
+        <p>
+          <strong>MICR:</strong> 632002100
+        </p>
+        <p>
+          <strong>Branch Name:</strong> Katpadi Branch, Vellore, Tamil Nadu
+          State, India
+        </p>
+        <p>
+          <strong>Mobile No.:</strong> {mobile}
+        </p>
       </div>
     </div>
   );
@@ -140,12 +157,20 @@ function MoneyTransfer({ name, mobile, spouse }) {
       </div>
 
       <div className="gd-bank-details">
-        <p><strong>Name:</strong> {name}</p>
-        {spouse && <p><strong>W/O:</strong> {spouse}</p>}
+        <p>
+          <strong>Name:</strong> {name}
+        </p>
+        {spouse && (
+          <p>
+            <strong>W/O:</strong> {spouse}
+          </p>
+        )}
         <p>No. 18, 3rd Main Road Bharathinagar</p>
         <p>3rd Cross, Dharapadavedu, Katpadi,</p>
         <p>Vellore-632007, Tamil Nadu State, India.</p>
-        <p><strong>Mobile No.:</strong> {mobile}</p>
+        <p>
+          <strong>Mobile No.:</strong> {mobile}
+        </p>
       </div>
     </div>
   );
@@ -173,12 +198,12 @@ export default function GeneralDonation() {
           </div>
 
           <p>
-            ONLINE PRAYER TOWER INDIA - GOD'S FAMILY INDIA believes that
-            giving is an expression of love, gratitude, faith, and willingness
-            to serve Almighty God. Through the generous support of willing
-            individuals, families, churches, and well-wishers, we desire to
-            strengthen the work of the Gospel and extend love and compassion
-            to people who are suffering, poor, needy, neglected, and vulnerable.
+            ONLINE PRAYER TOWER INDIA - GOD'S FAMILY INDIA believes that giving
+            is an expression of love, gratitude, faith, and willingness to serve
+            Almighty God. Through the generous support of willing individuals,
+            families, churches, and well-wishers, we desire to strengthen the
+            work of the Gospel and extend love and compassion to people who are
+            suffering, poor, needy, neglected, and vulnerable.
           </p>
 
           <p>
@@ -190,8 +215,8 @@ export default function GeneralDonation() {
           </p>
 
           <p>
-            We sincerely appreciate every person who remembers this ministry
-            in prayer and every individual who willingly supports its work.
+            We sincerely appreciate every person who remembers this ministry in
+            prayer and every individual who willingly supports its work.
           </p>
 
           <p>
@@ -219,14 +244,14 @@ export default function GeneralDonation() {
           </div>
 
           <p>
-            Our vision is to encourage cheerful giving and Christian
-            partnership for the advancement of God's Kingdom, the proclamation
-            of the Gospel of Jesus Christ, and the service of people in need.
+            Our vision is to encourage cheerful giving and Christian partnership
+            for the advancement of God's Kingdom, the proclamation of the Gospel
+            of Jesus Christ, and the service of people in need.
           </p>
 
           <p>
-            We desire to use every contribution responsibly, transparently,
-            and prayerfully for the purposes for which it is received.
+            We desire to use every contribution responsibly, transparently, and
+            prayerfully for the purposes for which it is received.
           </p>
         </section>
 
@@ -262,13 +287,13 @@ export default function GeneralDonation() {
           </div>
 
           <p>
-            Your voluntary support can become a meaningful contribution
-            towards the work of Christian ministry.
+            Your voluntary support can become a meaningful contribution towards
+            the work of Christian ministry.
           </p>
 
           <p>
-            Through your partnership, we desire to extend the message of
-            God's love and compassion to:
+            Through your partnership, we desire to extend the message of God's
+            love and compassion to:
           </p>
 
           <div className="gd-support-grid">
@@ -281,9 +306,9 @@ export default function GeneralDonation() {
           </div>
 
           <p className="gd-voluntary-note">
-            Every contribution should be given willingly and according to
-            one's ability. We do not wish to place pressure or compulsion on
-            anyone to donate.
+            Every contribution should be given willingly and according to one's
+            ability. We do not wish to place pressure or compulsion on anyone to
+            donate.
           </p>
         </section>
 
@@ -324,10 +349,7 @@ export default function GeneralDonation() {
               account="33321029851"
               mobile="+918754054789"
             />
-            <MoneyTransfer
-              name="Pranaya Ranjan Pani"
-              mobile="+918754054789"
-            />
+            <MoneyTransfer name="Pranaya Ranjan Pani" mobile="+918754054789" />
             <BankAccount
               name="CHRISTADASI PANI"
               account="20270942294"
@@ -340,24 +362,20 @@ export default function GeneralDonation() {
             />
           </div>
         </section>
-          <VideoContainer
-  title="GOD'S FAMILY – Ministry Videos"
-  categories={[requestedVideos.donationVideos]}
-  columns={3}
-/>
+        <VideoContainer
+          title="GOD'S FAMILY – Ministry Videos"
+          categories={[requestedVideos.donationVideos]}
+          columns={3}
+        />
 
         <section className="gd-purpose-section">
           <Heart size={30} />
           <h2>Serving God by Serving His People</h2>
-          <p>
-            ONLINE PRAYER TOWER INDIA - GOD'S FAMILY INDIA
-          </p>
+          <p>ONLINE PRAYER TOWER INDIA - GOD'S FAMILY INDIA</p>
           <h3>Pastor P. R. Pani</h3>
           <span>Founder Cum President</span>
         </section>
-        
       </div>
-    
     </main>
   );
 }

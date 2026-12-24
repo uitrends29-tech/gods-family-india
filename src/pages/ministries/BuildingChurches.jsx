@@ -467,7 +467,7 @@ export default function BuildingChurches() {
         </div>
       </section>
         <VideoContainer
-        title="Building Churches – Ministry Videos"
+        title="Ministry Videos"
         categories={[requestedVideos.buildingChurches]}
         columns={3}
       />

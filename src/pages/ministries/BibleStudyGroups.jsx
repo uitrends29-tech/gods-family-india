@@ -244,7 +244,7 @@ function BibleStudyGroups() {
       </section>
 
       <VideoContainer
-        title="Bible Study Group – Ministry Videos"
+        title="Ministry Videos"
         categories={[requestedVideos.bibleStudyGroup]}
         columns={3}
       />

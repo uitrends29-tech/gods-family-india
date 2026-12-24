@@ -418,7 +418,7 @@ export default function DiscipleshipPrograms() {
         </div>
       </section>
       <VideoContainer
-        title="Discipleship Program – Ministry Videos"
+        title="Ministry Videos"
         categories={[requestedVideos.discipleshipProgram]}
         columns={3}
       />

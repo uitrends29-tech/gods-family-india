@@ -410,7 +410,7 @@ export default function BaptismPrograms() {
         </div>
       </section>
       <VideoContainer
-        title="Baptism Program – Ministry Videos"
+        title="Ministry Videos"
         categories={[requestedVideos.baptismProgram]}
         columns={3}
       />

@@ -491,7 +491,7 @@ function WhatsAppGroups() {
         </div>
       </section>
       <VideoContainer
-        title="WhatsApp Spiritual Groups – Ministry Videos"
+        title="Ministry Videos"
         categories={[requestedVideos.whatsappGroups]}
         columns={3}
       />

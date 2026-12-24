@@ -376,7 +376,7 @@ export default function SundaySchoolPrograms() {
           </div>
         </section>
         <VideoContainer
-          title="Sunday School Programs – Ministry Videos"
+          title="Ministry Videos"
           categories={[requestedVideos.sundaySchool]}
           columns={3}
         />
