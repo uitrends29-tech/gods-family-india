@@ -1,4 +1,3 @@
-
 import {
   HeartHandshake,
   BookOpen,
@@ -13,6 +12,8 @@ import {
 } from "lucide-react";
 import "../../styles/pages/OnlineFastingPrayerMeeting.css";
 import FastingPrayerImages from "../../components/galleries/FastingPrayerImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const phoneNumbers = [
   "+918754054789",
@@ -39,13 +40,11 @@ const purposes = [
 const biblicalImportance = [
   {
     title: "For repentance",
-    description:
-      "God's people humbled themselves and sought His mercy.",
+    description: "God's people humbled themselves and sought His mercy.",
   },
   {
     title: "For guidance",
-    description:
-      "Believers sought God's direction before important decisions.",
+    description: "Believers sought God's direction before important decisions.",
   },
   {
     title: "For spiritual dedication",
@@ -54,8 +53,7 @@ const biblicalImportance = [
   },
   {
     title: "For intercession",
-    description:
-      "God's people prayed and fasted for others.",
+    description: "God's people prayed and fasted for others.",
   },
   {
     title: "For ministry",
@@ -134,10 +132,10 @@ const verses = [
     reference: "Daniel 9:3",
     text: "And I set my face unto the Lord God, to seek by prayer and supplications, with fasting, and sackcloth, and ashes:",
   },
-  {
-    reference: "Matthew 17:21",
-    text: "Howbeit this kind goeth not out but by prayer and fasting.",
-  },
+  // {
+  //   reference: "Matthew 17:21",
+  //   text: "Howbeit this kind goeth not out but by prayer and fasting.",
+  // },
 ];
 
 function FastingPrayerContacts() {
@@ -192,26 +190,24 @@ function OnlineFastingPrayerMeeting() {
             <h2>Seeking God's Presence Through Prayer and Fasting</h2>
 
             <p>
-              Fasting and prayer are important spiritual disciplines taught
-              in the Holy Bible. Throughout Scripture, we find God's people
-              seeking Him through prayer and fasting during times of
-              repentance, spiritual need, decision-making, intercession and
-              consecration.
+              Fasting and prayer are important spiritual disciplines taught in
+              the Holy Bible. Throughout Scripture, we find God's people seeking
+              Him through prayer and fasting during times of repentance,
+              spiritual need, decision-making, intercession and consecration.
             </p>
 
             <p>
               Fasting is not simply abstaining from food. It is a time of
               humbling ourselves before Almighty God, seeking His presence,
-              giving special attention to prayer and focusing our hearts on
-              His Word.
+              giving special attention to prayer and focusing our hearts on His
+              Word.
             </p>
 
             <p>
               GOD’S FAMILY INDIA – ONLINE PRAYER TOWER INDIA organises online
-              fasting prayer meetings through Zoom and Google Meet to
-              encourage believers to unite in prayer, seek God's guidance and
-              intercede for the needs of individuals, families, churches and
-              nations.
+              fasting prayer meetings through Zoom and Google Meet to encourage
+              believers to unite in prayer, seek God's guidance and intercede
+              for the needs of individuals, families, churches and nations.
             </p>
 
             <p>
@@ -307,6 +303,8 @@ function OnlineFastingPrayerMeeting() {
         </div>
       </section>
 
+    
+
       <section className="fasting-section fasting-soft">
         <div className="container">
           <div className="fasting-heading">
@@ -326,6 +324,11 @@ function OnlineFastingPrayerMeeting() {
           </div>
         </div>
       </section>
+        <VideoContainer
+        title="Online Fasting Prayer Meeting – Google Meet Videos"
+        categories={[requestedVideos.onlineFastingPrayerMeeting]}
+        columns={3}
+      />
 
       <section className="fasting-invitation">
         <div className="container">
@@ -339,22 +342,22 @@ function OnlineFastingPrayerMeeting() {
             <p>Dear brothers and sisters in Christ,</p>
 
             <p>
-              There are moments in life when we need to humble ourselves
-              before Almighty God, seek His wisdom and dedicate ourselves
-              more deeply to prayer.
+              There are moments in life when we need to humble ourselves before
+              Almighty God, seek His wisdom and dedicate ourselves more deeply
+              to prayer.
             </p>
 
             <p>
-              We warmly invite you to join the Online Fasting Prayer Meetings
-              of GOD’S FAMILY INDIA – ONLINE PRAYER TOWER INDIA.
+              We warmly invite you to join the Online Fasting Prayer Meetings of
+              GOD’S FAMILY INDIA – ONLINE PRAYER TOWER INDIA.
             </p>
 
             <p>
               Let us come together with humble hearts, sincere faith and a
               desire to follow God's Word. Let us pray for our families,
-              churches, communities and nations. Let us intercede for those
-              who are suffering, those who are in need and those who have not
-              yet experienced the saving love of Jesus Christ.
+              churches, communities and nations. Let us intercede for those who
+              are suffering, those who are in need and those who have not yet
+              experienced the saving love of Jesus Christ.
             </p>
 
             <p>
@@ -367,8 +370,8 @@ function OnlineFastingPrayerMeeting() {
             </p>
 
             <p>
-              Meeting dates, timings and Zoom/Google Meet joining details
-              will be announced through our official communication channels.
+              Meeting dates, timings and Zoom/Google Meet joining details will
+              be announced through our official communication channels.
             </p>
           </div>
         </div>

@@ -12,6 +12,8 @@ import {
 import "../../styles/pages/BibleStudyGroups.css";
 import YouTubeMedia from "../../components/common/YouTubeMedia";
 import youtubeVideoCategories from "../../data/youtubeVideos";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const contacts = [
   "+918754054789",
@@ -73,10 +75,10 @@ const verses = [
     reference: "Romans 10:17",
     text: "So then faith cometh by hearing, and hearing by the word of God.",
   },
-  {
-    reference: "Psalm 119:11",
-    text: "Thy word have I hid in mine heart, that I might not sin against thee.",
-  },
+  // {
+  //   reference: "Psalm 119:11",
+  //   text: "Thy word have I hid in mine heart, that I might not sin against thee.",
+  // },
 ];
 
 function PrayerSupportContacts({ title }) {
@@ -240,6 +242,12 @@ function BibleStudyGroups() {
           </div>
         </div>
       </section>
+
+      <VideoContainer
+        title="Bible Study Group – Ministry Videos"
+        categories={[requestedVideos.bibleStudyGroup]}
+        columns={3}
+      />
 
       <section className="bible-founder-section">
         <div className="container">

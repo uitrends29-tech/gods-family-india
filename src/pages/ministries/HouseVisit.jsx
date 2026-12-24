@@ -13,6 +13,8 @@ import {
 } from "lucide-react";
 import "../../styles/pages/HouseVisit.css";
 import CombinedMinistryImages from "../../components/galleries/CombinedMinistryImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const contacts = [
   "+918754054789",
@@ -114,10 +116,10 @@ const verses = [
     reference: "Deuteronomy 6:6–7",
     text: "And these words, which I command thee this day, shall be in thine heart: And thou shalt teach them diligently unto thy children, and shalt talk of them when thou sittest in thine house, and when thou walkest by the way, and when thou liest down, and when thou risest up.",
   },
-  {
-    reference: "Matthew 18:20",
-    text: "For where two or three are gathered together in my name, there am I in the midst of them.",
-  },
+  // {
+  //   reference: "Matthew 18:20",
+  //   text: "For where two or three are gathered together in my name, there am I in the midst of them.",
+  // },
 ];
 
 function ContactLinks({ title }) {
@@ -426,6 +428,11 @@ function HouseVisit() {
           </div>
         </div>
       </section>
+      <VideoContainer
+        title="House Visit – Ministry Videos"
+        categories={[requestedVideos.houseVisit]}
+        columns={3}
+      />
 
       <section className="house-closing">
         <div className="container">

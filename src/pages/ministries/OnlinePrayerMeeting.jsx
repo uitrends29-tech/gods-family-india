@@ -13,6 +13,8 @@ import {
 import "../../styles/pages/OnlinePrayerMeeting.css";
 import YouTubeMedia from "../../components/common/YouTubeMedia";
 import youtubeVideoCategories from "../../data/youtubeVideos";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const objectives = [
   "To unite believers through prayer and Christian fellowship.",
@@ -59,10 +61,10 @@ const verses = [
     reference: "Psalm 133:1",
     text: "Behold, how good and how pleasant it is for brethren to dwell together in unity!",
   },
-  {
-    reference: "John 4:24",
-    text: "God is a Spirit: and they that worship him must worship him in spirit and in truth.",
-  },
+  // {
+  //   reference: "John 4:24",
+  //   text: "God is a Spirit: and they that worship him must worship him in spirit and in truth.",
+  // },
 ];
 
 function PrayerMeetingContacts() {
@@ -179,6 +181,7 @@ function OnlinePrayerMeeting() {
                     type="videos"
                     limit={3}
                   />
+                 
         </div>
       </section>
 
@@ -201,6 +204,11 @@ function OnlinePrayerMeeting() {
           </div>
         </div>
       </section>
+       <VideoContainer
+  title="Online Prayer Meeting – Google Meet Videos"
+  categories={[requestedVideos.onlinePrayerMeeting]}
+  columns={3}
+/>
 
       <section className="online-prayer-invitation">
         <div className="container">

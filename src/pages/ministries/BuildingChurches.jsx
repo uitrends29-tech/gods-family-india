@@ -1,4 +1,3 @@
-
 import {
   BookOpen,
   Church,
@@ -14,12 +13,10 @@ import {
 
 import "../../styles/pages/BuildingChurches.css";
 import CompassionImages from "../../components/galleries/CompassionImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
-const contactNumbers = [
-  "+918754054789",
-  "+919677486631",
-  "+918124013328",
-];
+const contactNumbers = ["+918754054789", "+919677486631", "+918124013328"];
 
 const objectives = [
   "To establish small churches in tribal and rural villages.",
@@ -165,9 +162,7 @@ export default function BuildingChurches() {
       <section className="building-hero">
         <div className="building-hero-overlay">
           <div className="container">
-            <span className="building-hero-label">
-              CHURCH PLANTING
-            </span>
+            <span className="building-hero-label">CHURCH PLANTING</span>
             <h1>Building Churches</h1>
             <p>
               Establishing Churches, Prayer Fellowships, and Sunday School
@@ -195,30 +190,29 @@ export default function BuildingChurches() {
                 establish and strengthen Christ-centred churches, house
                 churches, prayer cells, and Christian fellowships in tribal
                 villages, rural villages, towns, and other communities where
-                people have limited opportunities to hear the Gospel, study
-                the Holy Bible, and participate in Christian fellowship.
+                people have limited opportunities to hear the Gospel, study the
+                Holy Bible, and participate in Christian fellowship.
               </p>
 
               <p>
                 We believe that the Church is not merely a building made of
                 bricks and cement. The Church is a community of believers who
-                worship Almighty God, follow Jesus Christ, study His Word,
-                pray together, encourage one another, and serve people with
-                love and compassion.
+                worship Almighty God, follow Jesus Christ, study His Word, pray
+                together, encourage one another, and serve people with love and
+                compassion.
               </p>
 
               <p>
                 Through evangelism, prayer meetings, Bible teaching,
                 discipleship, and local leadership development, we seek to
-                establish and strengthen Christian fellowships among
-                unreached and underserved communities.
+                establish and strengthen Christian fellowships among unreached
+                and underserved communities.
               </p>
 
               <p>
                 Our desire is to see people from every village, town, city,
-                tribe, and community receive the opportunity to hear the
-                Gospel, accept Jesus Christ, grow spiritually, and worship
-                God together.
+                tribe, and community receive the opportunity to hear the Gospel,
+                accept Jesus Christ, grow spiritually, and worship God together.
               </p>
             </div>
           </div>
@@ -238,16 +232,16 @@ export default function BuildingChurches() {
 
           <div className="building-text-panel">
             <p>
-              Our vision is to establish and strengthen Christ-centred
-              churches, house churches, prayer cells, and Christian
-              fellowships throughout India and beyond, particularly in
-              unreached villages and communities where access to Christian
-              fellowship and biblical teaching is limited.
+              Our vision is to establish and strengthen Christ-centred churches,
+              house churches, prayer cells, and Christian fellowships throughout
+              India and beyond, particularly in unreached villages and
+              communities where access to Christian fellowship and biblical
+              teaching is limited.
             </p>
             <p>
-              We desire to see every local fellowship become a place of
-              worship, prayer, biblical teaching, spiritual growth, Christian
-              unity, and compassionate service.
+              We desire to see every local fellowship become a place of worship,
+              prayer, biblical teaching, spiritual growth, Christian unity, and
+              compassionate service.
             </p>
           </div>
         </div>
@@ -291,11 +285,11 @@ export default function BuildingChurches() {
 
           <div className="building-mission-panel">
             <p>
-              Our mission is to proclaim the Gospel of Jesus Christ,
-              establish Christian fellowships, teach the Holy Bible, develop
-              local Christian leaders, strengthen believers through
-              discipleship, and encourage regular worship, prayer, and
-              fellowship in every community we reach.
+              Our mission is to proclaim the Gospel of Jesus Christ, establish
+              Christian fellowships, teach the Holy Bible, develop local
+              Christian leaders, strengthen believers through discipleship, and
+              encourage regular worship, prayer, and fellowship in every
+              community we reach.
             </p>
           </div>
         </div>
@@ -327,15 +321,15 @@ export default function BuildingChurches() {
             <span className="building-eyebrow">OUR OUTREACH</span>
             <h2>Our Church Planting Activities</h2>
             <p>
-              Our Church Planting Ministry may include the following
-              activities, according to the needs and opportunities of
-              different communities:
+              Our Church Planting Ministry may include the following activities,
+              according to the needs and opportunities of different communities:
             </p>
           </div>
 
           <NumberedList items={activities} />
         </div>
       </section>
+    
 
       {/* Help Contacts */}
       <section className="building-contact-section">
@@ -397,37 +391,37 @@ export default function BuildingChurches() {
             <div className="building-intro-content">
               <span className="building-eyebrow">PLACES OF WORSHIP</span>
               <h2>
-                Establishing Places of Worship, Prayer, Fellowship, and
-                Biblical Teaching
+                Establishing Places of Worship, Prayer, Fellowship, and Biblical
+                Teaching
               </h2>
 
               <p>
-                A church building can provide a dedicated place where
-                believers gather to worship Almighty God, pray together,
-                study the Holy Bible, receive spiritual teaching, and
-                encourage one another in Christian fellowship.
+                A church building can provide a dedicated place where believers
+                gather to worship Almighty God, pray together, study the Holy
+                Bible, receive spiritual teaching, and encourage one another in
+                Christian fellowship.
               </p>
 
               <p>
-                At ONLINE PRAYER TOWER INDIA - GOD’S FAMILY INDIA, we desire
-                to establish and strengthen churches, prayer halls, house
-                churches, and Christian fellowships, particularly in tribal
-                villages, rural villages, and unreached communities where
-                people have limited opportunities for regular Christian
-                worship and biblical teaching.
+                At ONLINE PRAYER TOWER INDIA - GOD’S FAMILY INDIA, we desire to
+                establish and strengthen churches, prayer halls, house churches,
+                and Christian fellowships, particularly in tribal villages,
+                rural villages, and unreached communities where people have
+                limited opportunities for regular Christian worship and biblical
+                teaching.
               </p>
 
               <p>
-                We believe that every community should have the opportunity
-                to hear the Gospel, learn the Word of God, worship Jesus
-                Christ, and grow together in faith.
+                We believe that every community should have the opportunity to
+                hear the Gospel, learn the Word of God, worship Jesus Christ,
+                and grow together in faith.
               </p>
 
               <p>
                 Our desire is to encourage the establishment of Christ-centred
-                places of worship where individuals and families can seek
-                God, receive biblical instruction, grow spiritually, and
-                participate in Christian fellowship.
+                places of worship where individuals and families can seek God,
+                receive biblical instruction, grow spiritually, and participate
+                in Christian fellowship.
               </p>
             </div>
           </div>
@@ -445,9 +439,9 @@ export default function BuildingChurches() {
             <h2>Our Vision for Building Churches</h2>
             <p>
               Our vision is to see churches and Christian fellowships
-              established in villages, towns, cities, and remote communities
-              so that people from every background can have opportunities
-              to worship God and learn His Word.
+              established in villages, towns, cities, and remote communities so
+              that people from every background can have opportunities to
+              worship God and learn His Word.
             </p>
             <p className="building-desire-text">
               We desire to see every church become:
@@ -472,6 +466,11 @@ export default function BuildingChurches() {
           <NumberedList items={churchObjectives} />
         </div>
       </section>
+        <VideoContainer
+        title="Building Churches – Ministry Videos"
+        categories={[requestedVideos.buildingChurches]}
+        columns={3}
+      />
     </main>
   );
 }

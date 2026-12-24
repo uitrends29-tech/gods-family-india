@@ -107,6 +107,7 @@ export default function ChurchPlanting() {
                 })}
               </div>
             </div>
+            
           </div>
         </section>
       </main>

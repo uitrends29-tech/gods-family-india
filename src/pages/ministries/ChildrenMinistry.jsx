@@ -1,4 +1,3 @@
-
 import {
   HeartHandshake,
   GraduationCap,
@@ -10,6 +9,8 @@ import {
 } from "lucide-react";
 import "../../styles/pages/ChildrenMinistry.css";
 import PoorChildrenImages from "../../components/galleries/PoorChildrenImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const contactNumbers = [
   "+918754054789",
@@ -183,7 +184,9 @@ const bibleVerses = [
 function ContactNumbers({ title }) {
   return (
     <div className="cm-contact-card">
-      <h3><Phone size={19} /> {title}</h3>
+      <h3>
+        <Phone size={19} /> {title}
+      </h3>
       <div className="cm-contact-numbers">
         {contactNumbers.map((number) => (
           <a
@@ -216,7 +219,9 @@ export default function ChildrenMinistry() {
       <section className="cm-hero">
         <div className="cm-hero-content">
           <span className="cm-hero-label">LOVE AND COMPASSION</span>
-          <div className="cm-hero-icon"><HeartHandshake size={36} /></div>
+          <div className="cm-hero-icon">
+            <HeartHandshake size={36} />
+          </div>
           <h1>Children Ministry</h1>
           <p>
             Supporting Underprivileged Children Through Education, Spiritual
@@ -227,7 +232,9 @@ export default function ChildrenMinistry() {
 
       <section className="cm-section">
         <div className="cm-container cm-intro">
-          <div className="cm-intro-icon"><GraduationCap size={50} /></div>
+          <div className="cm-intro-icon">
+            <GraduationCap size={50} />
+          </div>
           <div>
             <span className="cm-eyebrow">OUR MINISTRY</span>
             <h2>Supporting and Encouraging Children</h2>
@@ -240,8 +247,8 @@ export default function ChildrenMinistry() {
             <p>
               However, many children from poor, rural, tribal, and economically
               disadvantaged families face difficulties in receiving proper
-              educational opportunities and resources. Some children grow up
-              in extremely difficult circumstances without adequate support,
+              educational opportunities and resources. Some children grow up in
+              extremely difficult circumstances without adequate support,
               guidance, or encouragement.
             </p>
             <p>
@@ -252,8 +259,8 @@ export default function ChildrenMinistry() {
             </p>
             <p>
               Our Children's Ministry seeks to support children through
-              educational encouragement, free tuition and learning support
-              where possible, spiritual and moral teaching, and compassionate
+              educational encouragement, free tuition and learning support where
+              possible, spiritual and moral teaching, and compassionate
               assistance.
             </p>
             <p>
@@ -262,9 +269,9 @@ export default function ChildrenMinistry() {
               leprosy, wherever possible.
             </p>
             <p>
-              Our prayer is that every child may receive opportunities to
-              learn, grow, develop their abilities, build good character, and
-              prepare for a better future.
+              Our prayer is that every child may receive opportunities to learn,
+              grow, develop their abilities, build good character, and prepare
+              for a better future.
             </p>
           </div>
         </div>
@@ -291,10 +298,9 @@ export default function ChildrenMinistry() {
               development, and a better future.
             </p>
             <p>
-              We desire to encourage children to become educated,
-              responsible, confident, disciplined, compassionate, and
-              God-fearing individuals who can contribute positively to their
-              families and society.
+              We desire to encourage children to become educated, responsible,
+              confident, disciplined, compassionate, and God-fearing individuals
+              who can contribute positively to their families and society.
             </p>
           </article>
           <article className="cm-info-card">
@@ -303,9 +309,9 @@ export default function ChildrenMinistry() {
             <h2>Our Mission</h2>
             <p>
               Our mission is to support underprivileged children through
-              educational assistance, free tuition where possible, spiritual
-              and moral teaching, encouragement, and compassionate care,
-              helping them learn, grow, and develop their abilities.
+              educational assistance, free tuition where possible, spiritual and
+              moral teaching, encouragement, and compassionate care, helping
+              them learn, grow, and develop their abilities.
             </p>
           </article>
         </div>
@@ -359,7 +365,7 @@ export default function ChildrenMinistry() {
         </div>
       </section>
 
-      <PoorChildrenImages/>
+      <PoorChildrenImages />
 
       <section className="cm-contact-section">
         <div className="cm-container">
@@ -400,6 +406,12 @@ export default function ChildrenMinistry() {
           <span>Founder Cum President</span>
         </div>
       </section>
+
+      <VideoContainer
+        title="Children Ministry – Videos"
+        categories={[requestedVideos.childrenMinistry]}
+        columns={3}
+      />
     </main>
   );
 }

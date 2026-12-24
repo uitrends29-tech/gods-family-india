@@ -1,4 +1,3 @@
-
 import {
   Heart,
   HeartHandshake,
@@ -26,6 +25,8 @@ import cmcPatientCare from "../../assets/images/compassion-ministries/cmc-patien
 import cmcPrayerMinistry from "../../assets/images/compassion-ministries/cmc-prayer-ministry.jpeg";
 import cmcHospitalVisit from "../../assets/images/compassion-ministries/cmc-hospital-visit.png";
 import cmcMinistryTeam from "../../assets/images/compassion-ministries/cmc-ministry-team.png";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const contactNumbers = [
   "+918754054789",
@@ -90,8 +91,7 @@ const serviceActivities = [
   {
     icon: BookOpen,
     title: "Comfort Through God's Word",
-    description:
-      "Comfort and encouragement through the Word of God.",
+    description: "Comfort and encouragement through the Word of God.",
   },
   {
     icon: Cross,
@@ -180,7 +180,9 @@ function VerseCard({ reference, text, featured = false }) {
   return (
     <article className={`cmc-verse-card ${featured ? "featured" : ""}`}>
       <BookOpen size={22} />
-      <h3>{reference} <span>(KJV)</span></h3>
+      <h3>
+        {reference} <span>(KJV)</span>
+      </h3>
       <p>“{text}”</p>
     </article>
   );
@@ -221,7 +223,6 @@ function ContactNumbers() {
 export default function CMC() {
   return (
     <main className="cmc-page">
-
       {/* HERO */}
       <section className="cmc-hero">
         <div className="cmc-hero-pattern" />
@@ -233,9 +234,7 @@ export default function CMC() {
               GOD'S FAMILY MINISTRY – VELLORE
             </span>
 
-            <span className="cmc-hero-kicker">
-              COMPASSION • MERCY • CARE
-            </span>
+            <span className="cmc-hero-kicker">COMPASSION • MERCY • CARE</span>
 
             <h1>
               C.M.C.
@@ -243,9 +242,8 @@ export default function CMC() {
             </h1>
 
             <p>
-              Serving the sick, comforting the broken-hearted, and winning
-              souls for Christ through compassionate service and the love
-              of Jesus.
+              Serving the sick, comforting the broken-hearted, and winning souls
+              for Christ through compassionate service and the love of Jesus.
             </p>
 
             <div className="cmc-hero-verse">
@@ -294,8 +292,8 @@ export default function CMC() {
               <span>LOVE IN ACTION</span>
               <h3>Every Life Matters</h3>
               <p>
-                A visit, a listening ear, a prayer, and a helping hand can
-                bring comfort to someone in a difficult season.
+                A visit, a listening ear, a prayer, and a helping hand can bring
+                comfort to someone in a difficult season.
               </p>
             </div>
           </div>
@@ -307,9 +305,9 @@ export default function CMC() {
             <p>
               Christian Medical College and Hospital (CMC), Vellore, is widely
               known for providing medical care to people from many parts of
-              India and other countries. Along with CMC, several other
-              hospitals and healthcare institutions in Vellore serve patients
-              who travel long distances in search of treatment.
+              India and other countries. Along with CMC, several other hospitals
+              and healthcare institutions in Vellore serve patients who travel
+              long distances in search of treatment.
             </p>
 
             <p>
@@ -320,18 +318,18 @@ export default function CMC() {
             </p>
 
             <p>
-              Many come from North India, North-East India, and other regions
-              of our country. Some have been away from home for weeks or
-              months. Some are caring for a loved one who is seriously ill;
-              others are facing difficult diagnoses, long treatments, or the
-              fear of the unknown.
+              Many come from North India, North-East India, and other regions of
+              our country. Some have been away from home for weeks or months.
+              Some are caring for a loved one who is seriously ill; others are
+              facing difficult diagnoses, long treatments, or the fear of the
+              unknown.
             </p>
 
             <p>
               Moved by the love of our Lord Jesus Christ and the vision we
-              believe the Holy Spirit has placed in our hearts, GOD'S FAMILY
-              has been reaching out to sick people and their families in
-              Vellore for many years.
+              believe the Holy Spirit has placed in our hearts, GOD'S FAMILY has
+              been reaching out to sick people and their families in Vellore for
+              many years.
             </p>
 
             <div className="cmc-highlight">
@@ -406,12 +404,11 @@ export default function CMC() {
           </div>
 
           <p className="cmc-calling-intro">
-            The Lord Jesus Christ commanded His followers to proclaim the
-            Good News to the world and to make disciples. We believe that
-            every person deserves an opportunity to hear the message of
-            God's love and salvation through Jesus Christ. Therefore,
-            GOD'S FAMILY seeks to share the Gospel with gentleness, respect,
-            and love.
+            The Lord Jesus Christ commanded His followers to proclaim the Good
+            News to the world and to make disciples. We believe that every
+            person deserves an opportunity to hear the message of God's love and
+            salvation through Jesus Christ. Therefore, GOD'S FAMILY seeks to
+            share the Gospel with gentleness, respect, and love.
           </p>
 
           <VerseGrid verses={gospelVerses} featuredFirst />
@@ -489,10 +486,10 @@ export default function CMC() {
               <p>
                 We respect the role of doctors, nurses, and other healthcare
                 professionals. Prayer and spiritual encouragement are offered
-                alongside appropriate medical treatment, never as a
-                replacement for professional medical advice or care. We do
-                not pressure anyone to participate, and we seek permission
-                before praying, counselling, or using anointing oil.
+                alongside appropriate medical treatment, never as a replacement
+                for professional medical advice or care. We do not pressure
+                anyone to participate, and we seek permission before praying,
+                counselling, or using anointing oil.
               </p>
             </div>
           </div>
@@ -543,30 +540,30 @@ export default function CMC() {
 
             <p>
               Along with caring for people's immediate needs, GOD'S FAMILY
-              carries a deep concern for their spiritual well-being. Illness
-              and hardship can raise difficult questions about life, suffering,
+              carries a deep concern for their spiritual well-being. Illness and
+              hardship can raise difficult questions about life, suffering,
               hope, and eternity.
             </p>
 
             <p>
-              The Bible teaches that every human being needs God's grace and
-              the salvation offered through Jesus Christ. We therefore seek
+              The Bible teaches that every human being needs God's grace and the
+              salvation offered through Jesus Christ. We therefore seek
               opportunities to share the Gospel clearly and lovingly, trusting
               the Holy Spirit to work in people's hearts.
             </p>
 
             <p>
-              Our purpose is not to condemn, frighten, or blame people for
-              their sickness or suffering. No one should be told that an
-              illness is proof of personal sin or demonic activity. Rather,
-              we want every person to experience compassion, dignity, prayer,
-              and the hope of Christ.
+              Our purpose is not to condemn, frighten, or blame people for their
+              sickness or suffering. No one should be told that an illness is
+              proof of personal sin or demonic activity. Rather, we want every
+              person to experience compassion, dignity, prayer, and the hope of
+              Christ.
             </p>
 
             <p>
-              We believe that Jesus Christ is the Saviour of the world and
-              the only Mediator between God and humanity. The message of
-              salvation is at the heart of our soul-winning ministry.
+              We believe that Jesus Christ is the Saviour of the world and the
+              only Mediator between God and humanity. The message of salvation
+              is at the heart of our soul-winning ministry.
             </p>
           </div>
         </div>
@@ -587,7 +584,9 @@ export default function CMC() {
 
           <div className="cmc-vision-grid">
             <article className="cmc-vision-card">
-              <div className="cmc-vision-icon"><Globe2 size={30} /></div>
+              <div className="cmc-vision-icon">
+                <Globe2 size={30} />
+              </div>
               <span>OUR VISION</span>
               <h3>Reaching the Unreached</h3>
               <p>
@@ -600,27 +599,31 @@ export default function CMC() {
             </article>
 
             <article className="cmc-vision-card">
-              <div className="cmc-vision-icon"><HandHeart size={30} /></div>
+              <div className="cmc-vision-icon">
+                <HandHeart size={30} />
+              </div>
               <span>OUR MISSION</span>
               <h3>Serving with Compassion</h3>
               <p>
                 Our mission is to proclaim the Gospel of Jesus Christ, offer
                 compassionate prayer and spiritual encouragement, provide
-                counselling and follow-up where appropriate, and serve people
-                in practical ways as the Lord enables us.
+                counselling and follow-up where appropriate, and serve people in
+                practical ways as the Lord enables us.
               </p>
             </article>
 
             <article className="cmc-vision-card">
-              <div className="cmc-vision-icon"><Sprout size={30} /></div>
+              <div className="cmc-vision-icon">
+                <Sprout size={30} />
+              </div>
               <span>OUR SPIRITUAL GOAL</span>
               <h3>Strengthening Lives in Faith</h3>
               <p>
                 Our spiritual goal is to see lives strengthened in faith,
                 families comforted, people introduced to the saving grace of
                 Jesus Christ, and believers encouraged to grow in love and
-                holiness. We look forward with hope to the Second Coming of
-                our Lord Jesus Christ.
+                holiness. We look forward with hope to the Second Coming of our
+                Lord Jesus Christ.
               </p>
             </article>
           </div>
@@ -638,34 +641,33 @@ export default function CMC() {
 
             <p>
               Dear beloved friends in Christ, if any of your family members,
-              relatives, church members, colleagues, friends, or neighbours
-              are coming to Vellore for treatment at CMC or any other hospital,
+              relatives, church members, colleagues, friends, or neighbours are
+              coming to Vellore for treatment at CMC or any other hospital,
               please let them know about GOD'S FAMILY Ministry.
             </p>
 
             <p>
               With their permission, you may share their contact details with
-              us, or you may give them our ministry contact information so
-              that they can reach out to us directly. We would be grateful
-              for the opportunity to visit, listen, pray, encourage them
-              through God's Word, and offer appropriate assistance within
-              our ability.
+              us, or you may give them our ministry contact information so that
+              they can reach out to us directly. We would be grateful for the
+              opportunity to visit, listen, pray, encourage them through God's
+              Word, and offer appropriate assistance within our ability.
             </p>
 
             <p>
               You can also become a part of this ministry through your prayers,
-              encouragement, volunteering, and support. Together, we can bring
-              a message of hope to those who are weary, comfort to those who
-              are grieving, and the love of Jesus to families walking through
+              encouragement, volunteering, and support. Together, we can bring a
+              message of hope to those who are weary, comfort to those who are
+              grieving, and the love of Jesus to families walking through
               difficult days.
             </p>
 
             <div className="cmc-highlight">
               <Quote size={25} />
               <p>
-                Let us remember that a visit made in love, a prayer offered
-                in faith, a hand extended in kindness, and a word spoken
-                with compassion can make a lasting difference in someone's life.
+                Let us remember that a visit made in love, a prayer offered in
+                faith, a hand extended in kindness, and a word spoken with
+                compassion can make a lasting difference in someone's life.
               </p>
             </div>
           </div>
@@ -679,8 +681,8 @@ export default function CMC() {
               <Users size={35} />
               <h3>Let Us Serve Together</h3>
               <p>
-                Your prayers, encouragement, volunteering, and support can
-                help bring comfort and hope to patients and their families.
+                Your prayers, encouragement, volunteering, and support can help
+                bring comfort and hope to patients and their families.
               </p>
               <div className="cmc-aside-tags">
                 <span>LOVE</span>
@@ -712,18 +714,18 @@ export default function CMC() {
             <h2>OUR PRAYER AND COMMITMENT</h2>
 
             <p>
-              May the Lord Jesus Christ strengthen every patient, comfort
-              every family, guide the hands of doctors and nurses, and provide
-              wisdom, courage, and peace to all who are facing difficult
-              circumstances. May God open doors for the Gospel and help us
-              serve every person with humility, sincerity, and compassion.
+              May the Lord Jesus Christ strengthen every patient, comfort every
+              family, guide the hands of doctors and nurses, and provide wisdom,
+              courage, and peace to all who are facing difficult circumstances.
+              May God open doors for the Gospel and help us serve every person
+              with humility, sincerity, and compassion.
             </p>
 
             <p>
               By the grace of God, GOD'S FAMILY desires to continue this
-              ministry faithfully—to visit the sick, comfort the
-              broken-hearted, encourage families, proclaim the Good News,
-              and point people to the everlasting hope found in Jesus Christ.
+              ministry faithfully—to visit the sick, comfort the broken-hearted,
+              encourage families, proclaim the Good News, and point people to
+              the everlasting hope found in Jesus Christ.
             </p>
 
             <div className="cmc-commitment-quote">
@@ -755,7 +757,11 @@ export default function CMC() {
           </a>
         </div>
       </section>
-
+      <VideoContainer
+        title="Christian Medical Centre (CMC) – Ministry Videos"
+        categories={[requestedVideos.cmc]}
+        columns={3}
+      />
     </main>
   );
 }

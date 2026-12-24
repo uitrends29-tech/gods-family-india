@@ -9,6 +9,8 @@ import {
 } from "lucide-react";
 import "../../styles/pages/CompassionPrograms.css";
 import CompassionImages from "../../components/galleries/CompassionImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const contactNumbers = [
   "+918754054789",
@@ -408,6 +410,11 @@ export default function CompassionPrograms() {
           </div>
         </div>
       </section>
+      <VideoContainer
+  title="Compassion Programs – Ministry Videos"
+  categories={[requestedVideos.compassionPrograms]}
+  columns={3}
+/>
     </main>
   );
 }

@@ -1,4 +1,3 @@
-
 import {
   MessageCircle,
   Target,
@@ -14,6 +13,8 @@ import {
 import "../../styles/pages/WhatsAppGroups.css";
 import YouTubeMedia from "../../components/common/YouTubeMedia";
 import youtubeVideoCategories from "../../data/youtubeVideos";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const contacts = [
   "+918754054789",
@@ -130,10 +131,43 @@ const verses = [
     reference: "1 Peter 4:10",
     text: "As every man hath received the gift, even so minister the same one to another, as good stewards of the manifold grace of God.",
   },
-  {
-    reference: "Ephesians 4:3",
-    text: "Endeavouring to keep the unity of the Spirit in the bond of peace.",
-  },
+  // {
+  //   reference: "Ephesians 4:3",
+  //   text: "Endeavouring to keep the unity of the Spirit in the bond of peace.",
+  // },
+];
+
+const whatsappSpiritualGroups = [
+  "GOD’S FAMILY Andhra/Telangana State",
+  "GOD’S FAMILY Arunachal Pradesh",
+  "GOD’S FAMILY Assam State",
+  "GOD’S FAMILY Bihar Goa State",
+  "GOD’S FAMILY Chhattisgarh State",
+  "GOD’S FAMILY Delhi Goa State",
+  "GOD’S FAMILY Goa State",
+  "GOD’S FAMILY Gujarat State",
+  "GOD’S FAMILY Haryana State",
+  "GOD’S FAMILY Himachal Pradesh",
+  "GOD’S FAMILY Jammu & Kashmir State",
+  "GOD’S FAMILY Jharkhand State",
+  "GOD’S FAMILY Karnataka State",
+  "GOD’S FAMILY Kerala State",
+  "GOD’S FAMILY Madhya Pradesh",
+  "GOD’S FAMILY Maharashtra Goa State",
+  "GOD’S FAMILY Manipur State",
+  "GOD’S FAMILY Meghalaya State",
+  "GOD’S FAMILY Mizoram State",
+  "GOD’S FAMILY Nagaland State",
+  "GOD’S FAMILY Odisha State",
+  "GOD’S FAMILY Punjab State",
+  "GOD’S FAMILY Rajasthan State",
+  "GOD’S FAMILY Sikkim Goa State",
+  "GOD’S FAMILY Tamilnadu State",
+  "GOD’S FAMILY Uttar Pradesh",
+  "GOD’S FAMILY Uttarakhand State",
+  "GOD’S FAMILY West Bengal",
+  "GOD’S FAMILY – Baby Blessing",
+  "GOD’S FAMILY – My Own Family",
 ];
 
 function WhatsAppContacts({ title }) {
@@ -166,18 +200,14 @@ function WhatsAppGroups() {
     <main className="whatsapp-groups-page">
       <section className="wa-hero">
         <div className="container">
-          <span className="wa-eyebrow">
-            FOLLOW-UP MINISTRY
-          </span>
+          <span className="wa-eyebrow">FOLLOW-UP MINISTRY</span>
 
           <div className="wa-hero-icon">
             <MessageCircle size={38} />
           </div>
 
           <h1>WhatsApp Groups</h1>
-          <p>
-            Sharing God's Word, Prayer Requests and Spiritual Encouragement
-          </p>
+          <p>Sharing God's Word, Prayer Requests and Spiritual Encouragement</p>
         </div>
       </section>
 
@@ -196,19 +226,18 @@ function WhatsAppGroups() {
             </p>
             <p>
               ONLINE PRAYER TOWER INDIA - GOD’S FAMILY INDIA uses WhatsApp
-              communication and fellowship groups to encourage believers,
-              share the Word of God, communicate prayer information and
-              strengthen relationships among prayer partners and members.
+              communication and fellowship groups to encourage believers, share
+              the Word of God, communicate prayer information and strengthen
+              relationships among prayer partners and members.
             </p>
             <p>
               Our desire is to use digital communication responsibly and
-              meaningfully to spread biblical encouragement, promote
-              Christian fellowship and help people remain connected with
-              the ministry.
+              meaningfully to spread biblical encouragement, promote Christian
+              fellowship and help people remain connected with the ministry.
             </p>
             <p>
-              Through our WhatsApp groups, we seek to encourage people to
-              pray regularly, read the Holy Bible, participate in spiritual
+              Through our WhatsApp groups, we seek to encourage people to pray
+              regularly, read the Holy Bible, participate in spiritual
               programmes and support one another in Christian love.
             </p>
           </div>
@@ -221,7 +250,9 @@ function WhatsAppGroups() {
       <section className="wa-section wa-soft-section">
         <div className="container">
           <div className="wa-section-heading">
-            <span><Target size={20} /> Our Objectives</span>
+            <span>
+              <Target size={20} /> Our Objectives
+            </span>
             <h2>Objectives of Our WhatsApp Groups</h2>
             <p>Our WhatsApp groups aim to:</p>
           </div>
@@ -240,7 +271,9 @@ function WhatsAppGroups() {
       <section className="wa-section">
         <div className="container">
           <div className="wa-section-heading">
-            <span><Smartphone size={20} /> Group Activities</span>
+            <span>
+              <Smartphone size={20} /> Group Activities
+            </span>
             <h2>Main Activities in Our WhatsApp Groups</h2>
             <p>Our WhatsApp fellowship groups may be used for:</p>
           </div>
@@ -259,7 +292,9 @@ function WhatsAppGroups() {
       <section className="wa-section wa-soft-section">
         <div className="container">
           <div className="wa-section-heading">
-            <span><Users size={20} /> Fellowship Groups</span>
+            <span>
+              <Users size={20} /> Fellowship Groups
+            </span>
             <h2>Different Types of WhatsApp Fellowship Groups</h2>
             <p>
               Depending on ministry needs, separate groups may be organised for:
@@ -283,7 +318,113 @@ function WhatsAppGroups() {
       <section className="wa-section">
         <div className="container">
           <div className="wa-section-heading">
-            <span><ShieldCheck size={20} /> Group Guidelines</span>
+            <span>
+              <Globe size={20} /> State-Wise Fellowship
+            </span>
+
+            <h2>WhatsApp Spiritual Groups for Prayer and Counselling</h2>
+
+            <p>
+              GOD’S FAMILY INDIA provides state-wise WhatsApp spiritual
+              fellowship groups to help people share prayer requests,
+              testimonies and spiritual encouragement.
+            </p>
+          </div>
+
+          <div className="wa-group-instructions">
+            <div className="wa-group-instructions-heading">
+              <MessageCircle size={24} />
+              <h3>How to Join Our WhatsApp Spiritual Groups</h3>
+            </div>
+
+            <p>
+              If you wish to join one of our WhatsApp Spiritual Groups, kindly
+              contact us through WhatsApp and share your
+              <strong> Name, District Name and State Name</strong>, so that we
+              can add you to the appropriate group according to your state or
+              region.
+            </p>
+
+            <div className="wa-group-important-note">
+              <ShieldCheck size={22} />
+              <p>
+                <strong>Important:</strong> Each person should join only one or
+                two appropriate WhatsApp groups. Kindly avoid joining multiple
+                groups unnecessarily.
+              </p>
+            </div>
+          </div>
+
+          <div className="wa-state-groups-heading">
+            <h3>Names of Our WhatsApp Spiritual Groups</h3>
+            <p>
+              Select the appropriate fellowship group according to your state,
+              region or ministry interest.
+            </p>
+          </div>
+
+          <div className="wa-state-groups-grid">
+            {whatsappSpiritualGroups.map((group, index) => (
+              <div className="wa-state-group-card" key={group}>
+                <span>{String(index + 1).padStart(2, "0")}</span>
+                <p>{group}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="wa-group-rules">
+            <div className="wa-group-rules-heading">
+              <ShieldCheck size={23} />
+              <h3>Important Group Rules and Restrictions</h3>
+            </div>
+
+            <p>
+              These WhatsApp Spiritual Groups are created primarily for sharing
+              prayer requests, testimonies and spiritual encouragement. They are
+              not intended for personal chatting or private conversations with
+              other members.
+            </p>
+
+            <ul>
+              <li>
+                Personal calls and private messaging with other group members
+                are not permitted through these groups.
+              </li>
+              <li>
+                Do not use the groups for personal conversations, unrelated
+                discussions or unwanted communication.
+              </li>
+              <li>
+                Respect the privacy, dignity and personal boundaries of every
+                member.
+              </li>
+              <li>
+                Members who repeatedly violate the group rules may be removed
+                from the groups and blocked from further participation.
+              </li>
+            </ul>
+          </div>
+
+          <div className="wa-group-help">
+            <Phone size={22} />
+            <div>
+              <h3>Unable to Join a WhatsApp Spiritual Group?</h3>
+              <p>
+                If you are unable to join the appropriate WhatsApp Spiritual
+                Group, kindly call or send us a message through our official
+                Phone/WhatsApp contact numbers.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <section className="wa-section">
+        <div className="container">
+          <div className="wa-section-heading">
+            <span>
+              <ShieldCheck size={20} /> Group Guidelines
+            </span>
             <h2>Guidelines for WhatsApp Group Members</h2>
             <p>
               To maintain a peaceful, respectful and spiritually encouraging
@@ -316,21 +457,23 @@ function WhatsAppGroups() {
           <WhatsAppContacts title="Prayer Request Mobile Number" />
           <WhatsAppContacts title="Prayer Request WhatsApp Number" />
 
-           <YouTubeMedia
-          categories={youtubeVideoCategories.filter((category) =>
-            ["googleMeetRecordings"].includes(category.id),
-          )}
-          title="Our Ministry Videos"
-          type="videos"
-          limit={3}
-        />
+          {/* <YouTubeMedia
+            categories={youtubeVideoCategories.filter((category) =>
+              ["googleMeetRecordings"].includes(category.id),
+            )}
+            title="Our Ministry Videos"
+            type="videos"
+            limit={3}
+          /> */}
         </div>
       </section>
 
       <section className="wa-verses-section">
         <div className="container">
           <div className="wa-section-heading">
-            <span><BookOpen size={20} /> God's Word</span>
+            <span>
+              <BookOpen size={20} /> God's Word
+            </span>
             <h2>Our Inspiring Bible Verses (KJV)</h2>
           </div>
 
@@ -347,7 +490,11 @@ function WhatsAppGroups() {
           </div>
         </div>
       </section>
-
+      <VideoContainer
+        title="WhatsApp Spiritual Groups – Ministry Videos"
+        categories={[requestedVideos.whatsappGroups]}
+        columns={3}
+      />
       <section className="wa-join-section">
         <div className="container">
           <div className="wa-join-icon">
@@ -355,24 +502,23 @@ function WhatsAppGroups() {
           </div>
           <h2>Join Our WhatsApp Fellowship</h2>
           <p>
-            We warmly invite believers, prayer partners, families and people
-            who desire to grow spiritually to participate in the WhatsApp
-            fellowship activities of GOD’S FAMILY INDIA – ONLINE PRAYER
-            TOWER INDIA.
+            We warmly invite believers, prayer partners, families and people who
+            desire to grow spiritually to participate in the WhatsApp fellowship
+            activities of GOD’S FAMILY INDIA – ONLINE PRAYER TOWER INDIA.
           </p>
           <p>
-            Through these groups, let us share God's Word, pray for one
-            another, encourage those who are discouraged and strengthen
-            our Christian fellowship.
+            Through these groups, let us share God's Word, pray for one another,
+            encourage those who are discouraged and strengthen our Christian
+            fellowship.
           </p>
           <p>
-            Let us use technology as a means of sharing God's Word,
-            spreading His love and encouraging people in faith.
+            Let us use technology as a means of sharing God's Word, spreading
+            His love and encouraging people in faith.
           </p>
           <p className="wa-join-note">
-            Interested individuals may contact the ministry through its
-            official communication channels to enquire about the appropriate
-            WhatsApp group and joining procedure.
+            Interested individuals may contact the ministry through its official
+            communication channels to enquire about the appropriate WhatsApp
+            group and joining procedure.
           </p>
           <div className="wa-join-label">
             ONLINE PRAYER TOWER INDIA – GOD'S FAMILY INDIA

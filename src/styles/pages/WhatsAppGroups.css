@@ -425,3 +425,216 @@
     padding: 16px;
   }
 }
+/* ==========================================
+   STATE-WISE WHATSAPP SPIRITUAL GROUPS
+========================================== */
+
+.wa-group-instructions {
+  max-width: 950px;
+  margin: 0 auto 35px;
+  padding: 25px;
+  border: 1px solid #e0e9f2;
+  border-radius: 13px;
+  background: #f7faff;
+}
+
+.wa-group-instructions-heading,
+.wa-group-rules-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  color: #244f87;
+}
+
+.wa-group-instructions-heading h3,
+.wa-group-rules-heading h3 {
+  margin: 0;
+  color: #0b1e41;
+  font-size: 19px;
+}
+
+.wa-group-instructions > p,
+.wa-group-rules > p {
+  margin: 0;
+  color: #536176;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.wa-group-important-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 15px;
+  border-left: 3px solid #d4a64a;
+  border-radius: 7px;
+  background: #fff8e9;
+  color: #805d1c;
+}
+
+.wa-group-important-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.wa-group-important-note p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.wa-state-groups-heading {
+  margin: 0 0 22px;
+  text-align: center;
+}
+
+.wa-state-groups-heading h3 {
+  margin: 0 0 8px;
+  color: #0b1e41;
+  font-size: 21px;
+}
+
+.wa-state-groups-heading p {
+  margin: 0;
+  color: #617086;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.wa-state-groups-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.wa-state-group-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #e2eaf2;
+  border-radius: 9px;
+  background: #fff;
+  transition: 0.2s ease;
+}
+
+.wa-state-group-card:hover {
+  border-color: #8da9c9;
+  box-shadow: 0 5px 15px rgba(11, 30, 65, 0.06);
+}
+
+.wa-state-group-card > span {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #edf4fb;
+  color: #244f87;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.wa-state-group-card p {
+  margin: 0;
+  color: #34445a;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.wa-group-rules {
+  margin-top: 35px;
+  padding: 25px;
+  border: 1px solid #e0e9f2;
+  border-radius: 12px;
+  background: #f7faff;
+}
+
+.wa-group-rules ul {
+  display: grid;
+  gap: 11px;
+  margin: 17px 0 0;
+  padding-left: 22px;
+  color: #536176;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.wa-group-help {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 25px;
+  padding: 22px;
+  border-radius: 11px;
+  background: #0b1e41;
+  color: #fff;
+}
+
+.wa-group-help > svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #f5c76a;
+}
+
+.wa-group-help h3 {
+  margin: 0 0 8px;
+  color: #f5d58d;
+  font-size: 17px;
+}
+
+.wa-group-help p {
+  margin: 0;
+  color: #e0edf9;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 650px) {
+  .wa-group-instructions,
+  .wa-group-rules {
+    padding: 18px 15px;
+  }
+
+  .wa-group-instructions-heading h3,
+  .wa-group-rules-heading h3 {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .wa-state-groups-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .wa-state-group-card {
+    padding: 12px;
+  }
+
+  .wa-state-group-card p {
+    font-size: 13px;
+  }
+
+  .wa-group-help {
+    padding: 18px 15px;
+  }
+
+  .wa-group-help h3 {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .wa-group-help p {
+    font-size: 13px;
+  }
+}

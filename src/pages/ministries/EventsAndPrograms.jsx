@@ -1,4 +1,3 @@
-
 import {
   CalendarDays,
   HeartHandshake,
@@ -11,6 +10,8 @@ import {
 } from "lucide-react";
 import "../../styles/pages/EventsAndPrograms.css";
 import BlindPeopleImages from "../../components/galleries/BlindPeopleImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const contactNumbers = [
   "+918754054789",
@@ -121,8 +122,7 @@ const bibleVerses = [
   },
   {
     reference: "Ephesians 4:3 (KJV)",
-    verse:
-      "Endeavouring to keep the unity of the Spirit in the bond of peace.",
+    verse: "Endeavouring to keep the unity of the Spirit in the bond of peace.",
   },
 ];
 
@@ -187,17 +187,16 @@ export default function EventsAndPrograms() {
             <p>
               ONLINE PRAYER TOWER INDIA - GOD’S FAMILY INDIA seeks to organise
               various prayer meetings, spiritual gatherings, evangelistic
-              programs, and Christian fellowship events to encourage
-              individuals and families to seek Almighty God, grow in faith,
-              understand His Word, and experience the blessings of Christian
-              fellowship.
+              programs, and Christian fellowship events to encourage individuals
+              and families to seek Almighty God, grow in faith, understand His
+              Word, and experience the blessings of Christian fellowship.
             </p>
             <p>
               Our desire is to bring people together in the presence of God
               through prayer, worship, biblical teaching, spiritual
               encouragement, and fellowship, irrespective of their language,
-              community, social background, financial condition, or
-              geographical location.
+              community, social background, financial condition, or geographical
+              location.
             </p>
           </div>
         </div>
@@ -212,15 +211,15 @@ export default function EventsAndPrograms() {
             <span className="ep-eyebrow">OUR VISION</span>
             <h2>Our Vision</h2>
             <p>
-              Our vision is to create opportunities for people and families
-              to seek God sincerely, receive sound biblical teaching,
-              participate in prayer and worship, strengthen their faith, and
-              grow in the grace and knowledge of our Lord Jesus Christ.
+              Our vision is to create opportunities for people and families to
+              seek God sincerely, receive sound biblical teaching, participate
+              in prayer and worship, strengthen their faith, and grow in the
+              grace and knowledge of our Lord Jesus Christ.
             </p>
             <p>
-              We desire to see individuals transformed through the Word of
-              God, families strengthened through prayer, believers encouraged
-              in their spiritual journey, and communities reached with the
+              We desire to see individuals transformed through the Word of God,
+              families strengthened through prayer, believers encouraged in
+              their spiritual journey, and communities reached with the
               life-changing Gospel of Jesus Christ.
             </p>
           </div>
@@ -323,7 +322,13 @@ export default function EventsAndPrograms() {
             ))}
           </div>
         </div>
+       
       </section>
+        <VideoContainer
+        title="Events and Programs – Ministry Videos"
+        categories={[requestedVideos.eventsAndPrograms]}
+        columns={3}
+      />
 
       <section className="ep-section">
         <div className="ep-container">
@@ -354,6 +359,7 @@ export default function EventsAndPrograms() {
           <span>Founder Cum President</span>
         </div>
       </section>
+     
     </main>
   );
 }

@@ -11,6 +11,8 @@ import "../../styles/pages/DonationForm.css";
 import UpiQrPayment from "../../components/common/UpiQrPayment";
 import onlineDonationQr from "../../assets/online-donation-upi.jpeg";
 import onlineDonationQr2 from "../../assets/online-donation-upi-2.jpeg";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const indianOptions = [
   "Monthly 300/- Rupees",
@@ -273,53 +275,63 @@ function DonationForm() {
         <div className="container">
           <div className="donation-layout">
             {/* LEFT INFORMATION PANEL */}
-            <aside className="donation-info-panel">
-              <div className="donation-info-content">
-                <span className="donation-hero-label">
-                  <HeartHandshake size={17} />
-                  GOD'S FAMILY INDIA
-                </span>
+            {/* LEFT: Donation information and videos */}
+            <div className="donation-left-column">
+              <aside className="donation-info-panel">
+                <div className="donation-info-content">
+                  <span className="donation-hero-label">
+                    <HeartHandshake size={17} />
+                    GOD'S FAMILY INDIA
+                  </span>
 
-                <h1>Support God's Family Ministry</h1>
+                  <h1>Support God's Family Ministry</h1>
 
-                <p className="donation-info-lead">
-                  Your voluntary contribution can help support the work of God
-                  and extend love, care and compassion to people in need.
-                </p>
+                  <p className="donation-info-lead">
+                    Your voluntary contribution can help support the work of God
+                    and extend love, care and compassion to people in need.
+                  </p>
 
-                <div className="donation-info-divider" />
+                  <div className="donation-info-divider" />
 
-                <h2>SUPPORT OUR MINISTRY</h2>
+                  <h2>SUPPORT OUR MINISTRY</h2>
 
-                <p>
-                  Thank you for considering a voluntary donation to ONLINE
-                  PRAYER TOWER INDIA - GOD'S FAMILY INDIA.
-                </p>
+                  <p>
+                    Thank you for considering a voluntary donation to ONLINE
+                    PRAYER TOWER INDIA - GOD'S FAMILY INDIA.
+                  </p>
 
-                <p>
-                  We appreciate your willingness to partner with us in prayer
-                  and in the work of Gospel proclamation, spiritual
-                  encouragement, and love and compassion.
-                </p>
+                  <p>
+                    We appreciate your willingness to partner with us in prayer
+                    and in the work of Gospel proclamation, spiritual
+                    encouragement, and love and compassion.
+                  </p>
 
-                <p>
-                  Your support helps us reach poor and needy families, children,
-                  widows, orphaned people and others who need care and
-                  encouragement.
-                </p>
+                  <p>
+                    Your support helps us reach poor and needy families,
+                    children, widows, orphaned people and others who need care
+                    and encouragement.
+                  </p>
 
-                <div className="donation-info-bottom">
-                  <HeartHandshake size={24} />
-                  <div>
-                    <strong>Every Contribution Matters</strong>
-                    <span>
-                      Become a blessing to someone in need through your prayers
-                      and voluntary support.
-                    </span>
+                  <div className="donation-info-bottom">
+                    <HeartHandshake size={24} />
+                    <div>
+                      <strong>Every Contribution Matters</strong>
+                      <span>
+                        Become a blessing to someone in need through your
+                        prayers and voluntary support.
+                      </span>
+                    </div>
                   </div>
                 </div>
-              </div>
-            </aside>
+              </aside>
+
+              <VideoContainer
+                title="GOD'S FAMILY – Ministry Videos"
+                categories={[requestedVideos.donationVideos]}
+                columns={2}
+                className="donation-video-container"
+              />
+            </div>
 
             {/* RIGHT DONATION FORM */}
             <div className="donation-form-column">

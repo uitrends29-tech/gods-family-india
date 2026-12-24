@@ -13,6 +13,8 @@ import {
 import "../../styles/pages/DiscipleshipPrograms.css";
 import YouTubeMedia from "../../components/common/YouTubeMedia";
 import youtubeVideoCategories from "../../data/youtubeVideos";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const objectives = [
   "To help new believers understand the meaning and importance of following Jesus Christ.",
@@ -415,7 +417,11 @@ export default function DiscipleshipPrograms() {
           </div>
         </div>
       </section>
-
+      <VideoContainer
+        title="Discipleship Program – Ministry Videos"
+        categories={[requestedVideos.discipleshipProgram]}
+        columns={3}
+      />
       {/* Final Commitment and Founder */}
       <section className="discipleship-final-section">
         <div className="container">

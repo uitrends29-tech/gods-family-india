@@ -1,7 +1,4 @@
-
-import {
-  useState,
-} from "react";
+import { useState } from "react";
 import {
   HeartHandshake,
   HandHeart,
@@ -19,6 +16,8 @@ import {
 import "../../styles/pages/PrayerTowerMinistry.css";
 import YouTubeMedia from "../../components/common/YouTubeMedia";
 import youtubeVideoCategories from "../../data/youtubeVideos";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const phoneNumbers = [
   "+918754054789",
@@ -114,10 +113,10 @@ const bibleVerses = [
     reference: "Matthew 18:19–20",
     text: "Again I say unto you, That if two of you shall agree on earth as touching any thing that they shall ask, it shall be done for them of my Father which is in heaven.\nFor where two or three are gathered together in my name, there am I in the midst of them.",
   },
-  {
-    reference: "2 Chronicles 7:14",
-    text: "If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.",
-  },
+  // {
+  //   reference: "2 Chronicles 7:14",
+  //   text: "If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.",
+  // },
 ];
 
 function PrayerContacts() {
@@ -164,9 +163,7 @@ function PrayerTowerMinistry() {
     <main className="prayer-tower-page">
       <section className="prayer-tower-hero">
         <div className="container">
-          <span className="prayer-tower-eyebrow">
-            PRAYER AND COUNSELLING
-          </span>
+          <span className="prayer-tower-eyebrow">PRAYER AND COUNSELLING</span>
           <h1>Prayer Tower Ministry</h1>
           <p className="prayer-tower-subtitle">
             A Ministry of Prayer, Intercession and Spiritual Care.
@@ -184,10 +181,10 @@ function PrayerTowerMinistry() {
             <h2>A Ministry of Prayer, Intercession and Spiritual Care</h2>
 
             <p>
-              Prayer is one of the most important foundations of Christian
-              life and ministry. It is our privilege to approach Almighty God
-              through our Lord and Saviour Jesus Christ, bringing before Him
-              our thanksgiving, worship, needs, struggles, burdens and
+              Prayer is one of the most important foundations of Christian life
+              and ministry. It is our privilege to approach Almighty God through
+              our Lord and Saviour Jesus Christ, bringing before Him our
+              thanksgiving, worship, needs, struggles, burdens and
               supplications.
             </p>
 
@@ -196,14 +193,14 @@ function PrayerTowerMinistry() {
               praying for individuals, families, churches, communities and
               people throughout India and beyond. Through our Prayer and
               Counselling Ministry, we seek to encourage people to develop a
-              personal relationship with Almighty God, grow in faith,
-              experience the comfort of His Word and receive spiritual
-              guidance according to the Holy Bible.
+              personal relationship with Almighty God, grow in faith, experience
+              the comfort of His Word and receive spiritual guidance according
+              to the Holy Bible.
             </p>
 
             <p>
-              We believe that prayer is not merely asking God for our needs;
-              it is also an expression of worship, fellowship, obedience,
+              We believe that prayer is not merely asking God for our needs; it
+              is also an expression of worship, fellowship, obedience,
               thanksgiving, surrender and complete dependence upon Him.
             </p>
 
@@ -250,12 +247,14 @@ function PrayerTowerMinistry() {
           </div>
 
           <p className="prayer-section-description">
-            Our mission is to make prayer an essential part of Christian
-            living and to provide spiritual encouragement to people through
-            biblical prayer, intercession, counselling and fellowship.
+            Our mission is to make prayer an essential part of Christian living
+            and to provide spiritual encouragement to people through biblical
+            prayer, intercession, counselling and fellowship.
           </p>
 
-          <h3 className="prayer-list-heading">Through this ministry, we aim to:</h3>
+          <h3 className="prayer-list-heading">
+            Through this ministry, we aim to:
+          </h3>
           <div className="prayer-card-grid">
             {missionItems.map((item, index) => (
               <div className="prayer-info-card" key={index}>
@@ -330,14 +329,16 @@ function PrayerTowerMinistry() {
         <div className="container">
           <PrayerContacts />
 
-           <YouTubeMedia
-          categories={youtubeVideoCategories.filter((category) =>
-            ["googleMeetRecordings"].includes(category.id),
-          )}
-          title="Our Ministry Videos"
-          type="videos"
-          limit={3}
-        />
+          <YouTubeMedia
+            categories={youtubeVideoCategories.filter((category) =>
+              ["googleMeetRecordings"].includes(category.id),
+            )}
+            title="Our Ministry Videos"
+            type="videos"
+            limit={3}
+          />
+
+         
 
           <div className="prayer-section-heading prayer-verses-heading">
             <div className="prayer-section-icon">
@@ -346,8 +347,6 @@ function PrayerTowerMinistry() {
             <span className="prayer-section-label">HOLY BIBLE – KJV</span>
             <h2>Our Inspiring Bible Verses</h2>
           </div>
-
-          
 
           <div className="prayer-verses-grid">
             {bibleVerses.map((verse, index) => (
@@ -359,14 +358,14 @@ function PrayerTowerMinistry() {
                 <p>“{verse.text}”</p>
               </article>
             ))}
-
-            
           </div>
         </div>
-       
       </section>
-
-       
+       <VideoContainer
+            title="Prayer Tower Ministry – Google Meet Videos"
+            categories={[requestedVideos.prayerTowerMinistry]}
+            columns={3}
+          />
 
       <section className="prayer-tower-closing">
         <div className="container">
@@ -379,6 +378,7 @@ function PrayerTowerMinistry() {
           <span>PRAYER TOWER MINISTRY – GOD’S FAMILY INDIA</span>
         </div>
       </section>
+      
     </main>
   );
 }

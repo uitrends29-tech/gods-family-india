@@ -1,5 +1,4 @@
 import {
-
   Users,
   Camera,
   Mail,
@@ -14,6 +13,8 @@ import {
 import "../../styles/pages/SocialMediaMinistry.css";
 import YouTubeMedia from "../../components/common/YouTubeMedia";
 import youtubeVideoCategories from "../../data/youtubeVideos";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const objectives = [
   "To proclaim the Gospel of Jesus Christ through digital platforms.",
@@ -211,9 +212,7 @@ function PrayerContacts() {
             INTERNATIONAL PRAYER SUPPORT
           </span>
           <h2>Prayer Help and Support</h2>
-          <p>
-            Contact our international prayer support team through WhatsApp.
-          </p>
+          <p>Contact our international prayer support team through WhatsApp.</p>
         </div>
 
         <div className="social-prayer-numbers">
@@ -244,8 +243,8 @@ function SocialMediaMinistry() {
           <h1>Social Media Ministry</h1>
 
           <p className="social-hero-subtitle">
-            Proclaiming the Gospel Through YouTube, Facebook, Instagram,
-            Email, and Other Digital Platforms
+            Proclaiming the Gospel Through YouTube, Facebook, Instagram, Email,
+            and Other Digital Platforms
           </p>
 
           <div className="social-hero-line" />
@@ -267,40 +266,39 @@ function SocialMediaMinistry() {
             <h2>Proclaiming the Gospel in the Digital World</h2>
 
             <p>
-              In today's world, the internet and digital communication
-              platforms have become important means of connecting people
-              across different nations, languages, cultures, and
-              geographical boundaries. Millions of individuals use
-              YouTube, Facebook, Instagram, email, websites, and other
-              digital platforms for information, education, communication,
-              and entertainment.
+              In today's world, the internet and digital communication platforms
+              have become important means of connecting people across different
+              nations, languages, cultures, and geographical boundaries.
+              Millions of individuals use YouTube, Facebook, Instagram, email,
+              websites, and other digital platforms for information, education,
+              communication, and entertainment.
             </p>
 
             <p>
-              GOD'S FAMILY INDIA – ONLINE PRAYER TOWER INDIA desires to
-              utilise these modern communication opportunities to
-              proclaim the Gospel of Jesus Christ, share the teachings
-              of the Holy Bible, encourage spiritual growth, and reach
-              individuals and families throughout India and the world.
+              GOD'S FAMILY INDIA – ONLINE PRAYER TOWER INDIA desires to utilise
+              these modern communication opportunities to proclaim the Gospel of
+              Jesus Christ, share the teachings of the Holy Bible, encourage
+              spiritual growth, and reach individuals and families throughout
+              India and the world.
             </p>
 
             <p>
               We believe that digital platforms can provide valuable
-              opportunities to communicate the message of salvation to
-              people who may be unable to attend physical church
-              gatherings or Gospel meetings.
+              opportunities to communicate the message of salvation to people
+              who may be unable to attend physical church gatherings or Gospel
+              meetings.
             </p>
 
             <p>
-              Through Christian videos, Bible teachings, Gospel messages,
-              prayer programmes, spiritual encouragement, Christian
-              publications, and online fellowship, we seek to make the
-              Word of God accessible to people wherever they may be.
+              Through Christian videos, Bible teachings, Gospel messages, prayer
+              programmes, spiritual encouragement, Christian publications, and
+              online fellowship, we seek to make the Word of God accessible to
+              people wherever they may be.
             </p>
 
             <p>
-              Our desire is to use technology responsibly and faithfully
-              for the glory of Almighty God.
+              Our desire is to use technology responsibly and faithfully for the
+              glory of Almighty God.
             </p>
           </div>
         </div>
@@ -316,9 +314,7 @@ function SocialMediaMinistry() {
 
             <h2>Our Objectives</h2>
 
-            <p>
-              The objectives of our Social Media Ministry are:
-            </p>
+            <p>The objectives of our Social Media Ministry are:</p>
           </div>
 
           <div className="social-objectives-grid">
@@ -345,8 +341,8 @@ function SocialMediaMinistry() {
             <h2>Our Social Media Activities</h2>
 
             <p>
-              Using digital communication platforms to share the Gospel
-              and encourage spiritual growth.
+              Using digital communication platforms to share the Gospel and
+              encourage spiritual growth.
             </p>
           </div>
 
@@ -394,34 +390,33 @@ function SocialMediaMinistry() {
           <h2>Our Desire to Reach the World Through Digital Evangelism</h2>
 
           <p>
-            We believe that modern technology provides valuable
-            opportunities to communicate the Gospel to people who may
-            be geographically distant from our ministry.
+            We believe that modern technology provides valuable opportunities to
+            communicate the Gospel to people who may be geographically distant
+            from our ministry.
           </p>
 
           <p>
-            A Bible teaching video, a Gospel message, a Christian article,
-            or a short spiritual encouragement message may reach someone
-            who is searching for hope, truth, peace, forgiveness, or
-            salvation.
+            A Bible teaching video, a Gospel message, a Christian article, or a
+            short spiritual encouragement message may reach someone who is
+            searching for hope, truth, peace, forgiveness, or salvation.
           </p>
 
           <p>
-            Therefore, we desire to utilise every suitable digital
-            platform to share the Word of God and encourage people to
-            establish a personal relationship with our Lord Jesus Christ.
+            Therefore, we desire to utilise every suitable digital platform to
+            share the Word of God and encourage people to establish a personal
+            relationship with our Lord Jesus Christ.
           </p>
 
           <p>
-            Our prayer is that every Christian video, publication,
-            message, and online programme prepared through our ministry
-            may communicate biblical truth and bring glory to Almighty God.
+            Our prayer is that every Christian video, publication, message, and
+            online programme prepared through our ministry may communicate
+            biblical truth and bring glory to Almighty God.
           </p>
 
           <blockquote>
-            LET US USE THE INTERNET NOT MERELY TO CONNECT PEOPLE WITH
-            THE WORLD, BUT ALSO TO CONNECT PEOPLE WITH THE MESSAGE OF
-            GOD'S LOVE AND SALVATION THROUGH JESUS CHRIST.
+            LET US USE THE INTERNET NOT MERELY TO CONNECT PEOPLE WITH THE WORLD,
+            BUT ALSO TO CONNECT PEOPLE WITH THE MESSAGE OF GOD'S LOVE AND
+            SALVATION THROUGH JESUS CHRIST.
           </blockquote>
         </div>
       </section>
@@ -446,7 +441,10 @@ function SocialMediaMinistry() {
 
           <div className="social-scriptures-grid">
             {scriptures.map((scripture, index) => (
-              <article className="social-scripture-card" key={scripture.reference}>
+              <article
+                className="social-scripture-card"
+                key={scripture.reference}
+              >
                 <span className="social-scripture-number">
                   SCRIPTURE {String(index + 1).padStart(2, "0")}
                 </span>
@@ -459,21 +457,27 @@ function SocialMediaMinistry() {
         </div>
       </section>
 
-      <YouTubeMedia
-          categories={youtubeVideoCategories}
-          title="Watch Our Shorts"
-          type="shorts"
-          limit={3}
-          columns={3}
-        />
+      {/* <YouTubeMedia
+        categories={youtubeVideoCategories}
+        title="Watch Our Shorts"
+        type="shorts"
+        limit={3}
+        columns={3}
+      /> */}
+      <VideoContainer
+        title="Social Media Ministry – YouTube Shorts"
+        categories={[requestedVideos.socialMediaShorts]}
+        columns={3}
+        type="shorts"
+      />
 
       <section className="social-closing">
         <div className="container">
           <Globe size={35} />
           <h2>Let the Gospel Reach Every Nation Through Digital Media</h2>
           <p>
-            Using Every Suitable Digital Platform to Share God's Word
-            and the Message of Salvation
+            Using Every Suitable Digital Platform to Share God's Word and the
+            Message of Salvation
           </p>
           <span>SOCIAL MEDIA MINISTRY – GOD'S FAMILY INDIA</span>
         </div>

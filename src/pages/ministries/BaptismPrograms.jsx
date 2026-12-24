@@ -1,4 +1,3 @@
-
 import {
   BookOpen,
   Cross,
@@ -17,6 +16,8 @@ import {
 import "../../styles/pages/BaptismPrograms.css";
 import YouTubeMedia from "../../components/common/YouTubeMedia";
 import youtubeVideoCategories from "../../data/youtubeVideos";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const prayerNumbers = [
   "+918754054789",
@@ -25,11 +26,7 @@ const prayerNumbers = [
   "+918754685724",
 ];
 
-const prayerLineNumbers = [
-  "+918754054789",
-  "+919677486631",
-  "+918124013328",
-];
+const prayerLineNumbers = ["+918754054789", "+919677486631", "+918124013328"];
 
 const visionItems = [
   "Reach people who have not yet heard or understood the Gospel.",
@@ -114,8 +111,7 @@ const bibleVerses = [
   },
   {
     reference: "Romans 3:23",
-    verse:
-      "For all have sinned, and come short of the glory of God;",
+    verse: "For all have sinned, and come short of the glory of God;",
   },
   {
     reference: "Romans 6:23",
@@ -132,11 +128,11 @@ const bibleVerses = [
     verse:
       "Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.",
   },
-  {
-    reference: "Mark 16:15–16",
-    verse:
-      "And he said unto them, Go ye into all the world, and preach the gospel to every creature. He that believeth and is baptized shall be saved; but he that believeth not shall be damned.",
-  },
+  // {
+  //   reference: "Mark 16:15–16",
+  //   verse:
+  //     "And he said unto them, Go ye into all the world, and preach the gospel to every creature. He that believeth and is baptized shall be saved; but he that believeth not shall be damned.",
+  // },
 ];
 
 function ContactNumbers({ numbers }) {
@@ -177,20 +173,18 @@ export default function BaptismPrograms() {
       <section className="baptism-hero">
         <div className="baptism-hero-overlay">
           <div className="container">
-            <span className="baptism-hero-label">
-              SOUL-WINNING MINISTRY
-            </span>
+            <span className="baptism-hero-label">SOUL-WINNING MINISTRY</span>
 
             <h1>Baptism Programs</h1>
 
             <p>
-              Reaching the Lost with the Life-Changing Message of Salvation
-              and Eternal Life through Jesus Christ
+              Reaching the Lost with the Life-Changing Message of Salvation and
+              Eternal Life through Jesus Christ
             </p>
 
             <div className="baptism-hero-motto">
-              “Preach the Gospel, Pray for the People, Love the Needy, Serve
-              the Suffering, Make Disciples, and Glorify Almighty God.”
+              “Preach the Gospel, Pray for the People, Love the Needy, Serve the
+              Suffering, Make Disciples, and Glorify Almighty God.”
             </div>
           </div>
         </div>
@@ -209,10 +203,10 @@ export default function BaptismPrograms() {
 
               <p>
                 Soul-winning is one of the most important responsibilities
-                entrusted to the Church by our Lord and Saviour Jesus Christ.
-                It is the ministry of reaching people who have not yet received
-                or understood the message of salvation and eternal life
-                through Jesus Christ.
+                entrusted to the Church by our Lord and Saviour Jesus Christ. It
+                is the ministry of reaching people who have not yet received or
+                understood the message of salvation and eternal life through
+                Jesus Christ.
               </p>
 
               <p>
@@ -224,10 +218,10 @@ export default function BaptismPrograms() {
               </p>
 
               <p>
-                ONLINE PRAYER TOWER INDIA - GOD’S FAMILY INDIA is committed
-                to proclaiming the Gospel of Jesus Christ and encouraging
-                people from every nation, community, village, town and city
-                to turn towards Almighty God.
+                ONLINE PRAYER TOWER INDIA - GOD’S FAMILY INDIA is committed to
+                proclaiming the Gospel of Jesus Christ and encouraging people
+                from every nation, community, village, town and city to turn
+                towards Almighty God.
               </p>
 
               <p>
@@ -258,7 +252,6 @@ export default function BaptismPrograms() {
                 <h3>Prayer Help WhatsApp Number</h3>
               </div>
               <ContactNumbers numbers={prayerNumbers} />
-              
             </div>
 
             <div className="baptism-contact-card">
@@ -271,7 +264,6 @@ export default function BaptismPrograms() {
           </div>
         </div>
       </section>
-      
 
       <section className="baptism-section baptism-soft-section">
         <div className="container">
@@ -282,9 +274,9 @@ export default function BaptismPrograms() {
             <span className="baptism-eyebrow">OUR PURPOSE</span>
             <h2>Our Vision</h2>
             <p>
-              Our vision is to see individuals and families throughout India
-              and beyond receive the message of salvation through Jesus Christ
-              and become faithful followers of Him.
+              Our vision is to see individuals and families throughout India and
+              beyond receive the message of salvation through Jesus Christ and
+              become faithful followers of Him.
             </p>
             <p className="baptism-desire-text">We desire to:</p>
           </div>
@@ -331,7 +323,6 @@ export default function BaptismPrograms() {
               Soul-winning is important because:
             </p>
           </div>
-          
 
           <div className="baptism-reasons-grid">
             {whySoulWinning.map((reason, index) => (
@@ -348,7 +339,6 @@ export default function BaptismPrograms() {
           </div>
         </div>
       </section>
-      
 
       <section className="baptism-section">
         <div className="container">
@@ -364,13 +354,13 @@ export default function BaptismPrograms() {
           <NumberedList items={activities} />
 
           <YouTubeMedia
-                          categories={youtubeVideoCategories.filter((category) =>
-                            ["childGodTestimonies"].includes(category.id),
-                          )}
-                          title="Our Ministry Videos"
-                          type="videos"
-                          limit={3}
-                        />
+            categories={youtubeVideoCategories.filter((category) =>
+              ["childGodTestimonies"].includes(category.id),
+            )}
+            title="Our Ministry Videos"
+            type="videos"
+            limit={3}
+          />
         </div>
       </section>
 
@@ -419,6 +409,11 @@ export default function BaptismPrograms() {
           </div>
         </div>
       </section>
+      <VideoContainer
+        title="Baptism Program – Ministry Videos"
+        categories={[requestedVideos.baptismProgram]}
+        columns={3}
+      />
 
       <section className="baptism-section baptism-soft-section">
         <div className="container">
@@ -427,14 +422,15 @@ export default function BaptismPrograms() {
               <Droplets size={38} />
             </div>
 
-            <span className="baptism-eyebrow">FOLLOWING THE TEACHINGS OF CHRIST</span>
+            <span className="baptism-eyebrow">
+              FOLLOWING THE TEACHINGS OF CHRIST
+            </span>
             <h2>The Biblical Importance of Baptism</h2>
 
             <p>
-              Baptism is an important biblical ordinance in Christian faith.
-              It is an outward expression of a person's faith in Jesus Christ
-              and a public identification with His death, burial and
-              resurrection.
+              Baptism is an important biblical ordinance in Christian faith. It
+              is an outward expression of a person's faith in Jesus Christ and a
+              public identification with His death, burial and resurrection.
             </p>
 
             <p>
@@ -445,9 +441,9 @@ export default function BaptismPrograms() {
             </p>
 
             <p>
-              Our Lord Jesus Christ commanded His disciples to make disciples
-              of all nations and baptize them in the name of the Father, and
-              of the Son, and of the Holy Ghost.
+              Our Lord Jesus Christ commanded His disciples to make disciples of
+              all nations and baptize them in the name of the Father, and of the
+              Son, and of the Holy Ghost.
             </p>
 
             <p>
@@ -457,10 +453,10 @@ export default function BaptismPrograms() {
             </p>
 
             <p>
-              We desire to help people understand that baptism is not simply
-              a religious ceremony or a social tradition. It is a meaningful
-              act of obedience that publicly expresses a believer's
-              identification with Jesus Christ and commitment to follow Him.
+              We desire to help people understand that baptism is not simply a
+              religious ceremony or a social tradition. It is a meaningful act
+              of obedience that publicly expresses a believer's identification
+              with Jesus Christ and commitment to follow Him.
             </p>
           </div>
         </div>

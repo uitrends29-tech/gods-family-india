@@ -27,6 +27,8 @@ import CombinedMinistryImages from "../components/galleries/CombinedMinistryImag
 import contactImage from "../assets/images/home/contact-us.png";
 import supportImage from "../assets/images/home/support-ministry.png";
 import membershipImage from "../assets/images/home/membership.png";
+import VideoContainer from "../components/common/VideoContainer";
+import requestedVideos from "../data/youtubeVideos/requestedVideos";
 const heroSlides = [
   {
     id: "home",
@@ -1071,6 +1073,17 @@ function Home() {
           </div>
         </div>
       </section> */}
+        <VideoContainer
+          title="Pastor P. R. Pani – Ministry Videos"
+          categories={[requestedVideos.pastorPRPani]}
+          columns={3}
+        />
+
+        <VideoContainer
+          title="Sister Christina Pani – Ministry Videos"
+          categories={[requestedVideos.christinaPani]}
+          columns={3}
+        />
       </main>
     </>
   );

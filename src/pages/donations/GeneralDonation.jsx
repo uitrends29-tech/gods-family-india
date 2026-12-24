@@ -9,6 +9,8 @@ import {
   Gift,
 } from "lucide-react";
 import "../../styles/pages/GeneralDonation.css";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const prayerNumbers = [
   "+918754054789",
@@ -338,6 +340,11 @@ export default function GeneralDonation() {
             />
           </div>
         </section>
+          <VideoContainer
+  title="GOD'S FAMILY – Ministry Videos"
+  categories={[requestedVideos.donationVideos]}
+  columns={3}
+/>
 
         <section className="gd-purpose-section">
           <Heart size={30} />
@@ -348,7 +355,9 @@ export default function GeneralDonation() {
           <h3>Pastor P. R. Pani</h3>
           <span>Founder Cum President</span>
         </section>
+        
       </div>
+    
     </main>
   );
 }

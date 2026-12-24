@@ -1,4 +1,3 @@
-
 import {
   BookOpen,
   Heart,
@@ -10,12 +9,10 @@ import {
 } from "lucide-react";
 import "../../styles/pages/SundaySchoolPrograms.css";
 import PoorChildrenImages from "../../components/galleries/PoorChildrenImages";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
-const contactNumbers = [
-  "+918754054789",
-  "+919677486631",
-  "+918124013328",
-];
+const contactNumbers = ["+918754054789", "+919677486631", "+918124013328"];
 
 const objectives = [
   "To teach children the Word of God in a simple and understandable manner.",
@@ -111,8 +108,8 @@ export default function SundaySchoolPrograms() {
           <span className="ssp-label">CHURCH PLANTING</span>
           <h1>Sunday School Programs</h1>
           <p>
-            Teaching Children the Word of God and Guiding Them in the
-            Way of the Lord
+            Teaching Children the Word of God and Guiding Them in the Way of the
+            Lord
           </p>
         </div>
       </section>
@@ -126,24 +123,23 @@ export default function SundaySchoolPrograms() {
           <h2>Sunday School Ministry</h2>
 
           <p>
-            Children are precious gifts from Almighty God. They are an
-            important part of the Church and the future generation of
-            Christian families and communities.
+            Children are precious gifts from Almighty God. They are an important
+            part of the Church and the future generation of Christian families
+            and communities.
           </p>
 
           <p>
-            Sunday School is a valuable ministry through which children
-            can learn the Holy Bible, understand the love of God, know
-            Jesus Christ, develop good character, and grow in Christian
-            faith from an early age.
+            Sunday School is a valuable ministry through which children can
+            learn the Holy Bible, understand the love of God, know Jesus Christ,
+            develop good character, and grow in Christian faith from an early
+            age.
           </p>
 
           <p>
-            At ONLINE PRAYER TOWER INDIA - GOD’S FAMILY INDIA, we desire
-            to encourage Sunday School programs in churches, rural
-            villages, tribal communities, and other places where children
-            may have limited opportunities to receive regular biblical
-            teaching.
+            At ONLINE PRAYER TOWER INDIA - GOD’S FAMILY INDIA, we desire to
+            encourage Sunday School programs in churches, rural villages, tribal
+            communities, and other places where children may have limited
+            opportunities to receive regular biblical teaching.
           </p>
 
           <p>
@@ -153,14 +149,14 @@ export default function SundaySchoolPrograms() {
           </p>
 
           <p>
-            We believe that teaching children the Word of God from an
-            early age can help them develop a strong spiritual foundation
-            and encourage them to live a life of love, honesty, kindness,
-            obedience, faithfulness, and respect for others.
+            We believe that teaching children the Word of God from an early age
+            can help them develop a strong spiritual foundation and encourage
+            them to live a life of love, honesty, kindness, obedience,
+            faithfulness, and respect for others.
           </p>
         </section>
 
-        <PoorChildrenImages/>
+        <PoorChildrenImages />
 
         <ContactSupport title="Phone Call Prayer Help Contact Number" />
         <ContactSupport title="Phone Call Prayer Help Support Number" />
@@ -177,22 +173,21 @@ export default function SundaySchoolPrograms() {
           </div>
 
           <p>
-            Our vision is to see children from every village, town, city,
-            and community grow in the knowledge of Almighty God and become
-            faithful followers of Jesus Christ.
+            Our vision is to see children from every village, town, city, and
+            community grow in the knowledge of Almighty God and become faithful
+            followers of Jesus Christ.
           </p>
 
           <p>
-            We desire to provide children with opportunities to learn
-            biblical truths, develop Christian values, understand the
-            importance of prayer, and grow in a personal relationship
-            with God.
+            We desire to provide children with opportunities to learn biblical
+            truths, develop Christian values, understand the importance of
+            prayer, and grow in a personal relationship with God.
           </p>
 
           <p>
-            We especially desire to encourage children from poor, rural,
-            tribal, and underprivileged communities to receive spiritual
-            teaching and encouragement.
+            We especially desire to encourage children from poor, rural, tribal,
+            and underprivileged communities to receive spiritual teaching and
+            encouragement.
           </p>
         </section>
 
@@ -208,11 +203,10 @@ export default function SundaySchoolPrograms() {
           </div>
 
           <p>
-            Our mission is to teach children the Holy Bible, introduce
-            them to the love and teachings of Jesus Christ, develop godly
-            character, encourage prayer and worship, and guide them
-            towards a life of faith, obedience, love, and service to God
-            and others.
+            Our mission is to teach children the Holy Bible, introduce them to
+            the love and teachings of Jesus Christ, develop godly character,
+            encourage prayer and worship, and guide them towards a life of
+            faith, obedience, love, and service to God and others.
           </p>
         </section>
 
@@ -279,9 +273,8 @@ export default function SundaySchoolPrograms() {
           </div>
 
           <p>
-            The following is a suggested structure that can be adapted
-            according to the age of children, available time, and local
-            arrangements.
+            The following is a suggested structure that can be adapted according
+            to the age of children, available time, and local arrangements.
           </p>
         </section>
 
@@ -297,29 +290,28 @@ export default function SundaySchoolPrograms() {
           </div>
 
           <p>
-            We believe that every child deserves love, care,
-            encouragement, and opportunities to learn and grow.
+            We believe that every child deserves love, care, encouragement, and
+            opportunities to learn and grow.
           </p>
 
           <p>
-            Therefore, we desire to extend our Sunday School and
-            children's outreach activities to children from poor and
-            underprivileged families, particularly those living in
-            tribal villages, rural communities, and economically
-            disadvantaged areas.
+            Therefore, we desire to extend our Sunday School and children's
+            outreach activities to children from poor and underprivileged
+            families, particularly those living in tribal villages, rural
+            communities, and economically disadvantaged areas.
           </p>
 
           <p>
-            Wherever possible, we also desire to encourage children who
-            lack educational resources, including children from
-            vulnerable families, through educational guidance, tuition
-            support, spiritual teaching, and compassionate care.
+            Wherever possible, we also desire to encourage children who lack
+            educational resources, including children from vulnerable families,
+            through educational guidance, tuition support, spiritual teaching,
+            and compassionate care.
           </p>
 
           <p>
-            Our desire is to help children grow not only in knowledge
-            but also in wisdom, good character, confidence, kindness,
-            and faith in Almighty God.
+            Our desire is to help children grow not only in knowledge but also
+            in wisdom, good character, confidence, kindness, and faith in
+            Almighty God.
           </p>
         </section>
 
@@ -328,31 +320,30 @@ export default function SundaySchoolPrograms() {
           <h2>Guiding Children Towards God</h2>
 
           <p>
-            At ONLINE PRAYER TOWER INDIA - GOD’S FAMILY INDIA, we believe
-            that children should be guided towards God from their early
-            years.
+            At ONLINE PRAYER TOWER INDIA - GOD’S FAMILY INDIA, we believe that
+            children should be guided towards God from their early years.
           </p>
 
           <p>
-            We desire to encourage churches, parents, Sunday School
-            teachers, Christian workers, and volunteers to work together
-            in teaching children the Holy Bible and helping them develop
-            a strong foundation in Christian faith.
+            We desire to encourage churches, parents, Sunday School teachers,
+            Christian workers, and volunteers to work together in teaching
+            children the Holy Bible and helping them develop a strong foundation
+            in Christian faith.
           </p>
 
           <p>
-            Our prayer is that every child may grow in the knowledge of
-            God's Word, experience the love of Jesus Christ, develop
-            good character, and become a blessing to their family,
-            church, community, and society.
+            Our prayer is that every child may grow in the knowledge of God's
+            Word, experience the love of Jesus Christ, develop good character,
+            and become a blessing to their family, church, community, and
+            society.
           </p>
 
           <div className="ssp-mission-statement">
             <strong>Our Sunday School Mission:</strong>
             <p>
-              To teach children the Word of God, guide them in the way
-              of Jesus Christ, develop godly character, and prepare
-              them to become faithful followers of Almighty God.
+              To teach children the Word of God, guide them in the way of Jesus
+              Christ, develop godly character, and prepare them to become
+              faithful followers of Almighty God.
             </p>
           </div>
         </section>
@@ -362,23 +353,21 @@ export default function SundaySchoolPrograms() {
           <h2>Strengthening Churches and Guiding the Next Generation</h2>
 
           <p>
-            Through our Church Planting Ministry, we desire to see
-            churches, prayer cells, house churches, and Sunday School
-            programs established and strengthened in unreached and
-            underserved communities.
+            Through our Church Planting Ministry, we desire to see churches,
+            prayer cells, house churches, and Sunday School programs established
+            and strengthened in unreached and underserved communities.
           </p>
 
           <p>
-            We pray that every church will become a centre of biblical
-            teaching, prayer, worship, discipleship, Christian
-            fellowship, and compassionate service.
+            We pray that every church will become a centre of biblical teaching,
+            prayer, worship, discipleship, Christian fellowship, and
+            compassionate service.
           </p>
 
           <p>
-            May children grow in the knowledge of God's Word, families
-            be strengthened in faith, new believers become faithful
-            disciples, and local Christian leaders be equipped to serve
-            God and His people.
+            May children grow in the knowledge of God's Word, families be
+            strengthened in faith, new believers become faithful disciples, and
+            local Christian leaders be equipped to serve God and His people.
           </p>
 
           <div className="ssp-signature">
@@ -386,6 +375,11 @@ export default function SundaySchoolPrograms() {
             <span>Pastor P. R. Pani, Founder Cum President</span>
           </div>
         </section>
+        <VideoContainer
+          title="Sunday School Programs – Ministry Videos"
+          categories={[requestedVideos.sundaySchool]}
+          columns={3}
+        />
       </div>
     </main>
   );

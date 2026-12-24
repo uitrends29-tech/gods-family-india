@@ -1107,3 +1107,62 @@
     margin: 22px 0;
   }
 }
+
+/* =================================
+   CONTACT ADDRESS BOX
+================================= */
+
+.contact-address-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin: 25px 0;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(225, 189, 117, 0.35);
+  border-left: 4px solid #e1bd75;
+  border-radius: 12px;
+}
+
+.contact-address-icon {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #e1bd75;
+}
+
+.contact-address-box h3 {
+  margin: 0 0 9px;
+  color: #e1bd75;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.contact-address-box p {
+  margin: 0;
+  color: #dce5f3;
+  font-size: 13px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.contact-address-box strong {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .contact-address-box {
+    gap: 11px;
+    margin: 20px 0;
+    padding: 16px 13px;
+  }
+
+  .contact-address-box h3 {
+    font-size: 14px;
+  }
+
+  .contact-address-box p {
+    font-size: 12.5px;
+  }
+}

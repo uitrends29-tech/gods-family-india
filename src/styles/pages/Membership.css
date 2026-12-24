@@ -114,6 +114,35 @@
   border-radius: 11px;
   background: rgba(255, 255, 255, 0.07);
 }
+.membership-video-container {
+  width: 100%;
+  max-width: 100%;
+  margin: 25px 0 0;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e5eaf0;
+  border-radius: 16px;
+  box-shadow: 0 5px 18px rgba(16, 43, 85, 0.07);
+  box-sizing: border-box;
+}
+.membership-left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-width: 0;
+}
+
+.membership-video-container {
+  width: 100%;
+  max-width: 100%;
+  margin: 25px 0 0;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e5eaf0;
+  border-radius: 16px;
+  box-shadow: 0 5px 18px rgba(16, 43, 85, 0.07);
+  box-sizing: border-box;
+}
 
 .membership-info-bottom > svg {
   flex-shrink: 0;

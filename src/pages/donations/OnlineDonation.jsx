@@ -9,6 +9,8 @@ import "../../styles/pages/OnlineDonation.css";
 import UpiQrPayment from "../../components/common/UpiQrPayment";
 import onlineDonationQr from "../../assets/online-donation-upi.jpeg";
 import onlineDonationQr2 from "../../assets/online-donation-upi-2.jpeg";
+import VideoContainer from "../../components/common/VideoContainer";
+import requestedVideos from "../../data/youtubeVideos/requestedVideos";
 
 const paymentMethods = [
   "Internet Banking",
@@ -274,6 +276,11 @@ export default function OnlineDonation() {
           <strong>Pastor P. R. Pani</strong>
           <span>Founder Cum President</span>
         </section>
+        <VideoContainer
+  title="GOD'S FAMILY – Ministry Videos"
+  categories={[requestedVideos.donationVideos]}
+  columns={3}
+/>
       </div>
     </main>
   );
