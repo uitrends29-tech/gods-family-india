@@ -106,11 +106,7 @@ const bibleVerses = [
   {
     reference: "Hebrews 6:10 (KJV)",
     text: "For God is not unrighteous to forget your work and labour of love, which ye have shewed toward his name, in that ye have ministered to the saints, and do minister.",
-  },
-  {
-    reference: "John 3:18 (KJV)",
-    text: "My little children, let us not love in word, neither in tongue; but in deed and in truth.",
-  },
+  }
 ];
 
 const prayerNumbers = [

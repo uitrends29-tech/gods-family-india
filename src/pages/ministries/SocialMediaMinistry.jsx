@@ -189,10 +189,6 @@ And how shall they preach, except they be sent? as it is written, How beautiful 
 
 And this I do for the gospel's sake, that I might be partaker thereof with you."`,
   },
-  {
-    reference: "ISAIAH 52:7 (KJV)",
-    text: `"How beautiful upon the mountains are the feet of him that bringeth good tidings, that publisheth peace; that bringeth good tidings of good, that publisheth salvation; that saith unto Zion, Thy God reigneth!"`,
-  },
 ];
 
 const prayerNumbers = [
